@@ -131,6 +131,7 @@
   let PAGEOF = Object.create(null);
   let LEAVES = [];
   let K = 0;            // antall blader som er bladd om
+  let HJEM = null;      // plassering av forsiden på store skjermer (se hjemGeom)
   let MAXK = 0;
   const SPREAD = () => MODE === 'oppslag';
 
@@ -641,7 +642,7 @@
   function afterMove() {
     const spread = SPREAD();
     let shift = 0;
-    if (spread && K === 0) shift = -PW / 2;
+    if (spread && K === 0) shift = HJEM ? HJEM.shift : -PW / 2;
     else if (spread && K === MAXK) shift = PW / 2;
     ramme.style.transform = `translateX(${shift}px)`;
 
@@ -914,17 +915,29 @@
     $('#dagens-ref').textContent = `${v.bok.navn} ${v.kap.nr}:${v.nr}`;
   }
 
+  // Store skjermer: verset står til venstre og den lukkede boka til høyre,
+  // samlet midt på skjermen. Ellers ligger verset som et kort over omslaget.
+  function hjemGeom() {
+    const W = scene.clientWidth;
+    if (!SPREAD() || W < 900) return null;
+    const gap = Math.max(48, Math.round(W * 0.05));
+    const marg = Math.max(24, Math.round(W * 0.04));
+    let cw = Math.min(560, Math.round(W * 0.38));
+    if (cw + gap + PW > W - 2 * marg) cw = W - 2 * marg - gap - PW;
+    if (cw < 300) return null;
+    const venstre = Math.round((W - (cw + gap + PW)) / 2);
+    return { cw, venstre, shift: venstre + cw + gap - W / 2 };
+  }
+
   function plasserDagens() {
     const W = scene.clientWidth;
     const H = scene.clientHeight;
-    const side = SPREAD() ? (W - PW) / 2 : 0;
-    const cw = Math.min(380, side - 70);
-    const ved = cw >= 240;
-    dagens.classList.toggle('ved-siden', ved);
-    dagens.classList.toggle('over', !ved);
-    if (ved) {
-      dagens.style.width = cw + 'px';
-      dagens.style.left = Math.max(20, side - cw - 44) + 'px';
+    HJEM = hjemGeom();
+    dagens.classList.toggle('ved-siden', !!HJEM);
+    dagens.classList.toggle('over', !HJEM);
+    if (HJEM) {
+      dagens.style.width = HJEM.cw + 'px';
+      dagens.style.left = HJEM.venstre + 'px';
       dagens.style.bottom = '';
     } else {
       const w = Math.min(PW - 28, 440);
@@ -1199,7 +1212,9 @@
     baand.style.left = (PW + PW * 0.18) + 'px';
     baand.style.top = (PH - 12) + 'px';
     baand.style.width = Math.max(10, Math.round(PW * 0.03)) + 'px';
-    baand.style.height = Math.round(PW * 0.15) + 'px';
+    // båndet skal henge litt under boka, men ikke ned i bunnlinjen
+    baand.style.height = Math.round(clamp((H - PH) / 2 + 12, 18, PW * 0.15)) + 'px';
+    sok.placeholder = innerWidth <= 640 ? 'Søk' : 'Søk, f.eks. Dom 16:8';
 
     ANIM.clear();
     plasserDagens();
@@ -1231,69 +1246,21 @@
     return false;
   }
 
-  /* --- gnister fra peisen --- */
-  function gnister() {
-    const c = $('#gnister');
-    if (reduce || !c.getContext) return;
-    const ctx = c.getContext('2d');
-    let w, h, dpr;
-    const P = [];
-    const size = () => {
-      dpr = Math.min(2, window.devicePixelRatio || 1);
-      w = c.width = innerWidth * dpr;
-      h = c.height = innerHeight * dpr;
-    };
-    size();
-    addEventListener('resize', size);
-    const spawn = () => ({
-      x: Math.random() * w, y: h + Math.random() * 40 * dpr,
-      vy: -(0.25 + Math.random() * 0.8) * dpr, vx: (Math.random() - .5) * .3 * dpr,
-      r: (0.6 + Math.random() * 1.6) * dpr, life: 0, max: 280 + Math.random() * 380, ph: Math.random() * 6.28
-    });
-    for (let i = 0; i < 38; i++) { const p = spawn(); p.y = Math.random() * h; p.life = Math.random() * p.max; P.push(p); }
-    const step = () => {
-      if (!document.hidden) {
-        ctx.clearRect(0, 0, w, h);
-        ctx.globalCompositeOperation = 'lighter';
-        for (let i = 0; i < P.length; i++) {
-          const p = P[i];
-          p.life++;
-          p.ph += 0.03;
-          p.x += p.vx + Math.sin(p.ph) * 0.25 * dpr;
-          p.y += p.vy;
-          const f = 1 - p.life / p.max;
-          if (f <= 0 || p.y < -10) { P[i] = spawn(); continue; }
-          const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 4);
-          g.addColorStop(0, `rgba(255,210,120,${0.85 * f})`);
-          g.addColorStop(0.35, `rgba(255,120,30,${0.45 * f})`);
-          g.addColorStop(1, 'rgba(255,80,0,0)');
-          ctx.fillStyle = g;
-          ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r * 4, 0, 6.283);
-          ctx.fill();
-        }
-      }
-      requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  }
-
   /* --- oppstart --- */
   async function start() {
     byggSkuff();
     visPersonListe();
     nyttVers();
-    gnister();
     const vent = ms => new Promise(r => setTimeout(r, ms));
     if (document.fonts && document.fonts.load) {
       await Promise.race([
         Promise.all([
-          document.fonts.load('16px "EB Garamond"'),
-          document.fonts.load('italic 16px "EB Garamond"'),
-          document.fonts.load('600 16px "EB Garamond"'),
-          document.fonts.load('italic 600 16px "EB Garamond"'),
-          document.fonts.load('16px "UnifrakturMaguntia"'),
-          document.fonts.load('500 16px Cinzel')
+          document.fonts.load('400 16px "Instrument Sans"'),
+          document.fonts.load('600 16px "Instrument Sans"'),
+          document.fonts.load('italic 400 16px "Instrument Sans"'),
+          document.fonts.load('600 16px "Cormorant Garamond"'),
+          document.fonts.load('italic 500 16px "Cormorant Garamond"'),
+          document.fonts.load('italic 600 16px "Cormorant Garamond"')
         ]).catch(() => null),
         vent(3000)
       ]);

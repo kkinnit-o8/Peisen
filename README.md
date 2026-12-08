@@ -26,8 +26,8 @@ Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen,
 ## Bruk
 
 - **Bla:** dra i et hjørne av siden, trykk ytterst på en side, bruk pilene nederst eller piltastene. Glidebryteren hopper raskt gjennom boka.
-- **Forsiden** viser et tilfeldig vers fra skriften. Trykk «Nytt vers» for et nytt.
-- **Innhold:** ☰-knappen øverst til venstre, eller innholdssiden inne i boka.
+- **Forsiden** viser dagens vers, et tilfeldig vers fra skriften. Trykk «Åpne boken» for å lese det der det står, eller «Nytt vers» for et nytt.
+- **Innhold:** «Innhold» øverst (☰ på mobil), eller innholdssiden inne i boka.
 - **Personer:** knappen ved siden av viser alle personene i boka, hva de sier og hvor de er nevnt.
 - **Søk:** skriv et ord (`mango`) eller en referanse (`Krøn 3:5`, `1 peis 2`).
 - **Del et vers:** trykk på versnummeret. Teksten og en lenke blir kopiert.
@@ -38,7 +38,7 @@ Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen,
 
 ```
 index.html        siden
-css/stil.css      utseende
+css/stil.css      utseende (designet «Galleri»: lyst, med rødt tøyomslag)
 js/skriften.js    ALL teksten i boka
 js/personer.js    personene og hvilke vers de sier
 js/bok.js         bokmotoren (sideoppdeling, bla-animasjon, søk)

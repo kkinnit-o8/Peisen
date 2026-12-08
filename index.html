@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Peisen – Den Hellige Skrift</title>
-  <meta name="claude:search" content="Den hellige skriften for Peisen-troen, laget som en fysisk bok i skinn som man blar i med ekte sidevending. Teksten er delt inn i bøker, kapitler og nummererte vers som i Bibelen, med innholdsfortegnelse, søk og lenker til enkeltvers. Ligner en gammel bibel med gullskrift ved en flammende peis.">
+  <meta name="claude:search" content="Den hellige skriften for Peisen-troen, laget som en fysisk bok med tøyomslag som man blar i med ekte sidevending. Teksten er delt inn i bøker, kapitler og nummererte vers som i Bibelen, med innholdsfortegnelse, søk og lenker til enkeltvers. Rolig og redaksjonelt design med rødt tøyomslag, lyse sider og dagens vers på forsiden.">
   <meta name="description" content="Den hellige skrift for Peisen-troen. Det Gamle og Det Nye Testamente, om Kasper Kittilsen, Domas Stapelapis og den evige flammen.">
-  <meta name="theme-color" content="#1a0b06">
+  <meta name="theme-color" content="#f7f2e8">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Peisen">
   <meta property="og:title" content="Peisen – Den Hellige Skrift">
@@ -17,12 +17,10 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=UnifrakturMaguntia&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
   <link rel="stylesheet" href="css/stil.css">
 </head>
 <body>
-  <canvas id="gnister" aria-hidden="true"></canvas>
-
   <header class="topp">
     <button id="knapp-innhold" class="knapp" type="button" aria-controls="skuff" aria-expanded="false">
       <span aria-hidden="true">☰</span><span class="knapp-tekst">Innhold</span>
@@ -47,13 +45,13 @@
       <div class="baand" id="baand" aria-hidden="true"></div>
       <div id="bok" class="bok" aria-live="polite"></div>
     </div>
-    <aside id="dagens" class="dagens" aria-label="Et tilfeldig vers fra skriften">
-      <div class="dagens-topp">Et ord fra Peisen</div>
+    <aside id="dagens" class="dagens" aria-label="Dagens vers">
+      <div class="dagens-topp">Dagens vers</div>
       <blockquote id="dagens-tekst"></blockquote>
       <button id="dagens-ref" class="dagens-ref" type="button"></button>
       <div class="dagens-knapper">
+        <button id="dagens-les" class="knapp" type="button">Åpne boken</button>
         <button id="dagens-ny" class="knapp" type="button">Nytt vers</button>
-        <button id="dagens-les" class="knapp" type="button">Les i boken</button>
       </div>
     </aside>
   </main>
