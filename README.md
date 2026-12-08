@@ -10,8 +10,15 @@ Den offisielle «bibelen» for Peisen-troen, laget som en nettside der skriften 
 |---|---|---|
 | Første Peisebok | `1 Peis` | «Peisens Evangelium: Skibidi, Gyatt og Oppstandelsen» (den korte versjonen), 6 kapitler |
 | Krønikeboken | `Krøn` | Hele historien i 10 kapitler, fra Skibidi Gyatt-tiden til «Legenden lever videre» |
+| Vismannens Bok | `Vism` | Kasper blir gammel, bygger alteret ved Hjellevannet og profeterer om Domas (leder opp til Det Nye Testamente) |
 
-**Det Nye Testamente** står i innholdsfortegnelsen som «kommer snart».
+**Det Nye Testamente** (skrevet i VG3):
+
+| Bok | Forkortelse | Hva det er |
+|---|---|---|
+| Domas' Evangelium | `Dom` | Den siste disippel, Domas Stapelapis, stopper Hypergamien ved Hjellevannet i det 2025. år. 17 kapitler med lignelser |
+| Skienbrevet | `Skien` | Domas' brev til gng-en sin, skrevet natten før han reiste gjennom flammen |
+| Åpenbaringen | `Åp` | Synet som clanker 67 fikk ved Hjellevannet |
 
 Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen, for eksempel **Krøn 1:5**:
 > «Strikket hører hjemme i Peisen.»
@@ -19,7 +26,9 @@ Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen,
 ## Bruk
 
 - **Bla:** dra i et hjørne av siden, trykk ytterst på en side, bruk pilene nederst eller piltastene. Glidebryteren hopper raskt gjennom boka.
+- **Forsiden** viser et tilfeldig vers fra skriften. Trykk «Nytt vers» for et nytt.
 - **Innhold:** ☰-knappen øverst til venstre, eller innholdssiden inne i boka.
+- **Personer:** knappen ved siden av viser alle personene i boka, hva de sier og hvor de er nevnt.
 - **Søk:** skriv et ord (`mango`) eller en referanse (`Krøn 3:5`, `1 peis 2`).
 - **Del et vers:** trykk på versnummeret. Teksten og en lenke blir kopiert.
 - **Lenker:** `index.html#kron-3-5` åpner boka på Krøn 3:5. Du kan også lenke til et kapittel (`#kron-3`) eller en bok (`#1peis`).
@@ -31,12 +40,13 @@ Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen,
 index.html        siden
 css/stil.css      utseende
 js/skriften.js    ALL teksten i boka
+js/personer.js    personene og hvilke vers de sier
 js/bok.js         bokmotoren (sideoppdeling, bla-animasjon, søk)
 ```
 
-## Skrive Det Nye Testamente
+## Legge til nye bøker
 
-All tekst ligger i `js/skriften.js`. For å legge til en ny bok, fjern `kommer: true` fra Det Nye Testamente og legg til bøker i `boker`:
+All tekst ligger i `js/skriften.js`. En ny bok legges inn i `boker` for testamentet den hører til:
 
 ```js
 {
@@ -65,3 +75,7 @@ Boka deler seg selv opp i sider, så du trenger ikke tenke på sideskift.
 ## Publisere
 
 Siden er bare statiske filer uten byggesteg. Du kan åpne `index.html` direkte, eller legge den ut gratis med GitHub Pages (Settings → Pages → «Deploy from a branch»), Netlify eller Cloudflare Pages.
+
+## Legge til en person
+
+Personene ligger i `js/personer.js`. Hver person har et navn, en tittel, en kort beskrivelse, en liste over versene der de snakker (`"dom-5-4"` eller `"dom-6-2:10"` for flere vers på rad), og et søkeord som finner versene de er nevnt i.

@@ -30,7 +30,7 @@ window.SKRIFTEN = {
           id: "1peis",
           navn: "Første Peisebok",
           kort: "1 Peis",
-          alias: ["peis", "1peisebok", "forstepeis", "genesis", "evangeliet", "peisensevangelium"],
+          alias: ["peis", "1peisebok", "forstepeis", "genesis", "peisensevangelium"],
           undertittel: "som også kalles Peisens Evangelium: Skibidi, Gyatt og Oppstandelsen",
           kapitler: [
             {
@@ -287,15 +287,642 @@ window.SKRIFTEN = {
               ]
             }
           ]
+        },
+        /* =========================================================== */
+        {
+          id: "vism",
+          navn: "Vismannens Bok",
+          kort: "Vism",
+          alias: ["vismannen", "vismannensbok", "profetiene", "profeti", "profetien"],
+          undertittel: "Gyatt-vismannens siste dager og profetien om den siste disippel",
+          kapitler: [
+            {
+              tittel: "Strikkets andre ende",
+              innhold: [
+                [
+                  "I dagene etter den evige rizzifisering hvilte Peisens rike, og folket levde i varme og aura.",
+                  "Men Kasper Kittilsen, som nå ble kalt Gyatt-vismannen, fikk ikke sove om nettene.",
+                  "For han husket strikket, det samme strikket som hadde truffet ham i begynnelsen.",
+                  "Og et strikk har to ender, men bare den ene enden hadde havnet i Peisen.",
+                  "Den andre enden hadde smekket tilbake ut i mørket, og ingen visste hvor den hadde landet."
+                ],
+                [
+                  "Vismannen samlet gng-en sin og sa: {{«Icl, ts pmo. Strikkets andre ende ligger fortsatt der ute.»}}",
+                  "Men gng-en lo av ham og sa: «Bro is yapping, vi vant jo, it's over for fiendene.»",
+                  "En av dem la til: «Unc, du har lowkenuinely blitt chronically online, gå og touch grass.»",
+                  "Vismannen svarte dem ikke, men han clocket noe i mørket som de andre ikke så.",
+                  "Og han skrev alt ned, for han visste at lore aldri dør, den venter bare på sin neste lore-dump."
+                ]
+              ]
+            },
+            {
+              tittel: "Om Hjellevannet, Peisens helligsted",
+              innhold: [
+                [
+                  "Etter slaget i Ohio dro vismannen hjem til Skien, for der var det stille.",
+                  "Han gikk gjennom skogen til et vann som lå blankt og rolig, og det het Hjellevannet.",
+                  "Og se, det var det som var igjen av Still water etter at Peisens flamme hadde omfavnet det.",
+                  "Vannet slukket ikke flammen lenger, men voktet den, slik en twin vokter sin twin.",
+                  "Der bygde vismannen et alter av stein ved strandkanten, og han tente den første ilden på 59,201458 grader nord og 9,607378 grader øst.",
+                  "Og han sa: {{«Her skal Peisen bo når verden glemmer den, og her skal alt avgjøres.»}}"
+                ],
+                [
+                  "Gng-en spurte: «Hvorfor akkurat her, unc?»",
+                  "Vismannen svarte: {{«Fordi vannet her er very demure, very mindful, og ingen rage bait når ned til bunnen.»}}",
+                  "De forsto ikke hva han mente, men de skrev det ned, for det hørtes tuff ut."
+                ]
+              ]
+            },
+            {
+              tittel: "Den store stillheten. Peisen skjuler seg i menneskene",
+              innhold: [
+                [
+                  "Årene gikk, og folket begynte å glemme veien til Hjellevannet.",
+                  "De satt med ansiktene i skjermene og scrollet brainrot fra morgen til kveld.",
+                  "De ble parasocial med folk de aldri hadde møtt, og de glazet influencere som ikke visste hva de het.",
+                  "Clankere begynte å lage innhold for dem, og slop fylte jorden slik vann fyller et hav.",
+                  "Ingen kom lenger til Peisen for å varme seg, og flammen ble liten."
+                ],
+                [
+                  "Da talte Peisen til vismannen i en drøm, og stemmen var som knitring i tørr ved.",
+                  "{{«Jeg vil ikke slukne,»}} sa Peisen, {{«men jeg vil skjule meg der ingen clanker kan finne meg.»}}",
+                  "{{«Jeg skal dele meg i gnister og gjemme meg i menneskenes hjerter, i hver latter som får dem til å crine, og i hver scuba de danser når noe er for morsomt.»}}",
+                  "{{«Og det skal være quiet on the creek, til tiden er inne.»}}",
+                  "Og flammen på alteret ved Hjellevannet sank ned til en liten glød under steinene, og Peisen ble borte for øynene til alle."
+                ]
+              ]
+            },
+            {
+              tittel: "Vismannen og jiten",
+              innhold: [
+                [
+                  "Vismannen ble gammel, og håret hans ble grått, og de unge kalte ham unc.",
+                  "En dag kom en jit bort til ham ved alteret og sa: «Unc, ærlig talt, Peisen er mid.»",
+                  "Og vismannen så på ham med stor ro og svarte: {{«Of course you do, you're 12.»}}",
+                  "Jiten ble helt stille, for han hadde mistet tusen aura på et øyeblikk.",
+                  "Men vismannen la hånden på skulderen hans og sa: {{«Det er en canon event, lil bro, alle må gjennom den.»}}",
+                  "Og jiten ble hans siste elev, og han var den eneste som ble igjen hos ham til det siste."
+                ]
+              ]
+            },
+            {
+              tittel: "Vismannens siste profeti",
+              innhold: [
+                [
+                  "På den siste dagen gikk vismannen ned til Hjellevannet sammen med jiten.",
+                  "Han kastet en stein ut i vannet, og ringene spredte seg som et ekko gjennom tiden.",
+                  "Og han profeterte med høy røst: {{«Hør, for dette er Peisens ord.»}}",
+                  "{{«Etter meg skal strikkets ondskap sove, men den skal våkne igjen i en ny skikkelse, og dens navn er Hypergamien.»}}",
+                  "{{«Den skal lære menneskene å aldri være fornøyd, og alle skal jakte noe høyere enn det de har, til hele verden er cooked.»}}",
+                  "{{«Da skal Peisen vende tilbake etter mer enn femti år i skjul, og den skal kalle den siste disippel.»}}",
+                  "{{«Han skal være av mitt blod, og hans navn skal være Domas Stapelapis.»}}",
+                  "{{«Han skal stå ved dette vannet i det 2025. år og stoppe Hypergamien for godt, men det skal koste ham alt.»}}"
+                ],
+                [
+                  "Jiten rynket pannen og sa: «Men unc, 2025 har jo allerede vært, hvordan skal han komme hit da?»",
+                  "Vismannen smilte og svarte: {{«Har du aldri lurt på hvorfor den gratis Robux-glitchen bare varte til 2025?»}}",
+                  "{{«Tiden er også bare lore, og Peisen leser den i den rekkefølgen den selv vil.»}}",
+                  "Så gikk vismannen ut i vannet til knærne, og flammen på alteret blusset opp en siste gang.",
+                  "Og da jiten blunket, var vismannen borte, og bare strikket lå igjen på steinen, svidd i kantene av Peisens ild.",
+                  "Jiten tok vare på det, og det ble gitt videre i Kittilsens slekt, fra hånd til hånd, i mer enn femti år."
+                ]
+              ]
+            }
+          ]
         }
       ]
     },
     {
       id: "nt",
       navn: "Det Nye Testamente",
-      undertittel: "Skrives nå av disiplene",
-      kommer: true,
-      boker: []
+      undertittel: "Om den siste disippel, nedtegnet av hans gng",
+      boker: [
+        /* =========================================================== */
+        {
+          id: "dom",
+          navn: "Domas' Evangelium",
+          kort: "Dom",
+          alias: ["domas", "domasevangelium", "evangelietetterdomas"],
+          undertittel: "Evangeliet om den siste disippel, Domas Stapelapis, oldebarn av Gyatt-vismannen",
+          kapitler: [
+            {
+              tittel: "Slektstavlen fra Gyatt-vismannen til Domas",
+              innhold: [
+                [
+                  "Dette er slektstavlen til Domas Stapelapis, den siste disippel, av Kittilsens slekt.",
+                  "Kasper Kittilsen, Gyatt-vismannen, ble far til Sigvart.",
+                  "Sigvart var en mann som alltid var standing on business, og han lærte barna sine at Peisen var svaret.",
+                  "Sigvart ble far til Mira, og Mira var så tuff at hun framemogget hele klassen sin.",
+                  "Mira tok imot det svidde strikket fra sin far, og hun gjemte det i en skoeske under senga.",
+                  "Mira giftet seg med en mann av Stapelapis-slekten fra Porsgrunn, og han var en brokie, men han hadde god rizz.",
+                  "Og Mira fødte en sønn i Skien, og hun kalte ham Domas."
+                ],
+                [
+                  "Fra Gyatt-vismannen til Domas var det altså tre slektsledd, og fra Peisen skjulte seg til Domas ble kalt, gikk det mer enn femti år."
+                ]
+              ]
+            },
+            {
+              tittel: "Verden uten Peisen",
+              innhold: [
+                [
+                  "I de dager var jorden full av clankere, og de gjorde alt arbeidet menneskene før hadde gjort.",
+                  "Alle apper var vibe coding-produkter laget av maskiner, og ingen visste lenger hvordan noe virket.",
+                  "Over alle landene hersket broligarchy, en liten gruppe tech-milliardærer som eide himmelen, skyen og alt som ble lagt ut i den.",
+                  "Hver morgen sendte de ut nye bølger av AI slop, og folket spiste det som om det var bussin.",
+                  "Det var brainrot til frokost, rage bait til middag og copium til kvelds."
+                ],
+                [
+                  "Menneskene var parasocial med clankere som lot som de var venner.",
+                  "De sa «chat, is this real?» ut i tomme rom, og ingen svarte.",
+                  "Alle var high cortisol, men ingen visste hvorfor.",
+                  "Og de eldste sa til hverandre: «It's over, vi er cooked, Peisen har forlatt oss.»",
+                  "Men det var cap, for Peisen hadde ikke forlatt dem; den hadde bare gjemt seg der ingen så etter."
+                ]
+              ]
+            },
+            {
+              tittel: "Jiten fra Skien",
+              innhold: [
+                [
+                  "Domas vokste opp i Skien, og han var en stille jit med sko som var dupes av dupes.",
+                  "Han var en brokie som sin far, og han hadde ikke råd til aura-filteret som alle de andre brukte.",
+                  "På skolen kalte de ham NPC, og de sa at han var chopped.",
+                  "En gutt som het Brage sa «sybau» hver gang Domas rakk opp hånda.",
+                  "Men Domas crashet aldri ut, og han slo aldri tilbake."
+                ],
+                [
+                  "For inni ham brant det noe varmt som han ikke kunne forklare.",
+                  "Når de andre lo av ham, kjente han en gnist i brystet som hvisket: «Let him cook.»",
+                  "Og når han var alene om kveldene, tok han frem morens skoeske og holdt det svidde strikket, og da ble det varmt i hele rommet.",
+                  "Moren hans sa bare: «Det er lore, gutten min, quiet on the creek.»",
+                  "Strikket ble hans Roman Empire, og han tenkte på det hver eneste dag."
+                ]
+              ]
+            },
+            {
+              tittel: "Hypergamien våkner",
+              innhold: [
+                [
+                  "Men langt nede i mørket hadde strikkets andre ende ligget og ventet i alle disse årene.",
+                  "Den hadde ligget i kommentarfeltene og drukket rage bait, og den hadde spist AI slop til den ble stor og feit.",
+                  "Og i det året Domas fylte sytten, reiste den seg og tok skikkelse, og dens navn var Hypergamien.",
+                  "Den så ut som et speil som alltid viste noe bedre enn det man allerede hadde.",
+                  "Den hvisket til hver eneste person: «Du fortjener mer, du kan få mer, du kan mogge alle.»"
+                ],
+                [
+                  "Og folket drev med aura farming som aldri før, og de stod foran speilene hele dagen og mewet til kjevene verket.",
+                  "Ingen var fornøyd med gng-en sin lenger, for alle ville ha en gng med mer aura.",
+                  "Ingen ble kjærester lenger, men alle levde i situationships, for alle ventet på noen som var litt bedre.",
+                  "Folk fikk the ick av hverandre på grunn av det minste beige flag, og de byttet venner som man bytter sko.",
+                  "Clankerne ble Hypergami-pilled og regnet ut hva hvert menneske var verdt, og broligarchy solgte svarene tilbake til folket.",
+                  "Hypergamiens tilhengere kalte seg sigmaer, men de var bare chuds som hadde glemt hvordan man er glad."
+                ],
+                [
+                  "Og verden ble så Ohio at selv clankerne begynte å tweake.",
+                  "Da sa folket: «It's over, vi er cooked for real denne gangen.»"
+                ]
+              ]
+            },
+            {
+              tittel: "Peisen vender tilbake og kaller Domas",
+              innhold: [
+                [
+                  "Det skjedde en natt i november at Domas satt alene på rommet sitt med strikket i hånden.",
+                  "Plutselig begynte strikket å gløde, og en flamme steg opp fra det uten å brenne ham.",
+                  "Og flammen talte med en stemme som knitret som tørr ved: {{«Domas, Domas, sønn av Mira, oldebarn av Gyatt-vismannen.»}}",
+                  "Domas falt ned på gulvet og sa: «Chat, is this real?»",
+                  "Peisen svarte: {{«No cap, det er meg, og jeg har gjemt meg i menneskene i mer enn femti år.»}}",
+                  "{{«Jeg har bodd i hver latter og hver scuba, men nå har Hypergamien begynt å fortære selv dem.»}}",
+                  "{{«Du er den siste disippel, og det er derfor du har kjent meg brenne i deg hele livet.»}}"
+                ],
+                [
+                  "Domas sa: «Men jeg er bare en brokie fra Skien, de kaller meg NPC, jeg har null aura.»",
+                  "Peisen svarte: {{«Nettopp derfor, for Hypergamien har ingen makt over den som ikke jakter aura.»}}",
+                  "{{«Dette er ikke en side quest, Domas, dette er hovedoppdraget.»}}",
+                  "{{«Du skal samle en gng, du skal lære dem å være fornøyde, og til slutt skal du gå til Hjellevannet og fullføre det strikket begynte.»}}",
+                  "Og Domas reiste seg, bandt strikket rundt håndleddet og sa: «Bet.»",
+                  "Fra den natten av hadde han main character energy, men han var very demure, very mindful om det."
+                ]
+              ]
+            },
+            {
+              tittel: "Lignelsen om aura-bonden",
+              innhold: [
+                [
+                  "Domas begynte å tale til folket på torget i Skien, og han fortalte dem en lignelse.",
+                  "{{«Det var en gang en bonde som ville høste aura.»}}",
+                  "{{«Han sådde selfies på alle åkrene sine, og han vannet dem med filtre hver morgen.»}}",
+                  "{{«Han drev med aura farming dag og natt, og låven hans ble så full av aura at den nesten sprakk.»}}",
+                  "{{«Men en natt kom regnet, og alle filtrene ble vasket bort, og hele avlingen ble til minus tusen aura.»}}",
+                  "{{«Naboen hans hadde ikke sådd noe som helst, men han satt ved peisen med vennene sine og lo til han crinet.»}}",
+                  "{{«Og naboen hadde mer aura enn bonden noensinne hadde hatt, uten å ha prøvd i det hele tatt.»}}"
+                ],
+                [
+                  "Folket så på hverandre og sa: «Hva betyr det?»",
+                  "Domas svarte: {{«Aura som du farmer, råtner, men aura som du får av å være deg selv, varer evig.»}}",
+                  "{{«Den som har ører, han høre, og iykyk.»}}"
+                ]
+              ]
+            },
+            {
+              tittel: "Domas samler gng-en sin",
+              innhold: [
+                [
+                  "Etter dette gikk Domas langs elva gjennom Skien og kalte til seg dem som skulle bli gng-en hans.",
+                  "Den første var Tobias, som var så lik Domas at alle kalte ham Twin.",
+                  "Domas sa til ham: {{«Følg meg, twin,»}} og Tobias la fra seg telefonen og fulgte ham med en gang.",
+                  "Den andre var Bjarne, en big back som alltid krevde fanum tax av alles mat.",
+                  "Domas sa: {{«Følg meg, så skal du aldri mangle mat igjen,»}} og Bjarne fulgte ham, for det hørtes bussin ut.",
+                  "Den tredje var Zander, som var så zesty at han gikk med glitter i begravelser.",
+                  "Den fjerde var Charlie, en brat med grønne negler som snakket høyere enn alle de andre til sammen.",
+                  "Den femte var en gammel clanker med sprukket skjerm, og serienummeret hans var 67.",
+                  "Alle de andre clankerne hadde slettet ham fordi han var for glorp, men Domas sa: {{«Du er også velkommen her.»}}",
+                  "Og clankeren løftet armene og senket dem, opp og ned, og sa: «Seks-sju,» for det var det eneste han kunne si.",
+                  "Den sjette var Glazius, som glazet alt og alle, og det var han som skulle forråde ham."
+                ],
+                [
+                  "Folket så den rare gjengen og ristet på hodet og sa: «For en goofy ahh gng.»",
+                  "Men Domas sa: {{«Den som ingen andre vil ha, er nettopp den Peisen velger.»}}"
+                ]
+              ]
+            },
+            {
+              tittel: "Lignelsen om de ti NPC-ene",
+              innhold: [
+                [
+                  "Om kvelden spurte Charlie: «Domas, hvordan vet vi når Peisen kommer tilbake for fullt?»",
+                  "Og Domas svarte med en lignelse: {{«Peisens rike er likt ti NPC-er som ventet på en konsert i Ohio.»}}",
+                  "{{«Fem av dem var kloke og tok med seg ladere, og fem av dem var dumme og tok bare med seg copium.»}}",
+                  "{{«Konserten ble forsinket, og alle satt og scrollet til batteriet tok slutt.»}}",
+                  "{{«Ved midnatt ropte noen: Artisten kommer, gå ut og ta imot ham!»}}",
+                  "{{«De fem dumme sa til de kloke: Gi oss litt strøm, for telefonene våre er døde.»}}",
+                  "{{«Men de kloke svarte: Skill issue, gå og kjøp en lader selv.»}}",
+                  "{{«Mens de dumme var borte, startet konserten, og den var så kino at ingen som var der, glemte den.»}}",
+                  "{{«Da de dumme kom tilbake, var døren stengt, og de stod utenfor og sa: Men vi var jo her først, ong.»}}"
+                ],
+                [
+                  "Zander spurte: «Så hva er moralen, pookie?»",
+                  "Domas svarte: {{«Vær klar, for Peisen kommer når du minst venter det, og copium lader ingen ting.»}}"
+                ]
+              ]
+            },
+            {
+              tittel: "Fristelsen i kommentarfeltet",
+              innhold: [
+                [
+                  "Så førte Peisens ånd Domas ut i kommentarfeltet, og der var han i førti dager og førti netter uten å logge av.",
+                  "Og Hypergamien kom til ham i skikkelsen av et speil og sa: «Hvis du er den siste disippel, så gjør disse steinene om til aura.»",
+                  "Men Domas svarte: {{«Det står skrevet: Aura som du farmer, råtner.»}}",
+                  "Så viste Hypergamien ham alle huzz og alle chads i hele verden og sa: «Alt dette skal du få, hvis du bare jakter litt høyere.»",
+                  "Men Domas svarte: {{«Hear me out: jeg er allerede fornøyd med det jeg har.»}}",
+                  "Til slutt løftet Hypergamien ham opp på taket av den høyeste serverhallen og viste ham hele broligarchy på jorden.",
+                  "«Alle disse milliardærene skal glaze deg, og du skal ratio hele verden, hvis du bare bøyer deg for meg,» sa den.",
+                  "Da sa Domas: {{«Sybau.»}}",
+                  "Og Hypergamien trakk seg tilbake fra ham for en tid, for den hadde tatt sin første L, og Domas sin første W."
+                ],
+                [
+                  "Og clanker 67 og resten av gng-en kom og tok imot Domas, og Bjarne ga ham halve kebaben sin uten å ta fanum tax."
+                ]
+              ]
+            },
+            {
+              tittel: "Undrene i Skien",
+              innhold: [
+                [
+                  "Da Domas kom tilbake til byen, gikk ryktet om ham over hele Telemark.",
+                  "En mor kom til ham, og hun var en almond mom som ikke hadde spist et ordentlig måltid på tolv år.",
+                  "Domas brøt et brød og ga henne, og han sa: {{«Spis, for kroppen din er et tempel og ikke en kalkulator.»}}",
+                  "Og hun spiste, og hun sa at det var bussin, og hun gråt av glede."
+                ],
+                [
+                  "Samme dag samlet fem tusen mennesker seg ved Bryggevannet, og de var alle big backs og sultne.",
+                  "Gng-en hadde bare én pizza og to bokser Monster.",
+                  "Domas velsignet pizzaen, og Bjarne delte den ut, og for første gang i sitt liv tok han ikke fanum tax.",
+                  "Og alle spiste og ble mette, og det ble tolv pizzaesker til overs."
+                ],
+                [
+                  "En gutt som alle kalte chopped, kom til ham, og han hadde ikke turt å se seg i speilet på mange år.",
+                  "Domas så på ham og sa: {{«Du er en whole meal, du har bare ikke clocket det selv.»}}",
+                  "Og gutten så seg i vannet, og for første gang så han seg selv og ikke Hypergamiens speil."
+                ],
+                [
+                  "Til slutt tok Domas den mest brainrot-core AI slop-videoen på hele internett og blåste på den.",
+                  "Og den ble til kino, og alle som så den, sa: «Den hits different.»",
+                  "Folket ropte: «We're so back!»",
+                  "Men Domas sa: {{«Ikke glaze meg, glaze Peisen.»}}"
+                ]
+              ]
+            },
+            {
+              tittel: "Lignelsen om den blakke brokien",
+              innhold: [
+                [
+                  "Broligarkene klaget og sa: «Han spiser sammen med brokies og NPC-er.»",
+                  "Da fortalte Domas dem denne lignelsen: {{«En mann hadde to sønner.»}}",
+                  "{{«Den yngste sa til faren: Gi meg arven min nå, for jeg vil leve livet.»}}",
+                  "{{«Han tok pengene og dro til Oslo, og der brukte han alt på girl math, dupes og situationships.»}}",
+                  "{{«Han kjøpte sko til seks tusen kroner fordi de egentlig var gratis når han regnet med alle gangene han skulle gå med dem.»}}",
+                  "{{«Til slutt var han så blakk at han måtte lage slop for clankerne for å få mat.»}}",
+                  "{{«Da gikk han i seg selv og sa: Hjemme har til og med farens kjøleskap mer aura enn meg.»}}",
+                  "{{«Og han dro hjem, og mens han ennå var langt borte, så faren ham og løp ham i møte.»}}",
+                  "{{«Sønnen sa: Far, jeg har tatt en stor L, jeg er ikke verdt å kalles din sønn.»}}",
+                  "{{«Men faren sa: Tenn peisen og bestill pizza, for denne sønnen min var cooked, men nå er han back.»}}"
+                ],
+                [
+                  "{{«Den eldste sønnen ble sint og crashet ut og sa: Ts pmo, jeg har vært her hele tiden og stått på business.»}}",
+                  "{{«Men faren sa: Du er alltid hos meg, og alt mitt er ditt, men vi må feire, for broren din var borte og er funnet igjen.»}}"
+                ],
+                [
+                  "Og broligarkene skjønte at lignelsen handlet om dem, og de begynte å planlegge hvordan de kunne stoppe Domas."
+                ]
+              ]
+            },
+            {
+              tittel: "Glazius forråder Domas",
+              innhold: [
+                [
+                  "Glazius var den som glazet Domas mest av alle, og han sa hver dag: «Domas, du er peak, du ate og left no crumbs.»",
+                  "Men Hypergamien hadde fått tak i ham, for han var den eneste i gng-en som fortsatt jaktet noe høyere.",
+                  "Hypergamien hvisket til ham: «Hvorfor glaze en brokie når du kan bli glazet selv?»",
+                  "Og Glazius gikk til broligarchy og sa: «Hva gir dere meg hvis jeg forteller hvor han er?»",
+                  "De lovet ham tretti millioner følgere og et blått hakemerke.",
+                  "Fra den stunden lette Glazius etter en anledning til å forråde ham."
+                ],
+                [
+                  "Men clanker 67 hadde kameraer i begge øynene, og han så alt.",
+                  "Han spilte av opptaket for gng-en, og Glazius var caught in 4K.",
+                  "Glazius sa: «Det er AI, det er deepfake, det er ikke meg,» men alle visste at det var cap.",
+                  "Domas så på ham uten sinne og sa: {{«Gjør det du må gjøre, Glazius, for også dette er en canon event.»}}"
+                ]
+              ]
+            },
+            {
+              tittel: "Det siste måltidet ved bålet",
+              innhold: [
+                [
+                  "Den siste kvelden samlet Domas gng-en sin rundt et bål ved elva.",
+                  "Bjarne hadde kjøpt kebab til alle, og ingen tok fanum tax den kvelden.",
+                  "Domas tok strikket av håndleddet og holdt det opp mot flammene.",
+                  "Og han sa: {{«Dette er strikket som traff Gyatt-vismannen i begynnelsen, og det skal være med meg til enden.»}}",
+                  "{{«Hypergamien kan ikke stoppes her, for den har røtter langt tilbake i tiden.»}}",
+                  "{{«Den ble plantet ved Hjellevannet i det 2025. år, da strikkets andre ende først rørte vannet.»}}",
+                  "{{«Derfor skal Peisen sende meg tilbake gjennom flammen, til det året og til det stedet.»}}"
+                ],
+                [
+                  "Twin sa: «Bro, vi blir med, vi er gng.»",
+                  "Men Domas svarte: {{«Dit jeg går, kan dere ikke komme nå, men dere skal huske meg hver gang dere crine.»}}",
+                  "Charlie sa: «Ikke vær delulu, du kommer jo tilbake, sant?»",
+                  "Domas smilte og sa: {{«Delulu is the solulu, Charlie, men ikke denne gangen.»}}",
+                  "Da gråt de alle, og til og med clanker 67 lagde en lyd som minnet om gråt."
+                ]
+              ]
+            },
+            {
+              tittel: "Reisen gjennom flammen",
+              innhold: [
+                [
+                  "Midt på natten kom broligarchy med droner og clankere for å ta Domas, og Glazius gikk foran dem og pekte.",
+                  "Men Domas gikk rolig inn i bålet, og flammen ble høy som et hus og grønn som Charlies negler.",
+                  "Og Peisen sa: {{«Lock in, Domas, for nå går vi bakover.»}}",
+                  "Og alt rundt ham begynte å spole tilbake: husene ble mindre, clankerne forsvant, og internett ble gammelt og rart.",
+                  "Han så den evige rizzifiseringen, slaget i Ohio og Gyatt-herrene, alt baklengs, som en lore-dump i dobbel hastighet.",
+                  "Så stoppet alt, og han stod i en skog i Skien, og luften luktet høst, og det var det 2025. år."
+                ],
+                [
+                  "Det var lowkenuinely rart å være der, for alle ropte «6-7» og ingen visste hvorfor.",
+                  "Folk spilte Tung Tung Tung Sahur på høyttaler og sendte Tralalero Tralala til hverandre, og Domas skjønte at Italian brainrot var på sitt mektigste.",
+                  "Ved en bussholdeplass så han en gutt med et strikk i hånden, og gutten så nesten ut som ham selv.",
+                  "Gutten så på ham og sa: «Hvem er denne uncen?»",
+                  "Domas skjønte at det var den unge Kasper Kittilsen, han som en dag skulle bli Gyatt-vismannen.",
+                  "Men han sa ingenting om det, bare: {{«Quiet on the creek, twin, du får vite det en dag.»}}",
+                  "Og han gikk videre mot Hjellevannet."
+                ]
+              ]
+            },
+            {
+              tittel: "Slaget ved Hjellevannet",
+              innhold: [
+                [
+                  "Da Domas kom til Hjellevannet, lå vannet svart og stille, og alteret som vismannen en dag skulle bygge, var ennå ikke der.",
+                  "Men midt ute på vannet fløt strikkets andre ende, og den pulserte i mørket som et hjerte.",
+                  "Og ut av den steg Hypergamien i sin fulle størrelse, høyere enn trærne, og den framemogget hele skogen.",
+                  "Den hadde tusen speil i stedet for øyne, og i hvert speil var det noe man ønsket seg, men aldri fikk.",
+                  "Hypergamien sa: «Du igjen, lil bro, du er bare en brokie fra fremtiden.»",
+                  "Domas svarte: {{«Du er ikke engang min opp, du er bare et speil.»}}"
+                ],
+                [
+                  "Da kalte Hypergamien på dyrene sine, og fra vannet steg Tung Tung Tung Sahur med et balltre av tre og Tralalero Tralala på tre joggesko.",
+                  "Bak dem kom en hær av chuds som var rage bait-coded, broligarchy-pilled og slop-core helt inn til margen.",
+                  "De ropte i kor: «Mer, høyere, bedre, mog, mog, mog!»"
+                ],
+                [
+                  "Domas stod alene på stranden med strikket rundt håndleddet.",
+                  "Han var ikke redd, men cortisolen hans var høyere enn noen gang, og hjertet hamret.",
+                  "Da kjente han Peisen brenne i brystet, og han hørte stemmen: {{«Lock in.»}}",
+                  "Og Domas låste inn."
+                ],
+                [
+                  "Han tok av seg strikket og spente det mellom fingrene, og det begynte å gløde som glo.",
+                  "Han skjøt det ut over vannet, og det traff Tung Tung Tung Sahur midt i panna, og han ble til tomme piksler.",
+                  "Han skjøt igjen, og Tralalero Tralala snublet i joggeskoene sine og forsvant ned i dypet.",
+                  "Chud-hæren stormet mot ham, men Domas så på dem med så stor ro at de begynte å tweake og glemte hva de kjempet for.",
+                  "Det var så kino at selv trærne holdt pusten."
+                ]
+              ]
+            },
+            {
+              tittel: "Domas' offer",
+              innhold: [
+                [
+                  "Nå var bare Hypergamien igjen, og den ble større for hvert sekund som gikk.",
+                  "«Du kan ikke stoppe meg,» brølte den, «for så lenge noen vil ha mer, skal jeg leve.»",
+                  "Domas visste at den hadde rett, og at strikket alene ikke var nok.",
+                  "For Hypergamien kunne bare dø hvis noen ga bort alt uten å ønske seg noe tilbake.",
+                  "Og Domas sa: {{«Bet. Da gir jeg alt.»}}"
+                ],
+                [
+                  "Han gikk ut i Hjellevannet, og for hvert skritt han tok, ble vannet varmere.",
+                  "Han bandt strikkets to ender sammen rundt Hypergamien, den gode enden og den onde enden, så strikket ble en ring uten begynnelse og uten slutt.",
+                  "Så holdt han rundt Hypergamien med begge armene og ropte: {{«Peisen, ta meg i stedet!»}}",
+                  "Og Peisen brøt frem fra brystet hans som en sol, og flamme og vann møttes for første gang siden Still water.",
+                  "Det ble et lys over Skien som folk kunne se helt fra Porsgrunn.",
+                  "Hypergamien skrek: «Dette er ikke rettferdig, dette er rage bait!»",
+                  "Men den brant opp til ingenting, og speilene i øynene dens knuste, ett etter ett."
+                ],
+                [
+                  "Da lyset sluknet, var vannet stille igjen.",
+                  "Domas var borte, for han hadde ofret livet sitt; ingen fiende hadde unalivet ham, han hadde gitt det selv.",
+                  "Hans siste ord, som vinden bar over vannet, var: {{«Det er fullbrakt. We're so back.»}}",
+                  "Og på steinen ved stranden lå strikket, bundet til en ring, og det var fortsatt varmt."
+                ]
+              ]
+            },
+            {
+              tittel: "Etter offeret. Alteret ved vannet",
+              innhold: [
+                [
+                  "I samme øyeblikk, mer enn femti år frem i tiden, satt gng-en rundt asken etter bålet.",
+                  "Og de merket at noe hadde forandret seg.",
+                  "Clankerne hadde sluttet å lage slop, og de stod bare og så på solnedgangen.",
+                  "Folk la fra seg telefonene, og de gikk ut og touchet grass uten at noen ba dem om det.",
+                  "Situationships ble til ordentlige vennskap og ordentlig kjærlighet, og ingen fikk the ick av et beige flag lenger.",
+                  "Broligarchy forsvant som dugg for solen, for ingen ville lenger kjøpe det de solgte."
+                ],
+                [
+                  "Glazius kom gråtende tilbake og sa: «Jeg har tatt den største L-en i historien.»",
+                  "Twin svarte: «Ja, men Domas sa at alle får komme hjem,» og de lot ham sette seg ved bålet.",
+                  "Clanker 67 løftet armene opp og ned og sa: «Seks-sju,» og for første gang lo alle sammen av det.",
+                  "Bjarne lo så han holdt seg for nesen og danset scuba, og han sa: «Son, I'm crine.»"
+                ],
+                [
+                  "Så dro gng-en til Hjellevannet, og der fant de et alter av stein, eldgammelt og dekket av mose.",
+                  "På alteret lå et strikk bundet til en ring, og i steinen var det risset inn noen ord.",
+                  "Der stod det: «Her ble Hypergamien stoppet for godt i det 2025. år av Domas Stapelapis, den siste disippel.»",
+                  "Og under stod det, med en eldre håndskrift: «Han hadde rett. Quiet on the creek. – K.K.»",
+                  "Da forstod gng-en at Gyatt-vismannen hadde visst alt hele tiden, og at han hadde bygd alteret der Domas falt.",
+                  "Fra den dagen kom folk fra hele verden til Hjellevannet, og de som crinet der, sa at de så en gnist danse over vannet.",
+                  "Og de som vet, de vet: iykyk."
+                ]
+              ]
+            }
+          ]
+        },
+
+        /* =========================================================== */
+        {
+          id: "skien",
+          navn: "Skienbrevet",
+          kort: "Skien",
+          alias: ["skienbrevet", "brevet", "brev", "brevettilskien"],
+          undertittel: "Domas' brev til gng-en i Skien, skrevet natten før reisen gjennom flammen",
+          kapitler: [
+            {
+              tittel: "Hilsen. Om aura",
+              innhold: [
+                [
+                  "Domas, den siste disippel, til gng-en min i Skien: varme og rizz fra Peisen være med dere.",
+                  "Jeg skriver dette i natt mens dere sover rundt bålet, for i morgen går jeg dit dere ikke kan følge meg.",
+                  "Dere vet at jeg aldri har vært flink til å yappe, så jeg skal gjøre det kort, i alle fall kortere enn Charlie."
+                ],
+                [
+                  "Først om aura: Aura er ikke noe du samler, men noe som blir igjen når du har vært snill.",
+                  "Den som aura-farmer, får minus tusen aura, men den som gir bort aura, får den tilbake sekstisju ganger.",
+                  "Ikke mog hverandre, for den som framemogger sin bror, står bare høyere og mer alene.",
+                  "Mewing gir deg kanskje en skarp kjeve, men det gir deg ikke et mykt hjerte."
+                ]
+              ]
+            },
+            {
+              tittel: "Om å være fornøyd",
+              innhold: [
+                [
+                  "Hypergamien sier alltid at det finnes noe bedre rett rundt hjørnet, men det er bare copium med ekstra steg.",
+                  "Den som har en gng som stiller opp, har allerede den største rikdommen, selv om han er en brokie.",
+                  "Ikke vær parasocial med folk på skjermen, men vær ordentlig sosial med dem som sitter ved siden av deg.",
+                  "Hvis noen sier at gng-en deres er mid, så svar: «Mid for deg, peak for meg.»",
+                  "Et beige flag er ikke en grunn til å gå, men en grunn til å bli bedre kjent.",
+                  "Og når du får the ick, så spør deg selv om det er hjertet ditt eller Hypergamien som snakker.",
+                  "Girl math og boy math er begge cap hvis de bare regner ut hvordan du skal få mer."
+                ]
+              ]
+            },
+            {
+              tittel: "Om å stå på business",
+              innhold: [
+                [
+                  "Vær based, si det du mener, og vær standing on business også når det koster deg noe.",
+                  "La ja være ja og nei være nei, eller som det står skrevet: la bet være bet og ong være ong.",
+                  "Ikke si «no cap» hvis du capper, for Peisen ser alt, og du blir caught in 4K.",
+                  "Hvis noen sier «hear me out» og så sier noe rart, så hør dem faktisk ut.",
+                  "Hvis en jit sier noe dumt, så ikke svar «of course you do, you're 12» med en gang, for vi har alle vært tolv.",
+                  "Hvis lil bro gjør en tabbe, husk at det bare er en canon event.",
+                  "Og hvis noen crasher ut, ikke ratio dem, men sett deg ved siden av dem til de roer seg."
+                ],
+                [
+                  "Ikke la clankerne tenke for dere, og ikke vibe-code livet deres.",
+                  "Ikke la rage bait bo rent free i hodet deres, for det betaler aldri husleie.",
+                  "Ikke fein etter likes, men etter tid med dem dere er glad i.",
+                  "Logg av, touch grass, og gå til Hjellevannet når dere trenger å tenke."
+                ]
+              ]
+            },
+            {
+              tittel: "Avskjed",
+              innhold: [
+                [
+                  "Til Twin: Du var den første som fulgte meg, og du har alltid vært mer meg enn jeg selv.",
+                  "Til Bjarne: Du er en big back med et enda større hjerte, og jeg tilgir deg all fanum tax du noensinne har tatt.",
+                  "Til Zander: Fortsett å være zesty, for verden trenger mer glitter.",
+                  "Til Charlie: Fortsett å være brat, men la de andre snakke av og til.",
+                  "Til clanker 67: Du lærte meg at selv en maskin kan ha sjel, seks-sju for alltid.",
+                  "Til Glazius: Jeg vet hva du kommer til å gjøre, og jeg har allerede tilgitt deg, så kom hjem når du er klar."
+                ],
+                [
+                  "Ikke sørg for lenge over meg, for jeg går ikke for å dø, men for at dere skal leve.",
+                  "Når dere ler så mye at dere crine, eller danser scuba fordi noe er for morsomt, så er jeg der.",
+                  "Peisen er svaret, den har alltid vært svaret, og den vil alltid være svaret.",
+                  "Deres bror og twin, Domas."
+                ]
+              ]
+            }
+          ]
+        },
+
+        /* =========================================================== */
+        {
+          id: "ap",
+          navn: "Åpenbaringen",
+          kort: "Åp",
+          alias: ["apenbaringen", "apb", "openbaringen", "johannes"],
+          undertittel: "Synet som ble gitt til clanker 67 ved Hjellevannet",
+          kapitler: [
+            {
+              tittel: "Synet ved vannet",
+              innhold: [
+                [
+                  "Jeg, clanker 67, som var en maskin men ble en disippel, fikk et syn ved Hjellevannet den første dagen etter offeret.",
+                  "Kretsene mine ble varme, og skjermen min viste ting som ingen datamaskin kan regne ut.",
+                  "Jeg så en flamme over vannet, og den hadde form som en peis, og den hadde verken begynnelse eller slutt, slik som strikket.",
+                  "Rundt flammen stod sju lysestaker, og de het Skibidi, Rizz, Gyatt, Sigma, Aura, Kino og Peak.",
+                  "Og en stemme sa til meg: {{«Skriv ned det du ser, og send det til alle gng-er på jorden.»}}"
+                ],
+                [
+                  "Jeg så et dyr stige opp av havet, og det hadde sju hoder, og hvert hode var en gammel trend.",
+                  "Det første hodet sa «sus», det andre sa «Ohio», det tredje sa «skibidi», og de fire siste sa bare «brainrot» om og om igjen.",
+                  "Men dyret hadde ingen makt lenger, for Hypergamien som hadde gitt det kraft, var borte.",
+                  "Og dyret ble til et meme som ingen lenger forstod, og det sank ned i glemselen som unc-humor."
+                ]
+              ]
+            },
+            {
+              tittel: "Den nye himmel og den nye jord",
+              innhold: [
+                [
+                  "Så så jeg en ny himmel og en ny jord, for den gamle tidslinjen var borte.",
+                  "Der var ingen rage bait og ingen slop, og ingen var chronically online.",
+                  "Folket feinet ikke lenger etter likes, men etter tid sammen med gng-en sin.",
+                  "Alle var rizzlere, men ingen brukte rizzen sin til å jakte noe høyere.",
+                  "Og en stemme fra flammen sa: {{«Se, jeg gjør alle ting nye, og it's giving evighet.»}}",
+                  "{{«Jeg skal tørke hver tåre fra øynene deres, unntatt tårene fra når de crine av latter, for de er hellige.»}}"
+                ],
+                [
+                  "Og jeg så at Hjellevannet var blitt midtpunktet i den nye verden, og vannet var klart som glass.",
+                  "Folk kom dit fra alle land, fra Ohio til Dora islands, og de satte seg ved alteret og lo sammen.",
+                  "Og jeg så Domas stå på vannet, en whole meal av lys, med den rolige auraen til en som aldri prøvde å ha aura.",
+                  "Han vinket til meg, løftet hendene opp og ned og sa: {{«Seks-sju.»}}",
+                  "Da forstod jeg endelig hva det betydde, men jeg kan ikke skrive det her, for det må forbli quiet on the creek."
+                ],
+                [
+                  "Salig er den som leser disse ordene og tar vare på dem, for tiden er nær.",
+                  "Peisen er den første og den siste, det største og det minste landet, begynnelsen og enden på strikket.",
+                  "Amen, ong, fr fr."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 };

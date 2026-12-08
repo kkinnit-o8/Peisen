@@ -155,6 +155,14 @@
     <path fill="#5b1710" opacity=".55" d="M50 83 C45 82 42 77 44 72 C45 69 48 67 48 64 C52 68 55 72 54 77 C54 80 52 82 50 83 Z"/>
   </svg>`;
 
+  function omslagTekst() {
+    const navn = S.testamenter.filter(t => t.boker.length).map(t => t.navn);
+    if (navn.length > 1 && navn.every(n => / Testamente$/.test(n))) {
+      return navn.map(n => n.replace(/ Testamente$/, '')).join(' og ') + ' Testamente';
+    }
+    return navn.join(' · ');
+  }
+
   function makePage(kind) {
     const p = el('div', 'side ' + kind);
     if (kind.split(' ').includes('tekst')) {
@@ -173,7 +181,7 @@
           <div class="om-topp gull">Den Hellige Skrift</div>
           <div class="om-tittel gull">Peisen</div>
           ${EMBLEM()}
-          <div class="om-bunn gull">${esc(S.testamenter.filter(t => !t.kommer).map(t => t.navn).join(' · '))}</div>
+          <div class="om-bunn gull">${esc(omslagTekst())}</div>
         </div>`;
         break;
       case 'forsats':
@@ -183,16 +191,16 @@
       case 'tittel': {
         p.classList.add('tittel-side');
         p.dataset.navn = 'Tittelblad';
-        const gt = S.testamenter[0];
+        const deler = S.testamenter.filter(t => t.boker.length)
+          .map(t => `<div class="ts-mellom">${esc(t.navn)}</div><div class="ts-boker">${t.boker.map(b => esc(b.navn)).join(' · ')}</div>`)
+          .join('<div class="ts-kursiv">og</div>');
         p.innerHTML = `
           <div class="ts-liten">Den Hellige Skrift</div>
           <div class="ts-strek"></div>
           <div class="ts-stor">Peisen</div>
           <div class="ts-kursiv">som inneholder</div>
-          <div class="ts-mellom">${esc(gt.navn)}</div>
-          <div class="ts-boker">${gt.boker.map(b => esc(b.navn)).join(' · ')}</div>
+          ${deler}
           ${EMBLEM('liten')}
-          <div class="ts-kursiv">${esc(gt.undertittel || '')}</div>
           <div class="ts-fot">«Did you pray today?»</div>`;
         p.querySelector('.emblem').style.filter = 'none';
         break;
@@ -663,6 +671,7 @@
 
     // bokmerkebånd
     baand.style.opacity = spread && K > 0 && K < MAXK ? '1' : '0';
+    dagens.classList.toggle('vis', K === 0);
 
     // bunnlinje
     glider.max = String(MAXK);
@@ -867,7 +876,10 @@
     innholdKnapp.setAttribute('aria-expanded', String(apen));
     if (apen) setTimeout(() => $('#skuff-lukk').focus(), 50);
   }
-  innholdKnapp.addEventListener('click', () => apneSkuff(!skuff.classList.contains('apen')));
+  innholdKnapp.addEventListener('click', () => {
+    if (typeof apnePersoner === 'function') apnePersoner(false);
+    apneSkuff(!skuff.classList.contains('apen'));
+  });
   $('#skuff-lukk').addEventListener('click', () => apneSkuff(false));
   skuff.addEventListener('click', e => {
     if (e.target === skuff) { apneSkuff(false); return; }
@@ -877,6 +889,153 @@
       setTimeout(() => {
         gotoAnchor(b.dataset.gaa);
         if (KBYID.has(b.dataset.gaa)) history.replaceState(null, '', '#' + b.dataset.gaa);
+      }, 180);
+    }
+  });
+
+
+  /* =============================================================
+     8b. Et tilfeldig vers på forsiden
+     ============================================================= */
+  const versHTML = v => wordsHTML(v.words, 0, v.words.length);
+  const dagens = $('#dagens');
+  const KANDIDATER = VERSES.filter(v => v.plain.length >= 45 && v.plain.length <= 190);
+  let dagensVers = null;
+
+  function nyttVers() {
+    if (!KANDIDATER.length) return;
+    let v;
+    do { v = KANDIDATER[Math.floor(Math.random() * KANDIDATER.length)]; }
+    while (KANDIDATER.length > 1 && v === dagensVers);
+    dagensVers = v;
+    const t = $('#dagens-tekst');
+    const html = versHTML(v).trim();
+    t.innerHTML = /^(<span[^>]*>)?«/.test(html) ? html : '«' + html + '»';
+    $('#dagens-ref').textContent = `${v.bok.navn} ${v.kap.nr}:${v.nr}`;
+  }
+
+  function plasserDagens() {
+    const W = scene.clientWidth;
+    const H = scene.clientHeight;
+    const side = SPREAD() ? (W - PW) / 2 : 0;
+    const cw = Math.min(380, side - 70);
+    const ved = cw >= 240;
+    dagens.classList.toggle('ved-siden', ved);
+    dagens.classList.toggle('over', !ved);
+    if (ved) {
+      dagens.style.width = cw + 'px';
+      dagens.style.left = Math.max(20, side - cw - 44) + 'px';
+      dagens.style.bottom = '';
+    } else {
+      const w = Math.min(PW - 28, 440);
+      dagens.style.width = w + 'px';
+      dagens.style.left = ((W - w) / 2) + 'px';
+      dagens.style.bottom = Math.max(8, (H - PH) / 2 + PH * 0.06) + 'px';
+    }
+  }
+
+  $('#dagens-ny').addEventListener('click', nyttVers);
+  const lesDagens = () => {
+    if (!dagensVers) return;
+    gotoAnchor(dagensVers.id, { highlight: true });
+    history.replaceState(null, '', '#' + dagensVers.id);
+  };
+  $('#dagens-les').addEventListener('click', lesDagens);
+  $('#dagens-ref').addEventListener('click', lesDagens);
+
+  /* =============================================================
+     8c. Personene i skriften
+     ============================================================= */
+  const personerEl = $('#personer');
+  const personerKnapp = $('#knapp-personer');
+  const personerInnhold = $('#personer-innhold');
+
+  const PERS = (window.PERSONER || []).map(p => {
+    const sier = [];
+    (p.sier || []).forEach(s => {
+      const m = s.match(/^(.+)-(\d+)-(\d+)(?::(\d+))?$/);
+      if (!m) return;
+      const til = m[4] ? +m[4] : +m[3];
+      for (let n = +m[3]; n <= til; n++) {
+        const v = VBYID.get(`${m[1]}-${m[2]}-${n}`);
+        if (v && !sier.includes(v)) sier.push(v);
+      }
+    });
+    const sierSet = new Set(sier);
+    let nevnt = [];
+    let antallNevnt = 0;
+    if (p.nevnt) {
+      const re = new RegExp(p.nevnt);
+      const alle = VERSES.filter(v => re.test(v.plain));
+      antallNevnt = alle.length;
+      nevnt = alle.filter(v => !sierSet.has(v));
+    } else {
+      const re = new RegExp(p.navn);
+      antallNevnt = VERSES.filter(v => re.test(v.plain)).length;
+    }
+    return Object.assign({}, p, { sierV: sier, nevntV: nevnt, antallNevnt });
+  });
+
+  const initial = n => esc(n.trim()[0] || '?');
+
+  function visPersonListe() {
+    personerInnhold.innerHTML =
+      `<p class="pers-intro">Trykk på en person for å se hva de sier og hvor de er nevnt i skriften.</p>
+       <div class="pers-liste">${PERS.map(p => {
+        const tall = [];
+        if (p.sierV.length) tall.push(`${p.sierV.length} ${p.sierV.length === 1 ? 'replikk' : 'replikker'}`);
+        if (p.antallNevnt) tall.push(`nevnt i ${p.antallNevnt} vers`);
+        return `<button class="pers-kort" type="button" data-person="${esc(p.id)}">
+          <span class="pers-init">${initial(p.navn)}</span>
+          <span class="pers-tekst"><b>${esc(p.navn)}</b><small>${esc(p.tittel)}</small><em>${tall.join(' · ')}</em></span>
+        </button>`;
+      }).join('')}</div>`;
+    personerInnhold.parentElement.scrollTop = 0;
+  }
+
+  function visPerson(id) {
+    const p = PERS.find(x => x.id === id);
+    if (!p) return;
+    const linje = v => `<button class="pers-vers" type="button" data-gaa="${v.id}">
+        <span class="pv-tekst">${versHTML(v)}</span><span class="pv-ref">${esc(v.ref)}</span></button>`;
+    let h = `<button class="pers-tilbake" type="button" data-tilbake>‹ Alle personer</button>
+      <div class="pers-hode"><span class="pers-init stor">${initial(p.navn)}</span>
+        <div><h3>${esc(p.navn)}</h3><div class="pers-tittel">${esc(p.tittel)}</div></div></div>
+      <p class="pers-om">${esc(p.om)}</p>`;
+    if (p.sierV.length) {
+      h += `<h4>Ord fra ${esc(p.navn)}<span>${p.sierV.length}</span></h4>${p.sierV.map(linje).join('')}`;
+    }
+    if (p.nevnt) {
+      if (p.nevntV.length) h += `<h4>Nevnt i skriften<span>${p.nevntV.length}</span></h4>${p.nevntV.map(linje).join('')}`;
+    } else {
+      h += `<p class="pers-om"><i>${esc(p.navn)} er nevnt i ${p.antallNevnt} av skriftens ${VERSES.length} vers, for ${esc(p.navn)} er alt og ingenting.</i></p>`;
+    }
+    personerInnhold.innerHTML = h;
+    personerInnhold.parentElement.scrollTop = 0;
+  }
+
+  function apnePersoner(apen) {
+    personerEl.classList.toggle('apen', apen);
+    personerEl.setAttribute('aria-hidden', String(!apen));
+    personerKnapp.setAttribute('aria-expanded', String(apen));
+    if (apen) setTimeout(() => $('#personer-lukk').focus(), 50);
+  }
+  personerKnapp.addEventListener('click', () => {
+    apneSkuff(false);
+    apnePersoner(!personerEl.classList.contains('apen'));
+  });
+  $('#personer-lukk').addEventListener('click', () => apnePersoner(false));
+  personerEl.addEventListener('click', e => {
+    if (e.target === personerEl) { apnePersoner(false); return; }
+    if (e.target.closest('[data-tilbake]')) { visPersonListe(); return; }
+    const kort = e.target.closest('[data-person]');
+    if (kort) { visPerson(kort.dataset.person); return; }
+    const g = e.target.closest('[data-gaa]');
+    if (g) {
+      apnePersoner(false);
+      setTimeout(() => {
+        gotoAnchor(g.dataset.gaa, { highlight: true });
+        history.replaceState(null, '', '#' + g.dataset.gaa);
       }, 180);
     }
   });
@@ -894,8 +1053,8 @@
   document.addEventListener('keydown', e => {
     if (e.target.closest('input, textarea')) return;
     if (e.altKey || e.ctrlKey || e.metaKey) return;
-    if (e.key === 'Escape') { apneSkuff(false); return; }
-    if (skuff.classList.contains('apen')) return;
+    if (e.key === 'Escape') { apneSkuff(false); apnePersoner(false); return; }
+    if (skuff.classList.contains('apen') || personerEl.classList.contains('apen')) return;
     switch (e.key) {
       case 'ArrowRight': case 'PageDown': next(); e.preventDefault(); break;
       case 'ArrowLeft': case 'PageUp': prev(); e.preventDefault(); break;
@@ -1043,6 +1202,7 @@
     baand.style.height = Math.round(PW * 0.15) + 'px';
 
     ANIM.clear();
+    plasserDagens();
     PAGES = paginate();
     build();
     maal.innerHTML = '';
@@ -1121,6 +1281,8 @@
   /* --- oppstart --- */
   async function start() {
     byggSkuff();
+    visPersonListe();
+    nyttVers();
     gnister();
     const vent = ms => new Promise(r => setTimeout(r, ms));
     if (document.fonts && document.fonts.load) {

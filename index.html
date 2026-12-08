@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Peisen – Den Hellige Skrift</title>
   <meta name="claude:search" content="Den hellige skriften for Peisen-troen, laget som en fysisk bok i skinn som man blar i med ekte sidevending. Teksten er delt inn i bøker, kapitler og nummererte vers som i Bibelen, med innholdsfortegnelse, søk og lenker til enkeltvers. Ligner en gammel bibel med gullskrift ved en flammende peis.">
-  <meta name="description" content="Den hellige skrift for Peisen-troen. Det Gamle Testamente: Første Peisebok og Krønikeboken.">
+  <meta name="description" content="Den hellige skrift for Peisen-troen. Det Gamle og Det Nye Testamente, om Kasper Kittilsen, Domas Stapelapis og den evige flammen.">
   <meta name="theme-color" content="#1a0b06">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,11 +20,14 @@
     <button id="knapp-innhold" class="knapp" type="button" aria-controls="skuff" aria-expanded="false">
       <span aria-hidden="true">☰</span><span class="knapp-tekst">Innhold</span>
     </button>
+    <button id="knapp-personer" class="knapp" type="button" aria-controls="personer" aria-expanded="false">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 19.5c.6-3.6 3.2-5.6 6.2-5.6s5.6 2 6.2 5.6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.6 14.3c2.9-.3 5 1.4 5.6 4.6"/></svg><span class="knapp-tekst">Personer</span>
+    </button>
     <button id="merke" class="merke" type="button" title="Lukk boken">
       <span class="merke-navn">Peisen</span><span class="merke-sub">Den Hellige Skrift</span>
     </button>
     <form id="sok-skjema" class="sok" role="search" autocomplete="off">
-      <input id="sok" type="search" placeholder="Søk, eller skriv f.eks. Krøn 3:5" aria-label="Søk i skriften eller gå til et vers">
+      <input id="sok" type="search" placeholder="Søk, f.eks. Dom 16:8" aria-label="Søk i skriften eller gå til et vers">
       <div id="sok-treff" class="sok-treff" hidden></div>
     </form>
   </header>
@@ -37,6 +40,15 @@
       <div class="baand" id="baand" aria-hidden="true"></div>
       <div id="bok" class="bok" aria-live="polite"></div>
     </div>
+    <aside id="dagens" class="dagens" aria-label="Et tilfeldig vers fra skriften">
+      <div class="dagens-topp">Et ord fra Peisen</div>
+      <blockquote id="dagens-tekst"></blockquote>
+      <button id="dagens-ref" class="dagens-ref" type="button"></button>
+      <div class="dagens-knapper">
+        <button id="dagens-ny" class="knapp" type="button">Nytt vers</button>
+        <button id="dagens-les" class="knapp" type="button">Les i boken</button>
+      </div>
+    </aside>
   </main>
 
   <nav class="bunn" aria-label="Bla i boken">
@@ -62,10 +74,21 @@
     </div>
   </aside>
 
+  <aside id="personer" class="skuff" aria-hidden="true">
+    <div class="skuff-panel" role="dialog" aria-label="Personer i skriften">
+      <div class="skuff-topp">
+        <h2>Personer</h2>
+        <button id="personer-lukk" class="knapp" type="button" aria-label="Lukk">✕</button>
+      </div>
+      <div id="personer-innhold"></div>
+    </div>
+  </aside>
+
   <div id="maal" class="maal" aria-hidden="true"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="js/skriften.js"></script>
+  <script src="js/personer.js"></script>
   <script src="js/bok.js"></script>
 </body>
 </html>

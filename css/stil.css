@@ -775,3 +775,148 @@ button { font: inherit; color: inherit; }
   body::before { animation: none; }
   .ramme, .bok-skygge, .skuff-panel { transition-duration: .01s; }
 }
+
+/* ---------------- ikon i knapp ---------------- */
+.knapp .ikon {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+/* ---------------- tilfeldig vers på forsiden ---------------- */
+.dagens {
+  position: absolute;
+  z-index: 10;
+  padding: 22px 24px 20px;
+  border: 1px solid rgba(216, 178, 90, .5);
+  border-radius: 6px;
+  background: linear-gradient(180deg, rgba(40, 16, 8, .88), rgba(22, 9, 4, .92));
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .55), inset 0 0 0 4px rgba(216, 178, 90, .08);
+  color: #f6e7c6;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .45s, transform .45s;
+}
+.dagens.ved-siden { top: 50%; transform: translate(-14px, -50%); }
+.dagens.ved-siden.vis { transform: translate(0, -50%); }
+.dagens.over { transform: translateY(12px); padding: 16px 18px 14px; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.dagens.over.vis { transform: none; }
+.dagens.vis { opacity: 1; pointer-events: auto; }
+.dagens-topp {
+  font-family: Cinzel, serif;
+  font-size: 12px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--gull);
+}
+.dagens blockquote {
+  margin: 12px 0 10px;
+  font-size: 20px;
+  line-height: 1.4;
+  font-style: italic;
+  text-wrap: pretty;
+}
+.dagens .rod { color: #ff9a7a; }
+.dagens.over blockquote { font-size: 17px; margin: 8px 0 6px; }
+.dagens-ref {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: var(--gull-2);
+  font-family: Cinzel, serif;
+  font-size: 13px;
+  letter-spacing: .06em;
+  text-decoration: underline;
+  text-decoration-color: rgba(216, 178, 90, .4);
+  text-underline-offset: 3px;
+}
+.dagens-knapper { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.dagens.over .dagens-knapper { margin-top: 10px; }
+.dagens-knapper .knapp { font-size: 14px; }
+
+/* ---------------- personer ---------------- */
+.pers-intro { font-style: italic; color: var(--blekk-2); font-size: 15px; margin: 10px 0 14px; }
+.pers-liste { display: grid; gap: 8px; }
+.pers-kort {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid rgba(109, 81, 54, .3);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, .35);
+  color: var(--blekk);
+  cursor: pointer;
+  min-height: 44px;
+}
+.pers-kort:hover { border-color: var(--rod); background: rgba(255, 255, 255, .6); }
+.pers-init {
+  flex: none;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #8a2a1c, #4a0f09);
+  color: var(--gull-2);
+  font-family: "UnifrakturMaguntia", serif;
+  font-size: 24px;
+  box-shadow: inset 0 0 0 2px rgba(216, 178, 90, .6);
+}
+.pers-init.stor { width: 64px; height: 64px; font-size: 38px; }
+.pers-tekst { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.pers-tekst b { font-size: 17px; }
+.pers-tekst small { font-style: italic; color: var(--blekk-2); font-size: 14px; }
+.pers-tekst em { font-style: normal; font-size: 12.5px; color: var(--rod); margin-top: 2px; }
+.pers-tilbake {
+  border: 0;
+  background: none;
+  color: var(--rod);
+  cursor: pointer;
+  font-size: 15px;
+  padding: 8px 0;
+  margin-top: 6px;
+}
+.pers-hode { display: flex; align-items: center; gap: 14px; margin: 8px 0 6px; }
+.pers-hode h3 { margin: 0; font-family: "UnifrakturMaguntia", serif; font-weight: 400; font-size: 30px; line-height: 1.05; }
+.pers-tittel { font-style: italic; color: var(--blekk-2); font-size: 15px; }
+.pers-om { font-size: 16px; line-height: 1.45; margin: 10px 0 4px; }
+#personer h4 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-family: Cinzel, serif;
+  font-size: 12px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--rod);
+  margin: 22px 0 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(109, 81, 54, .35);
+}
+#personer h4 span { font-family: "EB Garamond", serif; letter-spacing: 0; font-size: 14px; color: var(--blekk-2); }
+.pers-vers {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px dotted rgba(109, 81, 54, .3);
+  background: none;
+  padding: 9px 4px;
+  cursor: pointer;
+  color: var(--blekk);
+  font-size: 16px;
+  line-height: 1.4;
+}
+.pers-vers:hover { background: rgba(255, 255, 255, .4); }
+.pv-ref { display: block; margin-top: 3px; font-family: Cinzel, serif; font-size: 11.5px; letter-spacing: .08em; color: var(--rod); }
+
+@media (max-width: 380px) {
+  .merke { display: none; }
+}
