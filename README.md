@@ -37,15 +37,17 @@ Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen,
 
 ## AI-siden (`ai.html`)
 
-AI-en går via [OpenRouter](https://openrouter.ai). Hele boken (og personene) sendes med hvert spørsmål, så den svarer ut fra det som faktisk står.
+Alle kan bruke AI-en, uten nøkkel eller innlogging. Slik henger det sammen:
 
-**Nøkkelen skal aldri ligge i koden.** Repoet og nettsiden er offentlige, så alle kan lese filene. En nøkkel der kan bli kopiert og brukt på din regning. I stedet:
+```
+ai.html (GitHub Pages)  →  server i Lovable Cloud (edge-funksjonen «spor-skriften»)  →  OpenRouter
+```
 
-1. Lag en nøkkel på **openrouter.ai/keys** (sett gjerne en kredittgrense på den).
-2. Åpne AI-siden og trykk **«Nøkkel og modell»**.
-3. Lim inn nøkkelen og trykk **Lagre**. Den lagres bare i den nettleseren (localStorage) og sendes bare til openrouter.ai.
-
-Standardmodellen er Claude Haiku 5.5, som koster rundt et par øre per spørsmål. Du kan bytte modell i samme vindu. Listen over modeller står øverst i `js/ai.js`.
+- **Serveren** ligger i Lovable-prosjektet «Peisen – server for Spør Skriften». Koden står også i `server/spor-skriften.ts`, og databasetabellen i `server/database.sql`.
+- **OpenRouter-nøkkelen** ligger som hemmeligheten `OPENROUTER_API_KEY` på serveren. Den skal aldri inn i koden her, for repoet og nettsiden er offentlige.
+- **Boka** henter serveren selv fra nettsiden (`js/skriften.js` og `js/personer.js`). Endrer du boka, får AI-en med seg det innen 10 minutter etter at nettsiden er oppdatert.
+- **Grenser**, så ingen kan tømme kontoen: 30 spørsmål per person per time og 500 totalt per døgn. Det kan endres med `MAKS_PER_TIME` og `MAKS_PER_DAG` på serveren. Sett gjerne også en kredittgrense på nøkkelen hos OpenRouter.
+- **Modellen** er Claude Haiku 5.5 (rundt et par øre per spørsmål). Den kan byttes med `OPENROUTER_MODEL` på serveren.
 
 ## Filer
 
@@ -57,7 +59,8 @@ js/personer.js    personene og hvilke vers de sier
 js/bok.js         bokmotoren (sideoppdeling, bla-animasjon, søk)
 ai.html           AI-siden: still spørsmål om boken
 css/ai.css        utseendet til AI-siden
-js/ai.js          AI-en: sender boken og spørsmålet til OpenRouter
+js/ai.js          AI-siden: sender samtalen til serveren og viser svaret
+server/           koden til serveren bak AI-en (kjører i Lovable Cloud)
 ```
 
 ## Legge til nye bøker

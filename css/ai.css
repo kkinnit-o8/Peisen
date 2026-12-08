@@ -4,12 +4,6 @@
    ================================================================ */
 
 [hidden] { display: none !important; }
-.topp .hoyre { margin-left: auto; }
-
-.knapp.mork { background: var(--blekk); color: #fff; }
-.knapp.mork:hover { background: #3a2f25; }
-.knapp.fjern { color: var(--rod-tekst); }
-.knapp.fjern:hover { background: #f6e4dc; }
 
 /* ---------------- samtalen ---------------- */
 .samtale {
@@ -68,21 +62,6 @@
   font-size: 14px;
 }
 .forslag .knapp:hover { background: #fff; border-color: var(--blekk-2); }
-
-.mangler-nokkel {
-  margin: 28px auto 0;
-  max-width: 460px;
-  padding: 18px 22px 20px;
-  background: var(--papir);
-  border: 1px solid var(--linje);
-  border-radius: 16px;
-}
-.mangler-nokkel p {
-  margin: 0 0 14px;
-  color: var(--blekk-2);
-  font-size: 15px;
-  line-height: 1.5;
-}
 
 /* meldinger */
 .meldinger {
@@ -261,92 +240,21 @@
 .skjema.opptatt .send-stopp { display: block; }
 
 .merknad {
-  margin: 8px 0 0;
+  margin: 8px auto 0;
+  max-width: 720px;
   text-align: center;
   font-size: 12px;
   color: var(--blekk-3);
 }
 
-/* ---------------- innstillinger ---------------- */
-.innstillinger {
-  width: min(480px, calc(100vw - 32px));
-  border: 0;
-  border-radius: 18px;
-  padding: 26px 28px 24px;
-  background: var(--papir);
-  color: var(--blekk);
-  box-shadow: 0 30px 80px rgba(40, 25, 10, .3);
-}
-.innstillinger::backdrop {
-  background: rgba(29, 23, 18, .38);
-  -webkit-backdrop-filter: blur(2px);
-  backdrop-filter: blur(2px);
-}
-.innstillinger h2 {
-  font-family: var(--serif);
-  font-weight: 600;
-  font-size: 30px;
-  line-height: 1.1;
-  margin: 0 0 6px;
-}
-.felt { display: block; margin-top: 16px; }
-.felt-navn {
-  display: block;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--blekk-2);
-  margin-bottom: 6px;
-}
-.felt input, .felt select {
-  width: 100%;
-  font-family: var(--sans);
-  font-size: 16px;
-  color: var(--blekk);
-  background: #fff;
-  border: 1px solid #ddd2bf;
-  border-radius: 10px;
-  padding: .65em .85em;
-}
-.felt input:focus, .felt select:focus {
-  outline: none;
-  border-color: var(--blekk-2);
-  box-shadow: 0 0 0 4px rgba(29, 23, 18, .07);
-}
-.hjelp {
-  margin: 8px 0 0;
-  font-size: 13.5px;
-  line-height: 1.5;
-  color: var(--blekk-2);
-}
-.hjelp a { color: var(--rod-tekst); }
-.innst-status {
-  min-height: 1.3em;
-  margin: 14px 0 0;
-  font-size: 14px;
-  font-weight: 500;
-}
-.innst-status.ok { color: #2f6b3a; }
-.innst-status.feil { color: var(--rod-tekst); }
-.innst-knapper {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 10px;
-}
-.mellomrom { flex: 1; }
-
 /* ---------------- liten skjerm ---------------- */
 @media (max-width: 640px) {
-  .topp .hoyre { margin-left: 0; }
   .samtale-indre { padding: 24px 16px 20px; }
   .tom { padding-top: 3vh; }
   .tom-ingress { font-size: 19px; }
   .forslag { margin-top: 22px; }
   .svar { font-size: 18.5px; }
   .skrivefelt { padding-left: 12px; padding-right: 12px; }
-  .innstillinger { padding: 22px 20px 20px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
