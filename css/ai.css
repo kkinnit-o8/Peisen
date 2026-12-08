@@ -1,0 +1,354 @@
+/* ================================================================
+   PEISEN – SPØR SKRIFTEN
+   AI-siden. Bygger på css/stil.css (farger, topplinje og knapper).
+   ================================================================ */
+
+[hidden] { display: none !important; }
+.topp .hoyre { margin-left: auto; }
+
+.knapp.mork { background: var(--blekk); color: #fff; }
+.knapp.mork:hover { background: #3a2f25; }
+.knapp.fjern { color: var(--rod-tekst); }
+.knapp.fjern:hover { background: #f6e4dc; }
+
+/* ---------------- samtalen ---------------- */
+.samtale {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.samtale-indre {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 24px 28px;
+}
+
+/* tom samtale: intro og forslag */
+.tom {
+  text-align: center;
+  padding-top: 7vh;
+}
+.tom-topp {
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--rod);
+}
+.tom h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(38px, 6vw, 54px);
+  line-height: 1.05;
+  margin: 12px 0 12px;
+}
+.tom-ingress {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 1.4;
+  color: var(--blekk-2);
+  max-width: 34em;
+  margin: 0 auto;
+}
+.forslag {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 30px;
+}
+.forslag .knapp {
+  background: #fffdf8;
+  border-color: var(--linje-2);
+  font-size: 14px;
+}
+.forslag .knapp:hover { background: #fff; border-color: var(--blekk-2); }
+
+.mangler-nokkel {
+  margin: 28px auto 0;
+  max-width: 460px;
+  padding: 18px 22px 20px;
+  background: var(--papir);
+  border: 1px solid var(--linje);
+  border-radius: 16px;
+}
+.mangler-nokkel p {
+  margin: 0 0 14px;
+  color: var(--blekk-2);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* meldinger */
+.meldinger {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.melding { margin: 0 0 26px; }
+.melding.bruker {
+  display: flex;
+  justify-content: flex-end;
+}
+.boble {
+  max-width: 85%;
+  background: var(--blekk);
+  color: #fff;
+  border-radius: 20px 20px 6px 20px;
+  padding: .68em 1.05em;
+  font-size: 15.5px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.svar-navn {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--rod);
+  margin-bottom: 6px;
+}
+.svar {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 19.5px;
+  line-height: 1.5;
+  color: var(--blekk);
+  overflow-wrap: break-word;
+}
+.svar > :first-child { margin-top: 0; }
+.svar > :last-child { margin-bottom: 0; }
+.svar p { margin: 0 0 .7em; }
+.svar ul, .svar ol { margin: 0 0 .7em; padding-left: 1.3em; }
+.svar li { margin: .2em 0; }
+.svar li::marker { color: var(--blekk-3); }
+.svar strong { font-weight: 600; }
+.svar blockquote {
+  margin: 0 0 .7em;
+  padding-left: .9em;
+  border-left: 2px solid var(--rod);
+  font-style: italic;
+  color: var(--blekk-2);
+}
+.svar .tittel { font-weight: 600; margin-bottom: .3em; }
+
+/* versreferanser blir lenker til boka */
+.ref {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: .74em;
+  font-weight: 600;
+  letter-spacing: .03em;
+  white-space: nowrap;
+  color: var(--rod-tekst);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(178, 58, 28, .35);
+  border-radius: 2px;
+  transition: background .2s, border-color .2s;
+}
+.ref:hover { background: rgba(178, 58, 28, .08); border-bottom-color: var(--rod); }
+.ref:focus-visible { outline: 2px solid var(--rod); outline-offset: 2px; }
+
+/* venter på første ord */
+.tenker { display: inline-flex; gap: 5px; padding: .45em 0; }
+.tenker i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--blekk-3);
+  animation: tenk 1.2s infinite ease-in-out;
+}
+.tenker i:nth-child(2) { animation-delay: .15s; }
+.tenker i:nth-child(3) { animation-delay: .3s; }
+@keyframes tenk {
+  0%, 80%, 100% { opacity: .25; transform: translateY(0); }
+  40% { opacity: 1; transform: translateY(-3px); }
+}
+
+.feilmelding {
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--rod-tekst);
+  background: #fbeee8;
+  border: 1px solid #f0d3c7;
+  border-radius: 12px;
+  padding: .75em 1em;
+}
+.feilmelding button {
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.avbrutt {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--blekk-3);
+  margin-top: .4em;
+}
+
+/* ---------------- skrivefeltet ---------------- */
+.skrivefelt {
+  position: relative;
+  z-index: 1;
+  padding: 10px 24px;
+  padding-bottom: max(14px, env(safe-area-inset-bottom));
+}
+.skjema {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #ddd2bf;
+  border-radius: 26px;
+  padding: 7px 7px 7px 20px;
+  box-shadow: 0 10px 30px rgba(60, 40, 20, .08);
+  transition: border-color .2s, box-shadow .2s;
+}
+.skjema:focus-within {
+  border-color: var(--blekk-2);
+  box-shadow: 0 0 0 4px rgba(29, 23, 18, .06), 0 10px 30px rgba(60, 40, 20, .08);
+}
+.skjema textarea {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: var(--blekk);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.45;
+  padding: 8px 0;
+  max-height: 180px;
+}
+.skjema textarea::placeholder { color: var(--blekk-3); }
+.send {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--blekk);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background .2s, opacity .2s, transform .15s;
+}
+.send:hover:not(:disabled) { background: #3a2f25; }
+.send:active:not(:disabled) { transform: scale(.94); }
+.send:disabled { opacity: .25; cursor: default; }
+.send:focus-visible { outline: 2px solid var(--rod); outline-offset: 2px; }
+.send svg { width: 20px; height: 20px; }
+.send-pil { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.send-stopp { fill: #fff; display: none; }
+.skjema.opptatt .send-pil { display: none; }
+.skjema.opptatt .send-stopp { display: block; }
+
+.merknad {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--blekk-3);
+}
+
+/* ---------------- innstillinger ---------------- */
+.innstillinger {
+  width: min(480px, calc(100vw - 32px));
+  border: 0;
+  border-radius: 18px;
+  padding: 26px 28px 24px;
+  background: var(--papir);
+  color: var(--blekk);
+  box-shadow: 0 30px 80px rgba(40, 25, 10, .3);
+}
+.innstillinger::backdrop {
+  background: rgba(29, 23, 18, .38);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+.innstillinger h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 1.1;
+  margin: 0 0 6px;
+}
+.felt { display: block; margin-top: 16px; }
+.felt-navn {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--blekk-2);
+  margin-bottom: 6px;
+}
+.felt input, .felt select {
+  width: 100%;
+  font-family: var(--sans);
+  font-size: 16px;
+  color: var(--blekk);
+  background: #fff;
+  border: 1px solid #ddd2bf;
+  border-radius: 10px;
+  padding: .65em .85em;
+}
+.felt input:focus, .felt select:focus {
+  outline: none;
+  border-color: var(--blekk-2);
+  box-shadow: 0 0 0 4px rgba(29, 23, 18, .07);
+}
+.hjelp {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--blekk-2);
+}
+.hjelp a { color: var(--rod-tekst); }
+.innst-status {
+  min-height: 1.3em;
+  margin: 14px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+.innst-status.ok { color: #2f6b3a; }
+.innst-status.feil { color: var(--rod-tekst); }
+.innst-knapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+.mellomrom { flex: 1; }
+
+/* ---------------- liten skjerm ---------------- */
+@media (max-width: 640px) {
+  .topp .hoyre { margin-left: 0; }
+  .samtale-indre { padding: 24px 16px 20px; }
+  .tom { padding-top: 3vh; }
+  .tom-ingress { font-size: 19px; }
+  .forslag { margin-top: 22px; }
+  .svar { font-size: 18.5px; }
+  .skrivefelt { padding-left: 12px; padding-right: 12px; }
+  .innstillinger { padding: 22px 20px 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tenker i { animation: none; opacity: .6; }
+}

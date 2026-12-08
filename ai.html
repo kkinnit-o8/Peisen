@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spør Skriften – Peisen</title>
+  <meta name="description" content="Still spørsmål om Peisen – Den Hellige Skrift. AI-en svarer ut fra boken og viser til versene.">
+  <meta name="theme-color" content="#f7f2e8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Peisen">
+  <meta property="og:title" content="Spør Skriften – Peisen">
+  <meta property="og:description" content="Still spørsmål om Den Hellige Skrift. Svarene viser til versene.">
+  <meta property="og:image" content="https://kkinnit-o8.github.io/Peisen/forhandsvisning.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="css/stil.css">
+  <link rel="stylesheet" href="css/ai.css">
+</head>
+<body class="ai-side">
+  <header class="topp">
+    <a class="merke" href="./" title="Til boken">
+      <span class="merke-navn">Peisen</span><span class="merke-sub">Den Hellige Skrift</span>
+    </a>
+    <a class="knapp" href="./">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.6 3.5 5v13c3.5-.4 6.5 0 8.5 1.5 2-1.5 5-1.9 8.5-1.5V5C17 4.6 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg><span class="knapp-tekst">Les boken</span>
+    </a>
+    <button id="ny-samtale" class="knapp" type="button" title="Start en ny samtale">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="knapp-tekst">Ny samtale</span>
+    </button>
+    <button id="knapp-innstillinger" class="knapp hoyre" type="button" aria-haspopup="dialog">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l8.5-8.5M16 6l2.5 2.5M14 8l2 2"/></svg><span class="knapp-tekst">Nøkkel og modell</span>
+    </button>
+  </header>
+
+  <main id="samtale" class="samtale">
+    <div class="samtale-indre">
+      <section id="tom" class="tom">
+        <div class="tom-topp">Spør Skriften</div>
+        <h1>Hva lurer du på?</h1>
+        <p class="tom-ingress">Still et spørsmål om Peisen. AI-en har lest hele boken og viser til versene, så du kan slå dem opp.</p>
+        <div id="forslag" class="forslag">
+          <button type="button" class="knapp">Hvorfor hører strikket hjemme i Peisen?</button>
+          <button type="button" class="knapp">Hvem er Domas Stapelapis?</button>
+          <button type="button" class="knapp">Hva er Hypergamien?</button>
+          <button type="button" class="knapp">Hva skjedde ved Hjellevannet?</button>
+          <button type="button" class="knapp">Forklar Åpenbaringen kort</button>
+        </div>
+        <div id="mangler-nokkel" class="mangler-nokkel" hidden>
+          <p>For å bruke AI-en må du legge inn en OpenRouter-nøkkel. Den lagres bare i denne nettleseren.</p>
+          <button id="legg-inn-nokkel" type="button" class="knapp mork">Legg inn nøkkel</button>
+        </div>
+      </section>
+      <ol id="meldinger" class="meldinger" aria-live="polite"></ol>
+    </div>
+  </main>
+
+  <footer class="skrivefelt">
+    <form id="skjema" class="skjema" autocomplete="off">
+      <textarea id="sporsmal" rows="1" placeholder="Spør om noe i Skriften …" aria-label="Spørsmålet ditt" enterkeyhint="send"></textarea>
+      <button id="send" class="send" type="submit" aria-label="Send">
+        <svg class="send-pil" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        <svg class="send-stopp" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/></svg>
+      </button>
+    </form>
+    <p class="merknad">AI-en kan ta feil. Trykk på versene for å sjekke hva som faktisk står.</p>
+  </footer>
+
+  <dialog id="innstillinger" class="innstillinger" aria-labelledby="innst-tittel">
+    <form id="innst-skjema" method="dialog" autocomplete="off">
+      <h2 id="innst-tittel">Nøkkel og modell</h2>
+
+      <label class="felt">
+        <span class="felt-navn">OpenRouter-nøkkel</span>
+        <input id="nokkel" type="password" placeholder="sk-or-v1-…" spellcheck="false" autocapitalize="off" autocomplete="off">
+      </label>
+      <p class="hjelp">Nøkkelen lagres bare i denne nettleseren og sendes kun til openrouter.ai. Den ligger ikke i koden til nettsiden. Har du ingen? Lag en på <a href="https://openrouter.ai/keys" target="_blank" rel="noopener">openrouter.ai/keys</a>.</p>
+
+      <label class="felt">
+        <span class="felt-navn">Modell</span>
+        <select id="modell"></select>
+      </label>
+      <p class="hjelp">Hele boken sendes med hvert spørsmål. Med Claude Haiku koster det rundt et par øre per spørsmål.</p>
+
+      <p id="innst-status" class="innst-status" role="status"></p>
+
+      <div class="innst-knapper">
+        <button id="fjern-nokkel" type="button" class="knapp fjern">Fjern nøkkel</button>
+        <span class="mellomrom"></span>
+        <button id="innst-avbryt" type="button" class="knapp">Avbryt</button>
+        <button id="innst-lagre" type="submit" class="knapp mork">Lagre</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/skriften.js"></script>
+  <script src="js/personer.js"></script>
+  <script src="js/ai.js"></script>
+</body>
+</html>

@@ -33,6 +33,19 @@ Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen,
 - **Del et vers:** trykk på versnummeret. Teksten og en lenke blir kopiert.
 - **Lenker:** `index.html#kron-3-5` åpner boka på Krøn 3:5. Du kan også lenke til et kapittel (`#kron-3`) eller en bok (`#1peis`).
 - Siden husker hvor du slapp og viser en «Fortsett»-knapp neste gang du kommer tilbake.
+- **Spør AI:** knappen «Spør AI» øverst (💬 på mobil) åpner `ai.html`. Der kan du stille spørsmål om boken. Svarene viser til vers, og du kan trykke på dem for å åpne verset i boka.
+
+## AI-siden (`ai.html`)
+
+AI-en går via [OpenRouter](https://openrouter.ai). Hele boken (og personene) sendes med hvert spørsmål, så den svarer ut fra det som faktisk står.
+
+**Nøkkelen skal aldri ligge i koden.** Repoet og nettsiden er offentlige, så alle kan lese filene. En nøkkel der kan bli kopiert og brukt på din regning. I stedet:
+
+1. Lag en nøkkel på **openrouter.ai/keys** (sett gjerne en kredittgrense på den).
+2. Åpne AI-siden og trykk **«Nøkkel og modell»**.
+3. Lim inn nøkkelen og trykk **Lagre**. Den lagres bare i den nettleseren (localStorage) og sendes bare til openrouter.ai.
+
+Standardmodellen er Claude Haiku 5.5, som koster rundt et par øre per spørsmål. Du kan bytte modell i samme vindu. Listen over modeller står øverst i `js/ai.js`.
 
 ## Filer
 
@@ -42,6 +55,9 @@ css/stil.css      utseende (designet «Galleri»: lyst, med rødt tøyomslag)
 js/skriften.js    ALL teksten i boka
 js/personer.js    personene og hvilke vers de sier
 js/bok.js         bokmotoren (sideoppdeling, bla-animasjon, søk)
+ai.html           AI-siden: still spørsmål om boken
+css/ai.css        utseendet til AI-siden
+js/ai.js          AI-en: sender boken og spørsmålet til OpenRouter
 ```
 
 ## Legge til nye bøker

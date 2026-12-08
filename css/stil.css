@@ -82,6 +82,7 @@ button { font: inherit; color: inherit; }
   letter-spacing: .01em;
   transition: background .2s, border-color .2s, color .2s, transform .15s;
 }
+a.knapp, a.merke { text-decoration: none; }
 .knapp:hover { background: #e9e1d2; }
 .knapp:active { transform: scale(.97); }
 .knapp:disabled { opacity: .35; cursor: default; transform: none; }
