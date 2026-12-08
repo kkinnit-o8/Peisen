@@ -74,7 +74,14 @@ Boka deler seg selv opp i sider, så du trenger ikke tenke på sideskift.
 
 ## Publisere
 
-Siden er bare statiske filer uten byggesteg. Du kan åpne `index.html` direkte, eller legge den ut gratis med GitHub Pages (Settings → Pages → «Deploy from a branch»), Netlify eller Cloudflare Pages.
+Siden ligger ute på **https://kkinnit-o8.github.io/Peisen/** når GitHub Pages er slått på:
+
+1. Gå til repoet på GitHub → **Settings** → **Pages**.
+2. Under «Build and deployment», velg **Source: Deploy from a branch**.
+3. Velg grenen med nettsiden og mappen **/ (root)**, og trykk **Save**.
+4. Vent et par minutter, så er siden ute.
+
+Hver gang du pusher endringer til den grenen, oppdateres nettsiden av seg selv.
 
 ## Legge til en person
 
