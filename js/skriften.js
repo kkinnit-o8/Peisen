@@ -14,7 +14,7 @@
  *
  * Spesialtegn i versene:
  *   {{ ... }}  = «røde bokstaver» (ord sagt av den utvalgte disippel)
- *   __         = tom linje å fylle ut (brukt i Pakten)
+ *   __         = tom linje å fylle ut
  *
  * Det Nye Testamente: fjern «kommer: true» og legg bøkene inn i «bøker».
  */
@@ -284,33 +284,6 @@ window.SKRIFTEN = {
                   "The legend of Peisen and the Gyatt Sage ble et hellig kapittel i universets evige memehistorie, og for alltid vil folket spørre: «Hvor finner vi rizz?»",
                   "Og svaret vil alltid være klart: Peisen."
                 ]
-              ]
-            }
-          ]
-        },
-
-        /* =========================================================== */
-        {
-          id: "pakt",
-          navn: "Paktens Bok",
-          kort: "Pakt",
-          alias: ["pakten", "kontrakt", "kontrakten", "medlemskap"],
-          undertittel: "Den troendes pakt med Peisen",
-          kapitler: [
-            {
-              innhold: [
-                { overskrift: "Medlemskapserklæring" },
-                ["Jeg, __, født __, ønsker herved å bli medlem av Peisens trossamfunn."],
-                { overskrift: "Bekreftelse av egen vilje" },
-                ["Jeg bekrefter at jeg frivillig velger å bli medlem av dette trossamfunnet og er over 15 år."],
-                { overskrift: "Samtykke til registrering" },
-                ["Jeg gir mitt samtykke til at mitt medlemskap blir registrert i henhold til lovgivningen for tros- og livssynssamfunn i Norge."],
-                { overskrift: "Retningslinjer og plikter" },
-                ["Jeg forstår og aksepterer Peisens bud og retningslinjer."],
-                { overskrift: "Signatur" },
-                ["Signatur: __ Dato: __"],
-                { overskrift: "Samtykke til bruk av personopplysninger" },
-                ["Jeg samtykker til at mine personopplysninger blir oppbevart i medlemsregisteret til Peisens trossamfunn i tråd med personvernlovgivningen."]
               ]
             }
           ]

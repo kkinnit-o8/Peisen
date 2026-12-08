@@ -737,7 +737,7 @@
     toast(ok ? `Kopierte ${v.ref} – lim inn hvor som helst` : `${v.ref}`);
   }
 
-  /* --- referanser: «Krøn 3:5», «1 peis 2», «pakt» --- */
+  /* --- referanser: «Krøn 3:5», «1 peis 2» --- */
   function parseRef(q) {
     const s = norm(q).trim();
     const m = s.match(/^((?:\d\s*\.?\s*)?[a-z][a-z\s]*?)\s*(?:(\d+)\s*(?:[:,.]\s*(\d+))?)?\s*$/);
