@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Peisen – Den Hellige Skrift</title>
+  <meta name="claude:search" content="Den hellige skriften for Peisen-troen, laget som en fysisk bok i skinn som man blar i med ekte sidevending. Teksten er delt inn i bøker, kapitler og nummererte vers som i Bibelen, med innholdsfortegnelse, søk og lenker til enkeltvers. Ligner en gammel bibel med gullskrift ved en flammende peis.">
+  <meta name="description" content="Den hellige skrift for Peisen-troen. Det Gamle Testamente: Første Peisebok, Krønikeboken og Paktens Bok.">
+  <meta name="theme-color" content="#1a0b06">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=UnifrakturMaguntia&display=swap">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <canvas id="gnister" aria-hidden="true"></canvas>
+
+  <header class="topp">
+    <button id="knapp-innhold" class="knapp" type="button" aria-controls="skuff" aria-expanded="false">
+      <span aria-hidden="true">☰</span><span class="knapp-tekst">Innhold</span>
+    </button>
+    <button id="merke" class="merke" type="button" title="Lukk boken">
+      <span class="merke-navn">Peisen</span><span class="merke-sub">Den Hellige Skrift</span>
+    </button>
+    <form id="sok-skjema" class="sok" role="search" autocomplete="off">
+      <input id="sok" type="search" placeholder="Søk, eller skriv f.eks. Krøn 3:5" aria-label="Søk i skriften eller gå til et vers">
+      <div id="sok-treff" class="sok-treff" hidden></div>
+    </form>
+  </header>
+
+  <main id="scene" class="scene">
+    <div id="ramme" class="ramme">
+      <div class="bok-skygge" id="bok-skygge"></div>
+      <div class="kant kant-v" id="kant-v"></div>
+      <div class="kant kant-h" id="kant-h"></div>
+      <div class="baand" id="baand" aria-hidden="true"></div>
+      <div id="bok" class="bok" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <nav class="bunn" aria-label="Bla i boken">
+    <button id="forrige" class="knapp rund" type="button" aria-label="Forrige side">‹</button>
+    <div class="bunn-midt">
+      <input id="glider" type="range" min="0" max="1" step="1" value="0" aria-label="Bla til side">
+      <div class="bunn-info">
+        <span id="sideinfo">Omslag</span>
+        <button id="fortsett" class="fortsett" type="button" hidden></button>
+      </div>
+    </div>
+    <button id="neste" class="knapp rund" type="button" aria-label="Neste side">›</button>
+  </nav>
+
+  <aside id="skuff" class="skuff" aria-hidden="true">
+    <div class="skuff-panel" role="dialog" aria-label="Innholdsfortegnelse">
+      <div class="skuff-topp">
+        <h2>Innhold</h2>
+        <button id="skuff-lukk" class="knapp" type="button" aria-label="Lukk">✕</button>
+      </div>
+      <nav id="skuff-nav"></nav>
+      <p class="skuff-tips">Tips: Trykk på et versnummer for å kopiere en lenke til verset. Bla med piltastene, ved å dra i sidene eller ved å trykke ytterst på en side.</p>
+    </div>
+  </aside>
+
+  <div id="maal" class="maal" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/skriften.js"></script>
+  <script src="js/bok.js"></script>
+</body>
+</html>

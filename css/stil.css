@@ -1,0 +1,777 @@
+/* ================================================================
+   PEISEN – DEN HELLIGE SKRIFT
+   ================================================================ */
+:root {
+  --papir: #f3e7cc;
+  --papir-2: #eadab5;
+  --blekk: #2a1b12;
+  --blekk-2: #6d5136;
+  --rod: #9a1b16;
+  --gull: #d8b25a;
+  --gull-2: #f3dc93;
+  --gull-3: #9c7426;
+  --laer: #5b1710;
+  --natt: #140805;
+  --pw: 400px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: #f1e3c6;
+  font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% 115%, #7a3410 0%, #3a170a 40%, transparent 75%),
+    radial-gradient(ellipse at 50% 0%, #26100a 0%, var(--natt) 70%);
+  background-color: var(--natt);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* flakkende peiseglød */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 65% 45% at 50% 105%, rgba(255, 128, 30, .32), transparent 70%);
+  animation: flakk 2.8s ease-in-out infinite alternate;
+  z-index: 0;
+}
+@keyframes flakk {
+  0% { opacity: .65; }
+  20% { opacity: .9; }
+  35% { opacity: .7; }
+  60% { opacity: 1; }
+  80% { opacity: .75; }
+  100% { opacity: .95; }
+}
+
+#gnister {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+button { font: inherit; color: inherit; }
+
+/* ---------------- topplinje ---------------- */
+.topp {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  padding-top: max(10px, env(safe-area-inset-top));
+}
+
+.knapp {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  border: 1px solid rgba(216, 178, 90, .45);
+  background: rgba(30, 12, 6, .6);
+  color: var(--gull-2);
+  border-radius: 999px;
+  padding: .45em .95em;
+  cursor: pointer;
+  font-size: 15px;
+  letter-spacing: .02em;
+  transition: background .2s, border-color .2s, transform .15s;
+}
+.knapp:hover { background: rgba(80, 30, 10, .75); border-color: var(--gull); }
+.knapp:active { transform: scale(.96); }
+.knapp:focus-visible, .merke:focus-visible, .sok input:focus-visible, .bunn input:focus-visible {
+  outline: 2px solid var(--gull);
+  outline-offset: 2px;
+}
+.knapp.rund {
+  width: 44px;
+  height: 44px;
+  justify-content: center;
+  padding: 0;
+  font-size: 26px;
+  line-height: 1;
+  flex: none;
+}
+
+.merke {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: none;
+  border: 0;
+  padding: 0 4px;
+  cursor: pointer;
+  line-height: 1;
+}
+.merke-navn {
+  font-family: "UnifrakturMaguntia", "EB Garamond", serif;
+  font-size: 28px;
+  background: linear-gradient(180deg, var(--gull-2), var(--gull) 55%, var(--gull-3));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.merke-sub {
+  font-family: Cinzel, serif;
+  font-size: 10px;
+  letter-spacing: .25em;
+  color: rgba(243, 220, 147, .7);
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+
+.sok {
+  position: relative;
+  margin-left: auto;
+  width: min(360px, 42vw);
+}
+.sok input {
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  color: #fbeed2;
+  background: rgba(30, 12, 6, .65);
+  border: 1px solid rgba(216, 178, 90, .45);
+  border-radius: 999px;
+  padding: .5em 1em;
+}
+.sok input::placeholder { color: rgba(241, 227, 198, .5); }
+.sok-treff {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  width: min(460px, calc(100vw - 24px));
+  max-height: min(60vh, 520px);
+  overflow: auto;
+  background: #f6ecd5;
+  color: var(--blekk);
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .55);
+  padding: 6px;
+}
+.sok-treff .treff {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: none;
+  padding: .55em .7em;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.sok-treff .treff:hover, .sok-treff .treff.aktiv { background: #ead8b0; }
+.sok-treff .treff b { color: var(--rod); font-family: Cinzel, serif; font-size: 12px; letter-spacing: .06em; margin-right: .5em; }
+.sok-treff mark { background: #f2c96b; color: inherit; border-radius: 2px; }
+.sok-treff .tomt { padding: .7em; font-style: italic; color: var(--blekk-2); }
+.sok-treff .antall { padding: .3em .7em .5em; font-size: 12px; color: var(--blekk-2); font-family: Cinzel, serif; letter-spacing: .08em; }
+
+/* ---------------- scene og bok ---------------- */
+.scene {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ramme {
+  position: relative;
+  transition: transform .75s cubic-bezier(.4, 0, .2, 1);
+}
+.ramme.uten-overgang, .ramme.uten-overgang * { transition: none !important; }
+
+.bok {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  touch-action: pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
+  z-index: 2;
+}
+
+.bok-skygge {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 4px;
+  box-shadow: 0 30px 60px -10px rgba(0, 0, 0, .75), 0 10px 25px rgba(0, 0, 0, .5);
+  transition: left .75s cubic-bezier(.4, 0, .2, 1), width .75s cubic-bezier(.4, 0, .2, 1);
+  z-index: 0;
+}
+
+/* sidekanter (tykkelsen på boka) */
+.kant {
+  position: absolute;
+  top: 3px;
+  bottom: -3px;
+  z-index: 1;
+  background: repeating-linear-gradient(90deg, #efe2c3 0 1px, #c9b48a 1px 2px);
+  transition: width .5s;
+}
+.kant-h { border-radius: 0 3px 3px 0; box-shadow: 2px 2px 4px rgba(0, 0, 0, .4); }
+.kant-v { border-radius: 3px 0 0 3px; box-shadow: -2px 2px 4px rgba(0, 0, 0, .4); }
+
+/* bokmerkebånd */
+.baand {
+  position: absolute;
+  width: 14px;
+  height: 70px;
+  z-index: 1;
+  background: linear-gradient(90deg, #6e0f0f, #b8231d 45%, #7d1212);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 82%, 0 100%);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, .4);
+  transition: opacity .5s;
+}
+
+/* blader */
+.blad {
+  position: absolute;
+  top: 0;
+  transform-origin: 0 50%;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.flate {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.flate.bak { transform: rotateY(180deg); }
+.skygge {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 5;
+}
+.flate.for .skygge { background: linear-gradient(90deg, rgba(20, 8, 0, .55), rgba(20, 8, 0, .12) 45%, rgba(255, 255, 255, .08)); }
+.flate.bak .skygge { background: linear-gradient(270deg, rgba(20, 8, 0, .55), rgba(20, 8, 0, .12) 45%, rgba(255, 255, 255, .08)); }
+
+/* ---------------- sider ---------------- */
+.maal {
+  position: fixed;
+  left: -10000px;
+  top: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.side {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 7.5% 9% 5.5%;
+  color: var(--blekk);
+  background-color: var(--papir);
+  overflow: hidden;
+}
+/* papirstruktur */
+.side::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .35;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .42 0 0 0 0 .25 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.side.hoyre {
+  background-image:
+    linear-gradient(90deg, rgba(110, 70, 20, .32) 0%, rgba(110, 70, 20, .1) 4%, transparent 9%),
+    radial-gradient(ellipse at 100% 0%, rgba(170, 120, 50, .15), transparent 55%),
+    radial-gradient(ellipse at 90% 100%, rgba(170, 120, 50, .18), transparent 50%);
+}
+.side.venstre {
+  background-image:
+    linear-gradient(270deg, rgba(110, 70, 20, .32) 0%, rgba(110, 70, 20, .1) 4%, transparent 9%),
+    radial-gradient(ellipse at 0% 0%, rgba(170, 120, 50, .15), transparent 55%),
+    radial-gradient(ellipse at 10% 100%, rgba(170, 120, 50, .18), transparent 50%);
+}
+
+.side-topp {
+  flex: none;
+  height: 1.9em;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  gap: .5em;
+  font-family: Cinzel, serif;
+  font-size: .62em;
+  letter-spacing: .14em;
+  color: var(--blekk-2);
+  border-bottom: 1px solid rgba(109, 81, 54, .45);
+  padding-bottom: .45em;
+  margin-bottom: 1.1em;
+  white-space: nowrap;
+}
+.side-topp .rh-ytre { text-align: left; }
+.side-topp .rh-midt { text-transform: uppercase; text-align: center; }
+.side-topp .rh-indre { text-align: right; }
+.side.hoyre .side-topp .rh-ytre { order: 3; text-align: right; }
+.side.hoyre .side-topp .rh-indre { order: 1; text-align: left; }
+.side.hoyre .side-topp .rh-midt { order: 2; }
+
+.side-kropp {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  position: relative;
+}
+.side-folio {
+  flex: none;
+  height: 1.8em;
+  padding-top: .6em;
+  text-align: center;
+  font-size: .72em;
+  letter-spacing: .1em;
+  color: var(--blekk-2);
+}
+
+/* tekst */
+.avsnitt {
+  margin: 0;
+  line-height: 1.42;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  text-indent: 1.1em;
+}
+.avsnitt.forste, .avsnitt.fortsatt, .avsnitt.etter-overskrift { text-indent: 0; }
+.avsnitt.forste::after { content: ""; display: block; clear: both; }
+
+.kap-nr {
+  float: left;
+  font-size: 3.15em;
+  line-height: .8;
+  font-weight: 600;
+  color: var(--rod);
+  margin: .07em .14em 0 0;
+  cursor: pointer;
+  text-indent: 0;
+}
+.vers-nr {
+  font-size: .6em;
+  line-height: 0;
+  vertical-align: .62em;
+  font-weight: 600;
+  color: var(--rod);
+  padding: 0 .18em 0 .08em;
+  cursor: pointer;
+  border-radius: 3px;
+}
+.vers-nr:hover, .kap-nr:hover { background: rgba(154, 27, 22, .12); }
+.vers { border-radius: 3px; transition: background-color .6s; }
+.vers.lyser { background-color: rgba(242, 180, 70, .55); box-shadow: 0 0 0 2px rgba(242, 180, 70, .55); }
+.rod { color: #8d1510; }
+.blank {
+  display: inline-block;
+  width: 7em;
+  height: 1em;
+  border-bottom: 1px solid var(--blekk);
+  vertical-align: baseline;
+}
+
+.overskrift {
+  margin: 1.05em 0 .4em;
+  font-size: .86em;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #4c3220;
+  text-align: center;
+}
+.side-kropp > .overskrift:first-child { margin-top: .2em; }
+
+/* bokens begynnelse */
+.bok-hode {
+  text-align: center;
+  margin: .4em 0 1.1em;
+}
+.bok-hode .bh-orn { color: var(--rod); letter-spacing: .5em; font-size: .9em; }
+.bok-hode .bh-navn {
+  font-family: "UnifrakturMaguntia", "EB Garamond", serif;
+  font-size: 2.35em;
+  line-height: 1.1;
+  margin: .25em 0 .15em;
+  color: #2a140c;
+}
+.bok-hode .bh-sub {
+  font-style: italic;
+  font-size: .9em;
+  color: var(--blekk-2);
+  line-height: 1.3;
+  padding: 0 1em;
+}
+.bok-hode .bh-strek {
+  margin: .8em auto 0;
+  width: 55%;
+  height: 7px;
+  border-top: 1px solid rgba(109, 81, 54, .6);
+  border-bottom: 1px solid rgba(109, 81, 54, .6);
+}
+.slutt-merke {
+  text-align: center;
+  margin-top: 1.4em;
+  font-style: italic;
+  color: var(--blekk-2);
+  font-size: .9em;
+}
+.slutt-merke span { display: block; color: var(--rod); letter-spacing: .5em; margin-bottom: .4em; font-style: normal; }
+
+/* innholdsfortegnelse i boka */
+.ih-tittel {
+  font-family: "UnifrakturMaguntia", serif;
+  font-weight: 400;
+  text-align: center;
+  font-size: 2.1em;
+  margin: .1em 0 .7em;
+  color: #2a140c;
+}
+.ih-testament {
+  font-family: Cinzel, serif;
+  font-size: .72em;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--rod);
+  margin: 1.1em 0 .5em;
+}
+.ih-bok {
+  display: flex;
+  align-items: baseline;
+  gap: .3em;
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+  font-size: 1.02em;
+  margin-top: .35em;
+}
+.ih-bok .prikker { flex: 1; border-bottom: 1px dotted rgba(42, 27, 18, .55); transform: translateY(-.25em); }
+.ih-bok:hover .ih-navn { color: var(--rod); }
+.ih-kap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2em .35em;
+  margin: .15em 0 .2em 1em;
+  font-size: .8em;
+}
+.ih-kap a {
+  cursor: pointer;
+  color: var(--blekk-2);
+  min-width: 1.6em;
+  text-align: center;
+  border: 1px solid rgba(109, 81, 54, .35);
+  border-radius: 3px;
+  line-height: 1.5;
+}
+.ih-kap a:hover { color: #fff; background: var(--rod); border-color: var(--rod); }
+.ih-kommer { font-style: italic; text-align: center; color: var(--blekk-2); font-size: .9em; }
+
+/* ---------------- spesialsider ---------------- */
+.spesial { justify-content: center; align-items: center; text-align: center; }
+
+.laer, .side.omslag, .side.bakside {
+  padding: 0;
+  color: var(--gull);
+  background-color: var(--laer);
+  background-image:
+    radial-gradient(ellipse at 30% 20%, rgba(150, 50, 30, .55), transparent 60%),
+    radial-gradient(ellipse at 80% 90%, rgba(0, 0, 0, .45), transparent 60%),
+    linear-gradient(135deg, #6a1d13, #3d0d08);
+}
+.side.omslag::after, .side.bakside::after {
+  opacity: .55;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.side.omslag { box-shadow: inset 6px 0 10px rgba(0, 0, 0, .55), inset -2px 0 3px rgba(255, 200, 150, .15); }
+.side.bakside { box-shadow: inset -6px 0 10px rgba(0, 0, 0, .55); }
+
+.omslag-ramme {
+  position: absolute;
+  inset: 6%;
+  border: 2px solid var(--gull);
+  outline: 1px solid rgba(216, 178, 90, .6);
+  outline-offset: -8px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .4em;
+  padding: 8%;
+}
+.omslag-ramme::before, .omslag-ramme::after {
+  content: "✦";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.1em;
+  color: var(--gull);
+}
+.omslag-ramme::before { top: .9em; }
+.omslag-ramme::after { bottom: .9em; }
+
+.gull {
+  background: linear-gradient(180deg, #fff1b8 0%, var(--gull) 45%, #a87a2a 60%, var(--gull-2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 rgba(0, 0, 0, .6));
+}
+.om-topp {
+  font-family: Cinzel, serif;
+  font-size: .78em;
+  letter-spacing: .32em;
+  text-transform: uppercase;
+}
+.om-tittel {
+  font-family: "UnifrakturMaguntia", serif;
+  font-size: 4.3em;
+  line-height: 1;
+  margin: .1em 0 .05em;
+}
+.om-bunn {
+  font-family: Cinzel, serif;
+  font-size: .72em;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  margin-top: .6em;
+}
+.emblem { width: 42%; height: auto; margin: .6em 0; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .6)); }
+.emblem.liten { width: 22%; margin: .4em 0; filter: none; }
+
+.side.bakside .emblem { width: 24%; opacity: .85; }
+
+.side.forsats, .side.baksats {
+  background-color: #5d1a12;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='turbulence' baseFrequency='.01 .025' numOctaves='4' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .82 0 0 0 0 .6 0 0 0 0 .28 0 0 -2.2 0 .95'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+}
+.side.forsats::after, .side.baksats::after { display: none; }
+.side.forsats.venstre { box-shadow: inset -10px 0 14px rgba(0, 0, 0, .45); }
+.side.baksats.hoyre, .side.forsats.hoyre { box-shadow: inset 10px 0 14px rgba(0, 0, 0, .45); }
+.exlibris {
+  background: var(--papir);
+  color: var(--blekk);
+  padding: 1.2em 1.4em;
+  border: 1px solid #a88a55;
+  outline: 3px double #a88a55;
+  outline-offset: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .4);
+  max-width: 70%;
+}
+.exlibris .el-topp { font-family: Cinzel, serif; font-size: .7em; letter-spacing: .25em; color: var(--rod); }
+.exlibris .el-linje { border-bottom: 1px solid var(--blekk); height: 1.8em; margin-top: .3em; }
+.exlibris .el-sub { font-style: italic; font-size: .8em; margin-top: .6em; color: var(--blekk-2); }
+
+.tittel-side { padding: 10% 10%; }
+.ts-liten { font-family: Cinzel, serif; font-size: .8em; letter-spacing: .3em; color: var(--blekk-2); }
+.ts-strek { width: 40%; margin: .9em auto; border-top: 1px solid var(--blekk-2); }
+.ts-stor { font-family: "UnifrakturMaguntia", serif; font-size: 4em; line-height: 1; color: #2a140c; margin: .1em 0; }
+.ts-kursiv { font-style: italic; color: var(--blekk-2); margin: .4em 0; font-size: .95em; }
+.ts-mellom { font-family: Cinzel, serif; font-size: 1.15em; letter-spacing: .12em; color: var(--rod); margin: .2em 0; }
+.ts-boker { font-size: .92em; line-height: 1.6; margin: .5em 0 1em; }
+.ts-fot { font-size: .8em; color: var(--blekk-2); margin-top: auto; font-style: italic; }
+
+.motto-side blockquote {
+  margin: 0;
+  font-size: 1.45em;
+  font-style: italic;
+  line-height: 1.35;
+  color: #8d1510;
+}
+.motto-side cite {
+  display: block;
+  margin-top: .9em;
+  font-style: normal;
+  font-family: Cinzel, serif;
+  letter-spacing: .15em;
+  font-size: .62em;
+  color: var(--blekk-2);
+  cursor: pointer;
+}
+.motto-side .orn { color: var(--rod); letter-spacing: .6em; margin: 1.6em 0; }
+
+.testament-side .tst-liten { font-family: Cinzel, serif; letter-spacing: .3em; font-size: .75em; color: var(--blekk-2); }
+.testament-side .tst-navn { font-family: "UnifrakturMaguntia", serif; font-size: 3.1em; line-height: 1.1; margin: .3em 0; color: #2a140c; }
+.testament-side .tst-sub { font-style: italic; color: var(--blekk-2); }
+.testament-side .tst-kommer {
+  margin-top: 1.4em;
+  font-family: Cinzel, serif;
+  font-size: .72em;
+  letter-spacing: .22em;
+  color: var(--rod);
+  border: 1px solid rgba(154, 27, 22, .5);
+  padding: .55em 1.1em;
+  border-radius: 2px;
+}
+
+.blank-side .orn-blank { color: rgba(109, 81, 54, .35); font-size: 1.6em; }
+.flate .bakblank { position: absolute; inset: 0; background: var(--papir-2); }
+
+/* ---------------- bunnlinje ---------------- */
+.bunn {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 16px 12px;
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+  max-width: 760px;
+  width: 100%;
+  margin: 0 auto;
+}
+.bunn-midt { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: stretch; gap: 4px; }
+.bunn-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: rgba(243, 220, 147, .85);
+  letter-spacing: .03em;
+  white-space: nowrap;
+  overflow: hidden;
+}
+#sideinfo { overflow: hidden; text-overflow: ellipsis; }
+#glider { width: 100%; accent-color: var(--gull); cursor: pointer; }
+.fortsett {
+  border: 1px solid rgba(216, 178, 90, .5);
+  background: rgba(154, 27, 22, .55);
+  color: #fde9b8;
+  border-radius: 999px;
+  font-size: 12px;
+  padding: .15em .8em;
+  cursor: pointer;
+}
+
+/* ---------------- skuff (innhold) ---------------- */
+.skuff {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(8, 3, 1, .55);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s;
+}
+.skuff.apen { opacity: 1; pointer-events: auto; }
+.skuff-panel {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: min(380px, 92vw);
+  overflow-y: auto;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0) 92%, rgba(0, 0, 0, .25)),
+    var(--papir);
+  color: var(--blekk);
+  padding: 18px 20px 28px;
+  transform: translateX(-102%);
+  transition: transform .35s cubic-bezier(.4, 0, .2, 1);
+  box-shadow: 10px 0 40px rgba(0, 0, 0, .5);
+}
+.skuff.apen .skuff-panel { transform: none; }
+.skuff-topp { display: flex; align-items: center; justify-content: space-between; }
+.skuff-topp h2 { font-family: "UnifrakturMaguntia", serif; font-weight: 400; font-size: 34px; margin: 0; }
+.skuff-topp .knapp { color: var(--blekk); background: transparent; border-color: rgba(109, 81, 54, .4); }
+.skuff-nav-lenker { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
+.skuff-nav-lenker button, .sk-kap button {
+  border: 1px solid rgba(109, 81, 54, .4);
+  background: rgba(255, 255, 255, .35);
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--blekk);
+}
+.skuff-nav-lenker button { padding: .3em .7em; font-size: 14px; }
+.skuff-nav-lenker button:hover, .sk-kap button:hover { background: var(--rod); color: #fff; border-color: var(--rod); }
+.sk-testament {
+  font-family: Cinzel, serif;
+  letter-spacing: .18em;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--rod);
+  margin: 22px 0 6px;
+  border-bottom: 1px solid rgba(109, 81, 54, .35);
+  padding-bottom: 6px;
+}
+.sk-bok { margin: 12px 0 0; }
+.sk-bok > button {
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--blekk);
+  text-align: left;
+}
+.sk-bok > button:hover { color: var(--rod); }
+.sk-bok > button small { font-weight: 400; font-style: italic; color: var(--blekk-2); font-size: 14px; margin-left: .4em; }
+.sk-kap { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 6px; margin-top: 7px; }
+.sk-kap button { padding: .35em 0; font-size: 15px; }
+.sk-kommer { font-style: italic; color: var(--blekk-2); font-size: 15px; }
+.skuff-tips { margin-top: 26px; font-size: 13.5px; font-style: italic; color: var(--blekk-2); line-height: 1.4; }
+
+/* ---------------- toast ---------------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 96px;
+  transform: translate(-50%, 20px);
+  background: rgba(25, 10, 5, .92);
+  color: var(--gull-2);
+  border: 1px solid rgba(216, 178, 90, .45);
+  padding: .55em 1.1em;
+  border-radius: 999px;
+  font-size: 15px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s, transform .25s;
+  z-index: 60;
+  max-width: 90vw;
+  text-align: center;
+}
+.toast.vis { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------------- liten skjerm ---------------- */
+@media (max-width: 640px) {
+  .topp { gap: 8px; padding: 8px 10px; }
+  .knapp-tekst { display: none; }
+  .merke-sub { display: none; }
+  .merke-navn { font-size: 24px; }
+  .sok { width: auto; flex: 1; }
+  .sok input { font-size: 16px; padding: .45em .9em; }
+  .bunn { gap: 8px; padding-left: 10px; padding-right: 10px; }
+  .knapp.rund { width: 40px; height: 40px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before { animation: none; }
+  .ramme, .bok-skygge, .skuff-panel { transition-duration: .01s; }
+}
