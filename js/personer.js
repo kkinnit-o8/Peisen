@@ -96,6 +96,14 @@ window.PERSONER = [
     nevnt: "Glazius"
   },
   {
+    id: "sigvart",
+    navn: "Sigvart",
+    tittel: "Sønn av vismannen, Domas' morfar",
+    om: "Gyatt-vismannens sønn. Han var alltid standing on business, lærte barna sine at Peisen var svaret, og ga det svidde strikket videre til datteren Mira.",
+    sier: [],
+    nevnt: "Sigvart"
+  },
+  {
     id: "mira",
     navn: "Mira",
     tittel: "Domas' mor, barnebarn av vismannen",

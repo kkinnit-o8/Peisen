@@ -97,6 +97,14 @@ window.PERSONER = [
     nevnt: "Glazius"
   },
   {
+    id: "sigvart",
+    navn: "Sigvart",
+    tittel: "Son of the Sage, Domas' grandfather",
+    om: "The son of the Gyatt Sage. He was always standing on business, taught his children that Peisen was the answer, and passed the singed rubber band on to his daughter Mira.",
+    sier: [],
+    nevnt: "Sigvart"
+  },
+  {
     id: "mira",
     navn: "Mira",
     tittel: "Domas' mother, granddaughter of the Sage",
