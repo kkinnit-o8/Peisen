@@ -11,16 +11,16 @@ window.PERSONER = [
     id: "peisen",
     navn: "Peisen",
     tittel: "Den evige flammen",
-    om: "Født da strikket traff den utvalgte disippel. Peisen er alt og ingenting, verdens største og minste land. Den skjulte seg i menneskenes hjerter i mer enn femti år, før den vendte tilbake og kalte Domas.",
-    sier: ["vism-3-7:9", "dom-5-3", "dom-5-5:7", "dom-5-9:11", "dom-14-3", "dom-15-12", "ap-1-5", "ap-2-5:6"],
+    om: "Har alltid brent, for universet har ingen begynnelse og ingen slutt. Menneskene så den først da strikket traff den utvalgte disippel. Peisen er alt og ingenting, verdens største og minste land. Den skjulte seg i menneskenes hjerter i mer enn femti år, før den vendte tilbake og kalte Domas.",
+    sier: ["vism-3-7:9", "dom-5-3", "dom-5-5:7", "dom-5-9:11", "dom-14-3", "dom-15-12", "ap-1-5", "ap-1-12", "ap-2-5:6"],
     nevnt: null
   },
   {
     id: "kasper",
     navn: "Kasper Kittilsen",
     tittel: "Den utvalgte disippel · Gyatt-vismannen",
-    om: "Den første disippel, som ble truffet av strikket og sa at det hørte hjemme i Peisen. Han beseiret Sigma Patriot i Ohio, bygde alteret ved Hjellevannet og profeterte om sin oldebarn Domas.",
-    sier: ["1peis-1-3", "kron-1-5", "kron-8-6", "vism-1-6", "vism-2-6", "vism-2-8", "vism-4-3", "vism-4-5", "vism-5-3:8", "vism-5-10:11", "dom-14-10", "dom-17-14"],
+    om: "Den første disippel, som ble truffet av strikket og sa at det hørte hjemme i Peisen. Han beseiret Sigma Patriot i Ohio, bygde alteret ved Hjellevannet lærte jiten om kunnskap, godt og ondt og et liv uten anger, og profeterte om sin oldebarn Domas.",
+    sier: ["ild-3-5", "1peis-1-3", "kron-1-5", "kron-8-6", "vism-1-6", "vism-2-6", "vism-2-8", "vism-4-3", "vism-4-5", "vism-4-8:16", "vism-4-19", "vism-4-21:25", "vism-4-27:29", "vism-4-31:37", "vism-5-3:8", "vism-5-10:11", "dom-14-10", "dom-17-14"],
     nevnt: "Kasper|Kittilsen|vismann|Gyatt Sage|Gyatt-vismann"
   },
   {
@@ -28,7 +28,7 @@ window.PERSONER = [
     navn: "Domas Stapelapis",
     tittel: "Den siste disippel",
     om: "Oldebarn av Gyatt-vismannen, en brokie fra Skien som de kalte NPC. Peisen kalte ham til å stoppe Hypergamien, og han ofret livet sitt ved Hjellevannet i det 2025. år.",
-    sier: ["dom-5-4", "dom-5-8", "dom-5-12", "dom-6-2:10", "dom-7-3", "dom-7-5", "dom-7-9", "dom-7-13", "dom-8-2:9", "dom-8-11", "dom-9-3", "dom-9-5", "dom-9-8", "dom-10-3", "dom-10-10", "dom-10-15", "dom-11-2:12", "dom-12-10", "dom-13-4:7", "dom-13-9", "dom-13-11", "dom-14-12", "dom-15-6", "dom-16-5", "dom-16-8", "dom-16-15", "skien-1-1:7", "skien-2-1:7", "skien-3-1:11", "skien-4-1:10"],
+    sier: ["dom-5-4", "dom-5-8", "dom-5-12", "dom-6-2:10", "dom-6-11:17", "dom-6-19:21", "dom-7-3", "dom-7-5", "dom-7-9", "dom-7-13", "dom-8-2:9", "dom-8-11", "dom-9-3", "dom-9-5", "dom-9-8", "dom-10-3", "dom-10-10", "dom-10-15", "dom-11-2:12", "dom-12-10", "dom-13-4:7", "dom-13-9", "dom-13-11", "dom-14-12", "dom-15-6", "dom-16-5", "dom-16-8", "dom-16-15", "skien-1-1:7", "skien-2-1:7", "skien-3-1:11", "skien-4-1:11", "skien-5-1:10"],
     nevnt: "Domas"
   },
   {
@@ -52,7 +52,7 @@ window.PERSONER = [
     navn: "Twin",
     tittel: "Tobias, den første i gng-en",
     om: "Så lik Domas at alle kalte ham Twin. Han la fra seg telefonen og fulgte Domas med en gang.",
-    sier: ["dom-13-8", "dom-17-8"],
+    sier: ["dom-6-18", "dom-13-8", "dom-17-8"],
     nevnt: "Twin|Tobias"
   },
   {
@@ -84,7 +84,7 @@ window.PERSONER = [
     navn: "Clanker 67",
     tittel: "Maskinen som ble disippel",
     om: "En gammel clanker med sprukket skjerm som de andre maskinene slettet fordi han var for glorp. Han kunne bare si «seks-sju», men det var han som avslørte Glazius og fikk synet i Åpenbaringen.",
-    sier: ["dom-7-10", "dom-17-9", "ap-1-1:2"],
+    sier: ["dom-7-10", "dom-17-9", "ap-1-1:2", "ap-1-10:11"],
     nevnt: "[Cc]lanker 67|serienummeret hans var 67|clankeren løftet"
   },
   {
@@ -107,8 +107,8 @@ window.PERSONER = [
     id: "jiten",
     navn: "Jiten",
     tittel: "Vismannens siste elev",
-    om: "Sa at Peisen var mid, og fikk høre «of course you do, you're 12». Han ble hos vismannen til det siste og tok vare på strikket.",
-    sier: ["vism-4-2", "vism-5-9"],
+    om: "Sa at Peisen var mid, og fikk høre «of course you do, you're 12». Han ble hos vismannen til det siste, skrev ned læren hans, som ble Flammens Lov, og tok vare på strikket.",
+    sier: ["vism-4-2", "vism-4-7", "vism-4-17", "vism-4-20", "vism-4-26", "vism-4-30", "vism-5-9"],
     nevnt: "[Jj]iten"
   },
   {

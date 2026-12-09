@@ -8,20 +8,42 @@ Den offisielle «bibelen» for Peisen-troen, laget som en nettside der skriften 
 
 | Bok | Forkortelse | Hva det er |
 |---|---|---|
+| Ildens Bok | `Ild` | Forordet: universet har ingen begynnelse, Peisen har alltid brent, og hvorfor det likevel står at Peisen «ble født» |
 | Første Peisebok | `1 Peis` | «Peisens Evangelium: Skibidi, Gyatt og Oppstandelsen» (den korte versjonen), 6 kapitler |
 | Krønikeboken | `Krøn` | Hele historien i 10 kapitler, fra Skibidi Gyatt-tiden til «Legenden lever videre» |
-| Vismannens Bok | `Vism` | Kasper blir gammel, bygger alteret ved Hjellevannet og profeterer om Domas (leder opp til Det Nye Testamente) |
+| Vismannens Bok | `Vism` | Kasper blir gammel, bygger alteret ved Hjellevannet, lærer jiten om kunnskap, godt og ondt og et liv uten anger (Vism 4), og profeterer om Domas |
 
 **Det Nye Testamente** (skrevet i VG3):
 
 | Bok | Forkortelse | Hva det er |
 |---|---|---|
-| Domas' Evangelium | `Dom` | Den siste disippel, Domas Stapelapis, stopper Hypergamien ved Hjellevannet i det 2025. år. 17 kapitler med lignelser |
-| Skienbrevet | `Skien` | Domas' brev til gng-en sin, skrevet natten før han reiste gjennom flammen |
+| Domas' Evangelium | `Dom` | Den siste disippel, Domas Stapelapis, stopper Hypergamien ved Hjellevannet i det 2025. år. 17 kapitler med lignelser, blant annet om de to brønnene (Dom 6) |
+| Skienbrevet | `Skien` | Domas' brev til gng-en sin, skrevet natten før han reiste gjennom flammen. Kapittel 4 handler om å leve fullt |
 | Åpenbaringen | `Åp` | Synet som clanker 67 fikk ved Hjellevannet |
+
+**Læren:**
+
+| Bok | Forkortelse | Hva det er |
+|---|---|---|
+| Flammens Lov | `Lov` | Regelboka for hvordan en som følger Peisen skal leve: de sju glør, om kunnskap, om valg, om å leve, om fellesskapet og Flammens bekjennelse |
+
+## Troen i korte trekk
+
+- **Universet har ingen begynnelse.** Ingenting skapte det, og Peisen har alltid brent (Ild 1–2). Da strikket traff Kasper, var det ikke Peisen som ble født, men menneskenes øyne for den (Ild 3).
+- **Peisen sier ikke hva som er riktig.** Lær alt du kan og hold deg unna feilinformasjon. Er kunnskapen ren, leder intuisjonen deg til de riktige valgene (Vism 4:7–16, Dom 6:11–21).
+- **Godt og ondt er det vi kjenner som godt og ondt,** ikke lover hugget i stein (Vism 4:17–29).
+- **Lev fullt, angre ingenting, lær av alt, nyt øyeblikket og følg flammen** (Vism 4:30–38, Skien 4, Lov 1–6).
 
 Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen, for eksempel **Krøn 1:5**:
 > «Strikket hører hjemme i Peisen.»
+
+## English edition
+
+`en.html` is the whole scripture in English, with the same verse numbers, so `en.html#kron-3-5` and `index.html#kron-3-5` are the same verse. The **EN / NO** button in the top bar switches language and keeps your place in the book.
+
+- English text: `js/skriften-en.js`, people: `js/personer-en.js`.
+- When you add or change a verse in `js/skriften.js`, do the same in `js/skriften-en.js`, so that both have exactly the same chapters and the same number of verses.
+- The AI page (`ai.html`) is only in Norwegian.
 
 ## Bruk
 
@@ -33,6 +55,7 @@ Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen,
 - **Del et vers:** trykk på versnummeret. Teksten og en lenke blir kopiert.
 - **Lenker:** `index.html#kron-3-5` åpner boka på Krøn 3:5. Du kan også lenke til et kapittel (`#kron-3`) eller en bok (`#1peis`).
 - Siden husker hvor du slapp og viser en «Fortsett»-knapp neste gang du kommer tilbake.
+- **English:** knappen «EN» øverst åpner den engelske utgaven på samme sted i boka.
 - **Spør AI:** knappen «Spør AI» øverst (💬 på mobil) åpner `ai.html`. Der kan du stille spørsmål om boken. Svarene viser til vers, og du kan trykke på dem for å åpne verset i boka.
 
 ## AI-siden (`ai.html`)
@@ -56,6 +79,9 @@ index.html        siden
 css/stil.css      utseende (designet «Galleri»: lyst, med rødt tøyomslag)
 js/skriften.js    ALL teksten i boka
 js/personer.js    personene og hvilke vers de sier
+en.html           den engelske utgaven
+js/skriften-en.js all teksten på engelsk (samme vers som js/skriften.js)
+js/personer-en.js personene på engelsk
 js/bok.js         bokmotoren (sideoppdeling, bla-animasjon, søk)
 ai.html           AI-siden: still spørsmål om boken
 css/ai.css        utseendet til AI-siden

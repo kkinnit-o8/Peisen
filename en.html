@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Peisen – The Holy Scripture</title>
+  <meta name="claude:search" content="The English edition of the holy scripture of the Peisen faith, made as a physical cloth-bound book with real page turns. The text is divided into books, chapters and numbered verses like the Bible, with a table of contents, search and links to single verses.">
+  <meta name="description" content="The holy scripture of the Peisen faith (Peisen is Norwegian for “the fireplace”). The Old and New Testaments with the Law of the Flame, about Kasper Kittilsen, Domas Stapelapis and the eternal flame.">
+  <meta name="theme-color" content="#f7f2e8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Peisen">
+  <meta property="og:title" content="Peisen – The Holy Scripture">
+  <meta property="og:description" content="“The rubber band belongs in Peisen.” The Old and New Testaments, as a book you can leaf through.">
+  <meta property="og:image" content="https://kkinnit-o8.github.io/Peisen/forhandsvisning.jpg">
+  <meta property="og:url" content="https://kkinnit-o8.github.io/Peisen/en.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="css/stil.css">
+  <link rel="alternate" hreflang="nb" href="https://kkinnit-o8.github.io/Peisen/">
+</head>
+<body>
+  <header class="topp">
+    <button id="knapp-innhold" class="knapp" type="button" aria-controls="skuff" aria-expanded="false">
+      <span aria-hidden="true">☰</span><span class="knapp-tekst">Contents</span>
+    </button>
+    <button id="knapp-personer" class="knapp" type="button" aria-controls="personer" aria-expanded="false">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 19.5c.6-3.6 3.2-5.6 6.2-5.6s5.6 2 6.2 5.6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.6 14.3c2.9-.3 5 1.4 5.6 4.6"/></svg><span class="knapp-tekst">People</span>
+    </button>
+    <a id="knapp-ai" class="knapp" href="ai.html" title="Ask the AI about the book (in Norwegian)">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h14A1.5 1.5 0 0 1 20.5 6v8.5A1.5 1.5 0 0 1 19 16h-8.5l-5 4v-4H5a1.5 1.5 0 0 1-1.5-1.5V6A1.5 1.5 0 0 1 5 4.5z"/><path d="M8.5 10.2h.01M12 10.2h.01M15.5 10.2h.01"/></svg><span class="knapp-tekst">Ask AI</span>
+    </a>
+    <a id="knapp-sprak" class="knapp sprak" href="index.html" hreflang="nb" lang="nb" title="Les skriften på norsk">NO</a>
+    <button id="merke" class="merke" type="button" title="Close the book">
+      <span class="merke-navn">Peisen</span><span class="merke-sub">The Holy Scripture</span>
+    </button>
+    <form id="sok-skjema" class="sok" role="search" autocomplete="off">
+      <input id="sok" type="search" placeholder="Search, e.g. Dom 16:8" aria-label="Search the scripture or go to a verse">
+      <div id="sok-treff" class="sok-treff" hidden></div>
+    </form>
+  </header>
+
+  <main id="scene" class="scene">
+    <div id="ramme" class="ramme">
+      <div class="bok-skygge" id="bok-skygge"></div>
+      <div class="kant kant-v" id="kant-v"></div>
+      <div class="kant kant-h" id="kant-h"></div>
+      <div class="baand" id="baand" aria-hidden="true"></div>
+      <div id="bok" class="bok" aria-live="polite"></div>
+    </div>
+    <aside id="dagens" class="dagens" aria-label="Verse of the day">
+      <div class="dagens-topp">Verse of the day</div>
+      <blockquote id="dagens-tekst"></blockquote>
+      <button id="dagens-ref" class="dagens-ref" type="button"></button>
+      <div class="dagens-knapper">
+        <button id="dagens-les" class="knapp" type="button">Open the book</button>
+        <button id="dagens-ny" class="knapp" type="button">New verse</button>
+      </div>
+    </aside>
+  </main>
+
+  <nav class="bunn" aria-label="Turn the pages">
+    <button id="forrige" class="knapp rund" type="button" aria-label="Previous page">‹</button>
+    <div class="bunn-midt">
+      <input id="glider" type="range" min="0" max="1" step="1" value="0" aria-label="Go to page">
+      <div class="bunn-info">
+        <span id="sideinfo">Cover</span>
+        <button id="fortsett" class="fortsett" type="button" hidden></button>
+      </div>
+    </div>
+    <button id="neste" class="knapp rund" type="button" aria-label="Next page">›</button>
+  </nav>
+
+  <aside id="skuff" class="skuff" aria-hidden="true">
+    <div class="skuff-panel" role="dialog" aria-label="Table of contents">
+      <div class="skuff-topp">
+        <h2>Contents</h2>
+        <button id="skuff-lukk" class="knapp" type="button" aria-label="Close">✕</button>
+      </div>
+      <nav id="skuff-nav"></nav>
+      <p class="skuff-tips">Tip: Tap a verse number to copy a link to the verse. Turn pages with the arrow keys, by dragging the pages or by tapping the outer edge of a page.</p>
+    </div>
+  </aside>
+
+  <aside id="personer" class="skuff" aria-hidden="true">
+    <div class="skuff-panel" role="dialog" aria-label="People in the scripture">
+      <div class="skuff-topp">
+        <h2>People</h2>
+        <button id="personer-lukk" class="knapp" type="button" aria-label="Close">✕</button>
+      </div>
+      <div id="personer-innhold"></div>
+    </div>
+  </aside>
+
+  <div id="maal" class="maal" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/skriften-en.js"></script>
+  <script src="js/personer-en.js"></script>
+  <script src="js/bok.js"></script>
+</body>
+</html>

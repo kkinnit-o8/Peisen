@@ -83,6 +83,7 @@ button { font: inherit; color: inherit; }
   transition: background .2s, border-color .2s, color .2s, transform .15s;
 }
 a.knapp, a.merke { text-decoration: none; }
+.knapp.sprak { font-size: 12.5px; font-weight: 600; letter-spacing: .08em; border-color: var(--linje); }
 .knapp:hover { background: #e9e1d2; }
 .knapp:active { transform: scale(.97); }
 .knapp:disabled { opacity: .35; cursor: default; transform: none; }
@@ -910,6 +911,8 @@ a.knapp, a.merke { text-decoration: none; }
   .merke-sub { display: none; }
   .knapp-tekst { display: none; }
   .topp .knapp { padding: .4em .55em; }
+  .topp .knapp.sprak { padding: .35em .45em; font-size: 11px; letter-spacing: .04em; }
+  .sok { min-width: 84px; }
   .topp .knapp > span[aria-hidden] { display: inline; font-size: 20px; line-height: 1; }
   .topp .knapp .ikon { display: inline-block; width: 20px; height: 20px; }
   .sok { flex: 0 1 132px; width: auto; margin-left: 4px; }

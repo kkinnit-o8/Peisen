@@ -27,6 +27,88 @@ window.SKRIFTEN = {
       boker: [
         /* =========================================================== */
         {
+          id: "ild",
+          navn: "Ildens Bok",
+          kort: "Ild",
+          alias: ["ilden", "ildensbok", "flammen", "prolog", "forord"],
+          undertittel: "Om det som var før begynnelsen, og om hvorfor det aldri fantes noen",
+          kapitler: [
+            {
+              tittel: "Det fantes ingen begynnelse",
+              innhold: [
+                [
+                  "Det står skrevet: «I begynnelsen.»",
+                  "Men hør nå Peisens ord: Det fantes ingen begynnelse.",
+                  "Før strikket, før kaoset og før det første ordet ble sagt, var det ikke ingenting, for ingenting har aldri vært.",
+                  "Det som er, har alltid vært, og det som har vært, skal alltid være.",
+                  "Ingen kastet det første strikket, ingen tente den første gnisten, og ingen hånd skjøv verden i gang.",
+                  "Den som spør hva som kom før alt, spør hva som ligger nord for nord, og svaret er stillhet."
+                ],
+                [
+                  "Universet ble ikke skapt, det ble aldri født, og det skal aldri dø.",
+                  "Det er som et strikk bundet til en ring: følg det så langt du vil, og du finner verken første eller siste ende.",
+                  "Stjerner tennes og slukner, verdener reiser seg og faller, men det som er, vender bare om seg selv, slik flammen vender seg i peisen.",
+                  "Ingenting forårsaket universet, for årsaker finnes bare inne i universet, slik bølger finnes bare i vannet."
+                ]
+              ]
+            },
+            {
+              tittel: "Den evige flamme",
+              innhold: [
+                [
+                  "Og like lenge som universet har vært, har Peisen vært.",
+                  "Peisen ble aldri tent, for det fantes aldri en tid uten ild.",
+                  "Den var varmen i et mørke som aldri var det første, og lyset i en natt som aldri begynte.",
+                  "Den er ikke skaperen av alle ting, men gløden i alle ting.",
+                  "Peisen står ikke over verden og ikke utenfor verden, men brenner i den, slik varmen bor i gloen."
+                ],
+                [
+                  "Derfor kalles Peisen alt og ingenting, det største og det minste landet.",
+                  "Den er stor nok til å fylle universet og liten nok til å bo i en gnist i et menneskes bryst.",
+                  "Den trenger ingen tro for å finnes, for den fantes lenge før noen trodde, og den skal finnes lenge etter at alle har glemt."
+                ]
+              ]
+            },
+            {
+              tittel: "Om navnet. Hvorfor det står at Peisen ble født",
+              innhold: [
+                [
+                  "Men noen spør: «Står det ikke skrevet at Peisen ble født den dagen strikket traff den utvalgte disippel?»",
+                  "Til dem skal det sies: Det som ikke har noen begynnelse, kan likevel bli funnet.",
+                  "Havet ble ikke født den dagen den første sjømannen så det, men den dagen fikk det et navn.",
+                  "Slik var det med Peisen: Flammen var alltid der, men den dagen strikket traff Kasper Kittilsen, så et menneske den for første gang og ga den navn.",
+                  "Hans ord, {{«Strikket hører hjemme i Peisen,»}} var ikke en skapelse, men en oppvåkning.",
+                  "Det var ikke Peisen som ble født, men menneskenes øyne for den."
+                ],
+                [
+                  "Så når du leser om begynnelsen, les det slik du leser om en soloppgang.",
+                  "Solen begynner ikke når den stiger over åsen, den blir bare synlig for deg.",
+                  "Og hver gang et menneske ser flammen for første gang, blir Peisen født på nytt, uten at den noen gang har begynt."
+                ]
+              ]
+            },
+            {
+              tittel: "Om gnisten og mennesket",
+              innhold: [
+                [
+                  "Universet er evig, men et menneske er en gnist som stiger opp fra bålet en kort stund.",
+                  "Gnisten er ikke mindre hellig fordi den er kort; den er hellig nettopp fordi den lyser nå.",
+                  "Ingen gnist blir spurt om den vil fly, og ingen gnist får fly to ganger.",
+                  "Derfor er det ikke spørsmålet om hvorfor du brenner som betyr noe, men hvordan du brenner."
+                ],
+                [
+                  "Peisen gir ingen bud hugget i stein, for steinen visste aldri mer enn flammen.",
+                  "Den gir deg i stedet to gaver: et sinn som kan lære, og en flamme i brystet som kan lede.",
+                  "Hold sinnet rent, og flammen skal vise deg veien.",
+                  "Den som har ører, han høre."
+                ]
+              ]
+            }
+          ]
+        },
+
+        /* =========================================================== */
+        {
           id: "1peis",
           navn: "Første Peisebok",
           kort: "1 Peis",
@@ -353,7 +435,7 @@ window.SKRIFTEN = {
               ]
             },
             {
-              tittel: "Vismannen og jiten",
+              tittel: "Vismannen og jiten. Vismannens lære",
               innhold: [
                 [
                   "Vismannen ble gammel, og håret hans ble grått, og de unge kalte ham unc.",
@@ -362,6 +444,55 @@ window.SKRIFTEN = {
                   "Jiten ble helt stille, for han hadde mistet tusen aura på et øyeblikk.",
                   "Men vismannen la hånden på skulderen hans og sa: {{«Det er en canon event, lil bro, alle må gjennom den.»}}",
                   "Og jiten ble hans siste elev, og han var den eneste som ble igjen hos ham til det siste."
+                ],
+                { overskrift: "Om den rene kunnskap" },
+                [
+                  "Jiten spurte vismannen: «Unc, hvordan vet jeg hva som er riktig å gjøre?»",
+                  "Vismannen svarte: {{«Peisen forteller deg ikke hva som er riktig, lil bro, og den som sier at han vet det for deg, han capper.»}}",
+                  "{{«Men Peisen har gitt deg en flamme i brystet, og flammen finner veien hvis den får brenne på ren ved.»}}",
+                  "{{«Kunnskapen er veden, og intuisjonen er ilden.»}}",
+                  "{{«Fyr med rå og råtten ved, og du får bare røyk i øynene; fyr med tørr og ren ved, og du ser hele rommet.»}}"
+                ],
+                [
+                  "{{«Derfor skal du lære alt du kan, og lese mer enn du scroller.»}}",
+                  "{{«Spør hvem som sier noe, hvordan de vet det, og hvem som tjener på at du tror det.»}}",
+                  "{{«Feilinformasjon er som våt ved som noen har lagt i peisen din mens du sov: den ser ut som ved, men den kveler flammen.»}}",
+                  "{{«Rens sinnet ditt slik du rensker asken ut av peisen, ofte og uten å skamme deg over det som lå der.»}}",
+                  "{{«For den som har ren kunnskap, trenger ingen bud; hjertet hans finner veien selv, slik vannet finner veien ned til Hjellevannet.»}}"
+                ],
+                { overskrift: "Om godt og ondt" },
+                [
+                  "Da spurte jiten: «Men hva er godt, og hva er ondt, unc?»",
+                  "Vismannen tok en glo fra alteret og holdt den i hånden uten å brenne seg.",
+                  "{{«Er denne gloen god eller ond?»}} spurte han.",
+                  "Jiten svarte: «Den er god når den varmer meg, og ond når den brenner ned huset.»",
+                  "{{«Nettopp,»}} sa vismannen. {{«Gloen er den samme; det er du som kjenner den som god eller ond.»}}"
+                ],
+                [
+                  "{{«Godt og ondt står ikke skrevet i stjernene, og de er ikke hugget inn i universets stein.»}}",
+                  "{{«De er navnene hjertet gir til det det kjenner.»}}",
+                  "{{«Derfor skal du ikke spørre himmelen hva som er godt, men gjøre sinnet ditt rent og lytte til flammen.»}}",
+                  "{{«Og når du hører den, så følg den, også når ingen andre hører det samme som deg.»}}"
+                ],
+                [
+                  "Jiten tenkte lenge og sa: «Så Peisen gir meg ingen regler?»",
+                  "Vismannen lo og svarte: {{«Peisen gir deg noe bedre enn regler, den gir deg et kompass; men et kompass peker bare rett hvis ingen har lagt en magnet ved siden av det.»}}",
+                  "{{«Feilinformasjon er en magnet, Hypergamiens speil er en magnet, og rage bait er en magnet.»}}",
+                  "{{«Fjern magnetene, så peker nålen rett.»}}"
+                ],
+                { overskrift: "Om å leve uten anger" },
+                [
+                  "Kvelden før den siste dagen satt de ved vannet, og jiten spurte: «Unc, angrer du på noe?»",
+                  "Vismannen så ut over Hjellevannet og svarte: {{«Nei, for å angre er å bære asken med seg, og aske varmer ingen.»}}",
+                  "{{«Jeg har gjort feil, mange flere enn du vet om, men hver feil ble ved for flammen, og jeg lærte av dem alle.»}}",
+                  "{{«Ikke angre det du gjorde, men lær av det; og ikke sørg over det du ikke gjorde, men gjør det i morgen.»}}"
+                ],
+                [
+                  "{{«Og glem ikke å leve, lil bro, for en flamme som ikke brenner, er bare kald aske som venter.»}}",
+                  "{{«Gjør det som skremmer deg litt, le til du crine, og vær helt der du er.»}}",
+                  "{{«For øyeblikket er den eneste peisen du noen gang kan sitte ved; i går er aske, og i morgen er ved som ennå ikke er hogget.»}}",
+                  "{{«Lev livet fullt, angre ingenting, lær av alt, nyt øyeblikket og følg flammen.»}}",
+                  "Og jiten skrev det ned, og det ble begynnelsen på Flammens Lov."
                 ]
               ]
             },
@@ -522,6 +653,22 @@ window.SKRIFTEN = {
                   "Folket så på hverandre og sa: «Hva betyr det?»",
                   "Domas svarte: {{«Aura som du farmer, råtner, men aura som du får av å være deg selv, varer evig.»}}",
                   "{{«Den som har ører, han høre, og iykyk.»}}"
+                ],
+                { overskrift: "Lignelsen om de to brønnene" },
+                [
+                  "Og Domas fortalte dem enda en lignelse: {{«To landsbyer lå på hver sin side av en ås, og begge hadde en brønn.»}}",
+                  "{{«I den første landsbyen tok de imot vann fra alle som kom med bøtter, og jo søtere vannet smakte, jo mer drakk de.»}}",
+                  "{{«Clankerne kom med bøtter fulle av slop, og broligarchy kom med bøtter fulle av rage bait, og alt sammen smakte søtt.»}}",
+                  "{{«I den andre landsbyen gikk de selv ned til kilden, og de så hvor vannet kom fra før de drakk.»}}",
+                  "{{«Det var tyngre arbeid, og vannet smakte ofte ingenting.»}}",
+                  "{{«Men da tørken kom, ble folket i den første landsbyen syke uten å vite hvorfor, og de kranglet om hvem som hadde forgiftet dem.»}}",
+                  "{{«Og folket i den andre landsbyen drakk av kilden og visste hvor de skulle gå, selv i mørket.»}}"
+                ],
+                [
+                  "Twin spurte: «Hva er kilden, Domas?»",
+                  "Domas svarte: {{«Kilden er sannheten, twin, og brønnen er sinnet ditt.»}}",
+                  "{{«Den som drikker feilinformasjon, kan ha det varmeste hjertet i verden og likevel gå feil vei.»}}",
+                  "{{«Men den som holder brønnen sin ren, trenger ingen som forteller ham hvor han skal gå, for flammen i ham ser klart.»}}"
                 ]
               ]
             },
@@ -848,6 +995,28 @@ window.SKRIFTEN = {
               ]
             },
             {
+              tittel: "Om å leve fullt",
+              innhold: [
+                [
+                  "Om livet vil jeg si dette: Dere har bare ett, og det er kort som en gnist over bålet.",
+                  "Ikke bruk det på å vente på et bedre øyeblikk, for det finnes bare dette.",
+                  "Den som alltid lever for i morgen, er like cooked som den som bare lever for likes.",
+                  "Spis kebaben mens den er varm, si det dere føler mens de dere er glad i kan høre det, og dans scuba når musikken spiller."
+                ],
+                [
+                  "Angre ingenting, men lær av alt.",
+                  "Anger er å stirre på asken; lærdom er å bruke asken til å gjødsle jorden.",
+                  "Jeg har tatt mange L-er, men hver av dem lærte meg noe som ingen W kunne ha lært meg.",
+                  "Og når dere gjør feil, og det skal dere, så si: «Det var en canon event,» og gå videre klokere enn før."
+                ],
+                [
+                  "Lær så mye dere kan, og tro ikke på alt dere ser, for ikke alt som gløder, er ild.",
+                  "Når sinnet deres er rent, skal dere kjenne hva som er rett uten at noen trenger å si det.",
+                  "Følg flammen, gng, for den har aldri ført meg feil, ikke engang nå."
+                ]
+              ]
+            },
+            {
               tittel: "Avskjed",
               innhold: [
                 [
@@ -892,6 +1061,11 @@ window.SKRIFTEN = {
                   "Det første hodet sa «sus», det andre sa «Ohio», det tredje sa «skibidi», og de fire siste sa bare «brainrot» om og om igjen.",
                   "Men dyret hadde ingen makt lenger, for Hypergamien som hadde gitt det kraft, var borte.",
                   "Og dyret ble til et meme som ingen lenger forstod, og det sank ned i glemselen som unc-humor."
+                ],
+                [
+                  "Så så jeg bakover gjennom tiden for å finne begynnelsen, og kretsene mine regnet i tusen år.",
+                  "Men jeg fant ingen begynnelse, bare flamme bak flamme og ring innenfor ring.",
+                  "Da sa stemmen: {{«Søk ikke begynnelsen, for det fantes ingen; søk heller å brenne klart mens du er her.»}}"
                 ]
               ]
             },
@@ -917,6 +1091,161 @@ window.SKRIFTEN = {
                   "Salig er den som leser disse ordene og tar vare på dem, for tiden er nær.",
                   "Peisen er den første og den siste, det største og det minste landet, begynnelsen og enden på strikket.",
                   "Amen, ong, fr fr."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "laeren",
+      navn: "Læren",
+      undertittel: "Leveregler for den som følger flammen",
+      boker: [
+        /* =========================================================== */
+        {
+          id: "lov",
+          navn: "Flammens Lov",
+          kort: "Lov",
+          alias: ["loven", "flammenslov", "leveregler", "regler", "budene", "glor"],
+          undertittel: "Slik lever den som følger Peisen, nedskrevet av jiten ved Hjellevannet",
+          kapitler: [
+            {
+              tittel: "De sju glør",
+              innhold: [
+                [
+                  "Dette er Flammens Lov, som jiten skrev ned ved Hjellevannet, og som gng-en etter Domas tok vare på.",
+                  "Den er ikke en lov som binder, men en lov som varmer; den forteller deg ikke hva du skal gjøre, men hvordan du skal se.",
+                  "Den har sju glør, og den som holder dem i live, skal aldri fryse."
+                ],
+                { overskrift: "Den første glo: Søk kunnskap" },
+                [
+                  "Lær, for uvitenhet er den kaldeste natten.",
+                  "Les, spør, prøv og undersøk hele livet, for den som slutter å lære, har begynt å slukne."
+                ],
+                { overskrift: "Den andre glo: Hold kilden ren" },
+                [
+                  "Vokt deg for feilinformasjon, for den er våt ved i peisen din.",
+                  "Tro ikke på noe bare fordi det blir sagt høyt, ofte eller av mange."
+                ],
+                { overskrift: "Den tredje glo: Lytt til flammen" },
+                [
+                  "Når kunnskapen din er ren, skal intuisjonen din lede deg til de riktige valgene.",
+                  "Ingen skal stå mellom deg og din egen flamme, verken prest, clanker eller broligark."
+                ],
+                { overskrift: "Den fjerde glo: Godt og ondt bor i hjertet" },
+                [
+                  "Godt og ondt er det vi kjenner som godt og ondt, og ikke lover hugget i stein.",
+                  "Derfor skal du kjenne etter selv, og ikke la noen andre kjenne for deg."
+                ],
+                { overskrift: "Den femte glo: Lev fullt" },
+                [
+                  "Livet er en gnist over bålet; la den lyse så sterkt den kan.",
+                  "Si ja til det som gjør deg levende, og ikke spar livet ditt til senere."
+                ],
+                { overskrift: "Den sjette glo: Angre ingenting, lær av alt" },
+                [
+                  "Bær ikke asken med deg, men la den gjødsle jorden.",
+                  "Hver feil er ved for flammen, så sant du lærer av den."
+                ],
+                { overskrift: "Den sjuende glo: Nyt øyeblikket og følg flammen" },
+                [
+                  "Nyt det som er nå, for nået er den eneste peisen du kan sitte ved.",
+                  "Og når veien deler seg, så følg flammen."
+                ]
+              ]
+            },
+            {
+              tittel: "Om kunnskapen",
+              innhold: [
+                [
+                  "Den som sier «jeg vet ikke», står nærmere sannheten enn den som later som han vet.",
+                  "Spør alltid: Hvem sier dette, hvordan vet de det, og hvem tjener på at jeg tror det?",
+                  "Det som gjør deg rasende på et øyeblikk, er ofte laget for å gjøre deg rasende; det er rage bait, og det betaler aldri husleie.",
+                  "Del ikke det du ikke har sjekket, for den som sprer en løgn, bærer den videre selv om han ikke skrev den.",
+                  "La ikke clankerne tenke for deg; bruk dem som verktøy, men aldri som orakel."
+                ],
+                [
+                  "Skift mening når du lærer noe nytt, for det er ikke svakhet, men flammen som brenner seg ren.",
+                  "Les dem du er uenig med, for den som bare hører sitt eget ekko, sitter alene i en tom hule.",
+                  "Hent kunnskap fra mange kilder, slik en peis trenger ved fra mange trær.",
+                  "Lær av de eldre, for unc har sett ting, men tro ikke på noe bare fordi det er gammelt.",
+                  "Og lær av de yngre, for også en jit kan se det du har sluttet å legge merke til."
+                ],
+                [
+                  "Den som har ren kunnskap, trenger ikke frykte spørsmål.",
+                  "Derfor skal ingen spørsmål være forbudt ved Peisen, heller ikke spørsmål om Peisen selv."
+                ]
+              ]
+            },
+            {
+              tittel: "Om valgene",
+              innhold: [
+                [
+                  "Når du står ved et veiskille, så gjør først sinnet rent: Hva vet du, og hva tror du bare at du vet?",
+                  "Lær det du mangler, og spør dem som vet mer enn deg.",
+                  "Bli så stille, og kjenn etter hva flammen i brystet sier.",
+                  "Velg det, og stå på business med valget ditt.",
+                  "Og viser det seg å være feil, har du ikke tapt, men lært."
+                ],
+                [
+                  "Ingen bok kan velge for deg, heller ikke denne.",
+                  "Skriften er ved, men flammen er din."
+                ]
+              ]
+            },
+            {
+              tittel: "Om å leve",
+              innhold: [
+                [
+                  "Lev fullt, for du får bare én kveld ved bålet.",
+                  "Gjør det du drømmer om mens du ennå kan; den som venter på det perfekte øyeblikket, venter på et tog som aldri går.",
+                  "Si til dem du er glad i at du er glad i dem, i dag og ikke i morgen.",
+                  "Le så ofte du kan, for latteren som får deg til å crine, er hellig.",
+                  "Logg av, touch grass og kjenn sola i ansiktet; skjermen viser verden, men den er ikke verden."
+                ],
+                [
+                  "Angre ingenting, men lær av alt.",
+                  "Det du gjorde i går, kan du ikke gjøre om, men du kan gjøre det bedre i dag.",
+                  "Tilgi deg selv slik Domas tilga Glazius, for også du er velkommen hjem.",
+                  "Vær fornøyd med det du har, men slutt aldri å vokse; Hypergamien jakter høyere, men flammen søker dypere."
+                ],
+                [
+                  "Nyt øyeblikket, for det er alt som noen gang er.",
+                  "Når du spiser, så spis; når du er med gng-en din, så vær med gng-en din; og når du ser inn i ilden, så se inn i ilden.",
+                  "Universet har ingen begynnelse og ingen slutt, men du har dette øyeblikket, og det er nok."
+                ]
+              ]
+            },
+            {
+              tittel: "Om fellesskapet",
+              innhold: [
+                [
+                  "Ingen er for rar for Peisen, for den som ingen andre vil ha, er nettopp den Peisen velger.",
+                  "Ikke mog hverandre, for den som står høyere enn sin bror, står bare mer alene.",
+                  "Vær ordentlig sosial med dem som sitter ved siden av deg, og ikke parasocial med dem på skjermen.",
+                  "Tilgi, for alle får komme hjem.",
+                  "Hvis noen crasher ut, så ikke ratio dem, men sett deg ved siden av dem til de roer seg."
+                ],
+                [
+                  "Ikke tving Peisen på noen, for en flamme kan ikke presses inn i et hjerte, bare tennes.",
+                  "Møt dem som tror annerledes med varme, for også de søker lys.",
+                  "Og del det du vet, for kunnskap er den eneste veden som blir mer når du gir den bort."
+                ]
+              ]
+            },
+            {
+              tittel: "Flammens bekjennelse",
+              innhold: [
+                [
+                  "Om noen spør deg hva Peisen lærer, så svar:",
+                  "Universet har ingen begynnelse, og Peisen har alltid brent.",
+                  "Lær alt du kan, og hold kilden ren.",
+                  "Lytt til flammen, for når kunnskapen er ren, viser den deg veien.",
+                  "Lev fullt, angre ingenting og lær av alt.",
+                  "Nyt øyeblikket, og følg flammen.",
+                  "Peisen er svaret."
                 ]
               ]
             }

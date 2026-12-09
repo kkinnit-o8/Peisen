@@ -6,6 +6,10 @@
   'use strict';
 
   const S = window.SKRIFTEN;
+  // Språk: index.html er norsk, en.html er engelsk. L('norsk', 'engelsk') velger tekst.
+  const EN = document.documentElement.lang === 'en';
+  const L = (no, en) => EN ? en : no;
+  const Q = EN ? ['“', '”'] : ['«', '»'];
   const $ = (s, r = document) => r.querySelector(s);
   const el = (tag, cls, html) => {
     const e = document.createElement(tag);
@@ -157,11 +161,17 @@
   </svg>`;
 
   function omslagTekst() {
-    const navn = S.testamenter.filter(t => t.boker.length).map(t => t.navn);
-    if (navn.length > 1 && navn.every(n => / Testamente$/.test(n))) {
-      return navn.map(n => n.replace(/ Testamente$/, '')).join(' og ') + ' Testamente';
-    }
-    return navn.join(' · ');
+    // «Det Gamle og Det Nye Testamente», og deretter andre deler (f.eks. «med Flammens Lov»)
+    const deler = S.testamenter.filter(t => t.boker.length);
+    const endelse = L(/ Testamente$/, / Testament$/);
+    const test = deler.filter(t => endelse.test(t.navn)).map(t => t.navn);
+    const andre = deler.filter(t => !endelse.test(t.navn)).flatMap(t => t.boker.map(b => b.navn));
+    let tekst = test.length > 1
+      ? (EN ? test.map(n => n.replace(endelse, '')).join(' and ').replace(/ and The /, ' and ') + ' Testaments'
+            : test.map(n => n.replace(endelse, '')).join(' og ') + ' Testamente')
+      : test.join(' · ');
+    if (andre.length) tekst += (tekst ? L(' med ', ' with ') : '') + andre.map(n => tekst ? n.replace(/^The /, 'the ') : n).join(L(' og ', ' and '));
+    return tekst;
   }
 
   function makePage(kind) {
@@ -177,42 +187,42 @@
     p.dataset.anker = key;
     switch (key) {
       case 'omslag':
-        p.dataset.navn = 'Omslag';
+        p.dataset.navn = L('Omslag', 'Cover');
         p.innerHTML = `<div class="omslag-ramme">
-          <div class="om-topp gull">Den Hellige Skrift</div>
+          <div class="om-topp gull">${L('Den Hellige Skrift', 'The Holy Scripture')}</div>
           <div class="om-tittel gull">Peisen</div>
           ${EMBLEM()}
           <div class="om-bunn gull">${esc(omslagTekst())}</div>
         </div>`;
         break;
       case 'forsats':
-        p.dataset.navn = 'Forsats';
-        p.innerHTML = `<div class="exlibris"><div class="el-topp">Denne skrift tilhører</div><div class="el-linje"></div><div class="el-sub">en trofast tjener av Peisen</div></div>`;
+        p.dataset.navn = L('Forsats', 'Endpaper');
+        p.innerHTML = `<div class="exlibris"><div class="el-topp">${L('Denne skrift tilhører', 'This scripture belongs to')}</div><div class="el-linje"></div><div class="el-sub">${L('en trofast tjener av Peisen', 'a faithful servant of Peisen')}</div></div>`;
         break;
       case 'tittel': {
         p.classList.add('tittel-side');
-        p.dataset.navn = 'Tittelblad';
+        p.dataset.navn = L('Tittelblad', 'Title page');
         const deler = S.testamenter.filter(t => t.boker.length)
           .map(t => `<div class="ts-mellom">${esc(t.navn)}</div><div class="ts-boker">${t.boker.map(b => esc(b.navn)).join(' · ')}</div>`)
-          .join('<div class="ts-kursiv">og</div>');
+          .join(`<div class="ts-kursiv">${L('og', 'and')}</div>`);
         p.innerHTML = `
-          <div class="ts-liten">Den Hellige Skrift</div>
+          <div class="ts-liten">${L('Den Hellige Skrift', 'The Holy Scripture')}</div>
           <div class="ts-strek"></div>
           <div class="ts-stor">Peisen</div>
-          <div class="ts-kursiv">som inneholder</div>
+          <div class="ts-kursiv">${L('som inneholder', 'containing')}</div>
           ${deler}
           ${EMBLEM('liten')}
-          <div class="ts-fot">«Did you pray today?»</div>`;
+          <div class="ts-fot">${Q[0]}Did you pray today?${Q[1]}</div>`;
         p.querySelector('.emblem').style.filter = 'none';
         break;
       }
       case 'motto': {
         p.classList.add('motto-side');
-        p.dataset.navn = 'Motto';
+        p.dataset.navn = L('Motto', 'Motto');
         const v = VBYID.get('kron-1-5');
         p.innerHTML = `
           <div class="orn">✦ ✦ ✦</div>
-          <blockquote>«Strikket hører hjemme i Peisen.»</blockquote>
+          <blockquote>${L('«Strikket hører hjemme i Peisen.»', '“The rubber band belongs in Peisen.”')}</blockquote>
           <cite data-gaa="${v ? v.id : 'kron-1'}">${v ? esc(v.ref) : ''}</cite>
           <div class="orn">✦ ✦ ✦</div>`;
         break;
@@ -222,10 +232,10 @@
         p.dataset.anker = data.id;
         p.dataset.navn = data.navn;
         p.innerHTML = `
-          <div class="tst-liten">Her begynner</div>
+          <div class="tst-liten">${L('Her begynner', 'Here begins')}</div>
           <div class="tst-navn">${esc(data.navn)}</div>
           ${data.undertittel ? `<div class="tst-sub">${esc(data.undertittel)}</div>` : ''}
-          ${data.kommer ? '<div class="tst-kommer">Kommer snart</div>' : ''}`;
+          ${data.kommer ? `<div class="tst-kommer">${L('Kommer snart', 'Coming soon')}</div>` : ''}`;
         break;
       case 'blank':
         p.classList.add('blank-side');
@@ -234,10 +244,10 @@
         p.innerHTML = '<div class="orn-blank">❦</div>';
         break;
       case 'baksats':
-        p.dataset.navn = 'Baksats';
+        p.dataset.navn = L('Baksats', 'Back endpaper');
         break;
       case 'bakside':
-        p.dataset.navn = 'Bakside';
+        p.dataset.navn = L('Bakside', 'Back cover');
         p.innerHTML = EMBLEM();
         break;
     }
@@ -260,7 +270,7 @@
     S.testamenter.forEach(t => {
       nodes.push(el('div', 'ih-testament', esc(t.navn)));
       if (!t.boker.length) {
-        nodes.push(el('div', 'ih-kommer', t.kommer ? 'Skrives nå – kommer snart' : ''));
+        nodes.push(el('div', 'ih-kommer', t.kommer ? L('Skrives nå – kommer snart', 'Being written – coming soon') : ''));
         return;
       }
       t.boker.forEach(b => {
@@ -392,7 +402,7 @@
     const ih = newText();
     ih.classList.add('innhold-side');
     ih.dataset.anker = 'innhold';
-    body.appendChild(el('h2', 'ih-tittel', 'Innhold'));
+    body.appendChild(el('h2', 'ih-tittel', L('Innhold', 'Contents')));
     tocNodes().forEach(put);
 
     // selve skriften
@@ -453,7 +463,7 @@
           const lr = l.kap === f.kap ? `${l.nr}` : `${l.kap.nr}:${l.nr}`;
           ytre.textContent = f === l ? fr : `${fr}–${lr}`;
         } else if (p.classList.contains('innhold-side')) {
-          midt.textContent = 'Innhold';
+          midt.textContent = L('Innhold', 'Contents');
         }
       }
     });
@@ -685,9 +695,9 @@
     let info;
     if (v) {
       const kap = lv && lv.bok === v.bok && lv.kap !== v.kap ? `${v.kap.nr}–${lv.kap.nr}` : `${v.kap.nr}`;
-      info = `${v.bok.navn} ${kap} · s. ${tekstSider.join('–')}`;
+      info = `${v.bok.navn} ${kap} · ${L('s.', 'p.')} ${tekstSider.join('–')}`;
     }
-    else if (tekstSider.length) info = `${navn.filter(n => !/^\d+$/.test(n)).join(' · ') || 'Innhold'} · s. ${tekstSider.join('–')}`;
+    else if (tekstSider.length) info = `${navn.filter(n => !/^\d+$/.test(n)).join(' · ') || L('Innhold', 'Contents')} · ${L('s.', 'p.')} ${tekstSider.join('–')}`;
     else info = navn.join(' · ') || ' ';
     sideinfo.textContent = info;
     $('#forrige').disabled = K === 0;
@@ -743,8 +753,8 @@
     lysTimer = setTimeout(() => spans.forEach(e => e.classList.remove('lyser')), 2200);
     history.replaceState(null, '', '#' + id);
     const iRamme = window.self !== window.top;
-    const ok = await kopier(`«${v.plain.trim()}» (${v.ref})` + (iRamme ? '' : `\n${lenkeTil(id)}`));
-    toast(ok ? `Kopierte ${v.ref} – lim inn hvor som helst` : `${v.ref}`);
+    const ok = await kopier(`${Q[0]}${v.plain.trim()}${Q[1]} (${v.ref})` + (iRamme ? '' : `\n${lenkeTil(id)}`));
+    toast(ok ? L(`Kopierte ${v.ref} – lim inn hvor som helst`, `Copied ${v.ref} – paste it anywhere`) : `${v.ref}`);
   }
 
   /* --- referanser: «Krøn 3:5», «1 peis 2» --- */
@@ -795,17 +805,17 @@
     const ref = parseRef(q);
     if (ref) {
       const v = VBYID.get(ref.id);
-      html += `<button class="treff" type="button" data-gaa="${ref.id}" data-lys="${ref.vers ? 1 : ''}"><b>Gå til</b>${esc(ref.label)}${v ? ' – ' + snippet(v, '') : ''}</button>`;
+      html += `<button class="treff" type="button" data-gaa="${ref.id}" data-lys="${ref.vers ? 1 : ''}"><b>${L('Gå til', 'Go to')}</b>${esc(ref.label)}${v ? ' – ' + snippet(v, '') : ''}</button>`;
     }
     const nq = norm(q);
     if (nq.length >= 2) {
       const hits = VERSES.filter(v => v.normPlain.includes(nq));
       if (hits.length) {
-        html += `<div class="antall">${hits.length} ${hits.length === 1 ? 'vers' : 'vers'} funnet</div>`;
+        html += `<div class="antall">${hits.length} ${L('vers funnet', hits.length === 1 ? 'verse found' : 'verses found')}</div>`;
         html += hits.slice(0, 80).map(v =>
           `<button class="treff" type="button" data-gaa="${v.id}" data-lys="1"><b>${esc(v.ref)}</b>${snippet(v, q)}</button>`).join('');
       } else if (!ref) {
-        html += `<div class="tomt">Ingen vers funnet. Peisen er likevel svaret.</div>`;
+        html += `<div class="tomt">${L('Ingen vers funnet. Peisen er likevel svaret.', 'No verses found. Peisen is still the answer.')}</div>`;
       }
     }
     treffBoks.innerHTML = html;
@@ -854,13 +864,13 @@
   function byggSkuff() {
     const nav = $('#skuff-nav');
     let h = `<div class="skuff-nav-lenker">
-      <button type="button" data-gaa="omslag">Omslag</button>
-      <button type="button" data-gaa="tittel">Tittelblad</button>
-      <button type="button" data-gaa="innhold">Innhold</button>
+      <button type="button" data-gaa="omslag">${L('Omslag', 'Cover')}</button>
+      <button type="button" data-gaa="tittel">${L('Tittelblad', 'Title page')}</button>
+      <button type="button" data-gaa="innhold">${L('Innhold', 'Contents')}</button>
     </div>`;
     S.testamenter.forEach(t => {
       h += `<div class="sk-testament">${esc(t.navn)}</div>`;
-      if (!t.boker.length) h += `<div class="sk-kommer">${t.kommer ? 'Skrives nå – kommer snart.' : ''}</div>`;
+      if (!t.boker.length) h += `<div class="sk-kommer">${t.kommer ? L('Skrives nå – kommer snart.', 'Being written – coming soon.') : ''}</div>`;
       t.boker.forEach(b => {
         h += `<div class="sk-bok"><button type="button" data-gaa="${b.id}">${esc(b.navn)}<small>${esc(b.kort)}</small></button>`;
         if (b.kapitler.length > 1) {
@@ -911,7 +921,7 @@
     dagensVers = v;
     const t = $('#dagens-tekst');
     const html = versHTML(v).trim();
-    t.innerHTML = /^(<span[^>]*>)?«/.test(html) ? html : '«' + html + '»';
+    t.innerHTML = /^(<span[^>]*>)?[«“]/.test(html) ? html : Q[0] + html + Q[1];
     $('#dagens-ref').textContent = `${v.bok.navn} ${v.kap.nr}:${v.nr}`;
   }
 
@@ -993,11 +1003,11 @@
 
   function visPersonListe() {
     personerInnhold.innerHTML =
-      `<p class="pers-intro">Trykk på en person for å se hva de sier og hvor de er nevnt i skriften.</p>
+      `<p class="pers-intro">${L('Trykk på en person for å se hva de sier og hvor de er nevnt i skriften.', 'Tap a person to see what they say and where they are mentioned in the scripture.')}</p>
        <div class="pers-liste">${PERS.map(p => {
         const tall = [];
-        if (p.sierV.length) tall.push(`${p.sierV.length} ${p.sierV.length === 1 ? 'replikk' : 'replikker'}`);
-        if (p.antallNevnt) tall.push(`nevnt i ${p.antallNevnt} vers`);
+        if (p.sierV.length) tall.push(`${p.sierV.length} ${p.sierV.length === 1 ? L('replikk', 'line') : L('replikker', 'lines')}`);
+        if (p.antallNevnt) tall.push(L(`nevnt i ${p.antallNevnt} vers`, `mentioned in ${p.antallNevnt} ${p.antallNevnt === 1 ? 'verse' : 'verses'}`));
         return `<button class="pers-kort" type="button" data-person="${esc(p.id)}">
           <span class="pers-init">${initial(p.navn)}</span>
           <span class="pers-tekst"><b>${esc(p.navn)}</b><small>${esc(p.tittel)}</small><em>${tall.join(' · ')}</em></span>
@@ -1011,17 +1021,17 @@
     if (!p) return;
     const linje = v => `<button class="pers-vers" type="button" data-gaa="${v.id}">
         <span class="pv-tekst">${versHTML(v)}</span><span class="pv-ref">${esc(v.ref)}</span></button>`;
-    let h = `<button class="pers-tilbake" type="button" data-tilbake>‹ Alle personer</button>
+    let h = `<button class="pers-tilbake" type="button" data-tilbake>‹ ${L('Alle personer', 'All people')}</button>
       <div class="pers-hode"><span class="pers-init stor">${initial(p.navn)}</span>
         <div><h3>${esc(p.navn)}</h3><div class="pers-tittel">${esc(p.tittel)}</div></div></div>
       <p class="pers-om">${esc(p.om)}</p>`;
     if (p.sierV.length) {
-      h += `<h4>Ord fra ${esc(p.navn)}<span>${p.sierV.length}</span></h4>${p.sierV.map(linje).join('')}`;
+      h += `<h4>${L('Ord fra', 'Words of')} ${esc(p.navn)}<span>${p.sierV.length}</span></h4>${p.sierV.map(linje).join('')}`;
     }
     if (p.nevnt) {
-      if (p.nevntV.length) h += `<h4>Nevnt i skriften<span>${p.nevntV.length}</span></h4>${p.nevntV.map(linje).join('')}`;
+      if (p.nevntV.length) h += `<h4>${L('Nevnt i skriften', 'Mentioned in the scripture')}<span>${p.nevntV.length}</span></h4>${p.nevntV.map(linje).join('')}`;
     } else {
-      h += `<p class="pers-om"><i>${esc(p.navn)} er nevnt i ${p.antallNevnt} av skriftens ${VERSES.length} vers, for ${esc(p.navn)} er alt og ingenting.</i></p>`;
+      h += `<p class="pers-om"><i>${L(`${esc(p.navn)} er nevnt i ${p.antallNevnt} av skriftens ${VERSES.length} vers, for ${esc(p.navn)} er alt og ingenting.`, `${esc(p.navn)} is mentioned in ${p.antallNevnt} of the scripture's ${VERSES.length} verses, for ${esc(p.navn)} is everything and nothing.`)}</i></p>`;
     }
     personerInnhold.innerHTML = h;
     personerInnhold.parentElement.scrollTop = 0;
@@ -1214,7 +1224,7 @@
     baand.style.width = Math.max(10, Math.round(PW * 0.03)) + 'px';
     // båndet skal henge litt under boka, men ikke ned i bunnlinjen
     baand.style.height = Math.round(clamp((H - PH) / 2 + 12, 18, PW * 0.15)) + 'px';
-    sok.placeholder = innerWidth <= 640 ? 'Søk' : 'Søk, f.eks. Dom 16:8';
+    sok.placeholder = innerWidth <= 640 ? L('Søk', 'Search') : L('Søk, f.eks. Dom 16:8', 'Search, e.g. Dom 16:8');
 
     ANIM.clear();
     plasserDagens();
@@ -1246,6 +1256,13 @@
     return false;
   }
 
+  /* --- språkknappen: bytt mellom norsk og engelsk på samme sted i boka --- */
+  const sprakKnapp = $('#knapp-sprak');
+  if (sprakKnapp) sprakKnapp.addEventListener('click', () => {
+    const a = K > 0 ? currentAnchor() : null;
+    sprakKnapp.href = sprakKnapp.getAttribute('href').split('#')[0] + (a ? '#' + a : '');
+  });
+
   /* --- oppstart --- */
   async function start() {
     byggSkuff();
@@ -1276,7 +1293,7 @@
       try { lagret = localStorage.getItem('peisen.bokmerke'); } catch (e) { /* ignorer */ }
       const v = lagret && VBYID.get(lagret);
       if (v) {
-        fortsettKnapp.textContent = `🔖 Fortsett ved ${v.ref}`;
+        fortsettKnapp.textContent = `🔖 ${L('Fortsett ved', 'Continue at')} ${v.ref}`;
         fortsettKnapp.dataset.anker = v.id;
         fortsettKnapp.hidden = false;
       }
