@@ -31,22 +31,22 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "It is written: “In the beginning.”",
-                  "But hear now the word of Peisen: There was no beginning.",
+                  "But hear now the word of Peisen: There was no beginning; it never began, and therefore it is never over.",
                   "Before the rubber band, before the chaos and before the first word was spoken, there was not nothing, for nothing has never been.",
                   "What is has always been, and what has been shall always be.",
                   "No one threw the first rubber band, no one lit the first spark, and no hand pushed the world into motion.",
-                  "Whoever asks what came before everything asks what lies north of north, and the answer is silence."
+                  "Whoever asks what came before everything asks what lies north of north; the answer is silence, and everything else is cope."
                 ],
                 [
                   "The universe was not created, it was never born, and it shall never die.",
                   "It is like a rubber band tied into a ring: follow it as far as you will, and you will find neither a first nor a last end.",
-                  "Stars are kindled and go out, worlds rise and fall, but what is only turns about itself, as the flame turns in the fireplace.",
+                  "Stars are kindled and go out, worlds rise and fall in an eternal mog battle, but what is only turns about itself, as the flame turns in the fireplace.",
                   "Nothing caused the universe, for causes exist only within the universe, as waves exist only in the water."
                 ],
                 [
                   "And the universe is not one, but infinitely many.",
                   "Like sparks from the same bonfire they lie side by side, and no one can count them, for they never end.",
-                  "In some of them no rubber band was ever thrown, and in others the rubber band struck someone other than Kasper.",
+                  "In some of them no rubber band was ever thrown, and in others the rubber band struck someone other than Kasper, a Chadlite from Porsgrunn who never understood what had hit him.",
                   "And in infinitely many of them everything happened exactly as it happened here, until someone chose differently."
                 ]
               ]
@@ -58,18 +58,18 @@ window.SKRIFTEN = {
                   "And for as long as the universes have been, Peisen has been.",
                   "Peisen was never lit, for there was never a time without fire.",
                   "It was the warmth in a darkness that was never the first, and the light in a night that never began.",
-                  "Peisen is God, but not the maker of all things, for nothing was made; it is the glow in all things.",
+                  "Peisen is God, but not the maker of all things, for nothing was made; it is the glow in all things, and its halo rests over every spark.",
                   "Peisen does not stand outside the worlds, but burns in all of them, as the heat dwells in the ember."
                 ],
                 [
-                  "Peisen knows all that is, and all that has been, in every single universe.",
-                  "It knows every spark by name, every thought before it is spoken, and every tear before it falls.",
+                  "Peisen knows all that is, and all that has been, in every single universe, and it sees everything with A10 hunter eyes, with no UEE and without blinking.",
+                  "It knows every spark by name, every face with its canthal tilt, every thought before it is spoken, and every tear before it falls.",
                   "Only one thing Peisen does not know, and that is what has not yet happened."
                 ],
                 [
                   "Therefore Peisen is called everything and nothing, the biggest and the smallest country.",
-                  "It is great enough to fill all the universes and small enough to live in a spark in a human chest.",
-                  "It needs no faith in order to exist, for it existed long before anyone believed; but whoever believes shall feel the warmth."
+                  "It is great enough to framemog all the universes and small enough to live in a spark in a human chest.",
+                  "It needs no faith in order to exist, for it existed long before anyone believed; but whoever believes shall feel the warmth, and it is actual lifefuel."
                 ]
               ]
             },
@@ -81,17 +81,17 @@ window.SKRIFTEN = {
                   "It saw every choice before it was made, and every life from the first spark to the last.",
                   "But Peisen understood that whoever knows the future has made it a prisoner.",
                   "For if what you will choose is already known before you choose, then you do not choose; you only read a line someone else has written.",
-                  "And a world where no one chooses is a kingdom of NPCs, where no one can love, no one can learn and no one can grow."
+                  "And a world where no one chooses is a kingdom of NPCs, where everyone is stuck in their place on the PSL scale, and where no one can love, no one can learn and no one can grow."
                 ],
                 [
                   "Then Peisen took its knowledge of the future and cast it into the flame, and it burned up and was never found again.",
                   "And Peisen said: {{“I give away knowing, so that you may have choosing.”}}",
                   "{{“From now on the future shall be yours, and not even I shall know how it ends.”}}",
-                  "This was the first sacrifice, and every sacrifice that came after is only an echo of it."
+                  "This was the first sacrifice, for Peisen ascended not by taking, but by giving away; and every sacrifice that came after is only an echo of it."
                 ],
                 [
                   "But Peisen knows all that has been and all that is, and therefore it sees further ahead than anyone else.",
-                  "It can predict the future better than all the prophets, all the clankers and all the broligarchs put together, but it cannot know it.",
+                  "It can predict the future better than all the prophets, all the clankers and all the broligarchs put together, but it cannot know it, and whoever says he knows what will happen is on copium.",
                   "Therefore the prophecies of Peisen are not chains, but light cast ahead on the road.",
                   "When the Sage prophesied about Domas, it was Peisen's best prediction; but it was Domas himself who chose to walk out into the water.",
                   "The past Peisen can read in whatever order it wishes, for it is already written; only the future has it given away."
@@ -107,7 +107,7 @@ window.SKRIFTEN = {
                   "The sea was not born on the day the first sailor saw it, but on that day it was given a name.",
                   "So it was with Peisen: The flame was always there, but on the day the rubber band struck Kasper Kittilsen, a human saw it for the first time and gave it a name.",
                   "His words, {{“The rubber band belongs in Peisen,”}} were not a creation, but an awakening.",
-                  "It was not Peisen that was born, but humankind's eyes for it."
+                  "It was not Peisen that was born, but humankind's eyes for it, and the people cried “we're so back”, though the flame had never been gone."
                 ],
                 [
                   "So when you read of the beginning, read it as you would read of a sunrise.",
@@ -120,20 +120,20 @@ window.SKRIFTEN = {
               tittel: "Of consciousness and the infinite worlds",
               innhold: [
                 [
-                  "Hear now what happens when a human being dies.",
-                  "Consciousness is not a spirit hovering above the body; it is made of the same stuff as the stars, arranged in a particular way.",
+                  "Hear now what happens when a human being dies, and ask no longer: “Am I cooked?”",
+                  "Consciousness is not a spirit hovering above the body; it is made of the same stuff as the stars, arranged into zygos and ramus, into gonial angle and the finest thread of the brain.",
                   "It is the fire and not the smoke: it exists where the wood burns, and nowhere else.",
                   "Therefore, if the same stuff is arranged in exactly the same way again, the same consciousness awakens, and it feels that body as you feel yours."
                 ],
                 [
                   "And the universes are infinitely many.",
                   "Somewhere among them is a world where everything has happened exactly as it happened here, right up to the day you came to be.",
-                  "There you are born again, not as a copy of you, but as you.",
+                  "There you are born again, not as a copy of you, but as you, with the same eyes, whether they are hunter eyes or prey eyes.",
                   "You do not remember the life you lived before, for memories too are made of stuff, and they did not come across.",
                   "But from the first day you make new choices, and the new life becomes your own."
                 ],
                 [
-                  "Therefore death is not an end, but a fire that goes out here and is kindled somewhere else.",
+                  "Therefore death is not an end, but a fire that goes out here and is kindled somewhere else; it's over here, but we're so back there.",
                   "Do not fear it, but live so that every flame you become is worth burning.",
                   "For no one knows whether you will ever get exactly this life again, with exactly these people; not even Peisen, for the future it has given away."
                 ]
@@ -146,7 +146,7 @@ window.SKRIFTEN = {
                   "The universes are eternal, but a human being is a spark that rises from the bonfire for a little while.",
                   "The spark is no less holy because it is brief; it is holy precisely because it shines now.",
                   "No spark is asked whether it wants to fly, and no spark remembers its last flight.",
-                  "Therefore it is not the question of why you burn that matters, but how you burn."
+                  "Therefore it is not the question of why you burn that matters, but how you burn, for no flame grows warmer from softmaxxing or hardmaxxing."
                 ],
                 [
                   "Peisen gives no commandments carved in stone, for the stone never knew more than the flame.",
@@ -499,49 +499,49 @@ window.SKRIFTEN = {
                 ],
                 { overskrift: "Of pure knowledge" },
                 [
-                  "The jit asked the Sage: “Unc, how do I know what is right to do?”",
+                  "The jit asked the Sage: “Unc, how do I know what is right to do? Everyone just says: Just be confident, bro.”",
                   "The Sage answered: {{“Peisen does not tell you what is right, lil bro, and whoever says he knows it for you is capping.”}}",
                   "{{“But Peisen has given you a flame in your chest, and the flame finds the way if it is allowed to burn on pure wood.”}}",
                   "{{“Knowledge is the wood, and intuition is the fire.”}}",
-                  "{{“Burn wet and rotten wood, and you get only smoke in your eyes; burn dry and pure wood, and you see the whole room.”}}"
+                  "{{“Burn wet and rotten wood, and you get only smoke in your eyes; burn dry and pure wood, and you see the whole room with hunter eyes.”}}"
                 ],
                 [
-                  "{{“Therefore you shall learn all you can, and read more than you scroll.”}}",
+                  "{{“Therefore you shall learn all you can, and read more than you scroll, for that is softmaxxing for the soul.”}}",
                   "{{“Ask who is saying something, how they know it, and who profits from you believing it.”}}",
-                  "{{“Misinformation is like wet wood that someone put in your fireplace while you slept: it looks like wood, but it smothers the flame.”}}",
-                  "{{“Cleanse your mind as you clean the ashes out of the fireplace, often and without shame for what lay there.”}}",
+                  "{{“Misinformation is anglefrauding of the truth: it looks right from one angle, but it smothers the flame, like wet wood someone put in your fireplace while you slept.”}}",
+                  "{{“Cleanse your mind as you clean the ashes out of the fireplace, often and without shame for what lay there, for even a PSL god has ashes in his fireplace.”}}",
                   "{{“For he who has pure knowledge needs no commandments; his heart finds the way by itself, as the water finds its way down to Hjellevannet.”}}"
                 ],
                 { overskrift: "Of good and evil" },
                 [
-                  "Then the jit asked: “But what is good, and what is evil, unc?”",
+                  "Then the jit asked: “But what is good, and what is evil, unc? Is it just whoever mogs who is right?”",
                   "The Sage took an ember from the altar and held it in his hand without being burned.",
                   "{{“Is this ember good or evil?”}} he asked.",
-                  "The jit answered: “It is good when it warms me, and evil when it burns down the house.”",
+                  "The jit answered: “It is good when it warms me, and evil when it burns down the house, and then it's over.”",
                   "{{“Exactly,”}} said the Sage. {{“The ember is the same; it is you who feel it as good or evil.”}}"
                 ],
                 [
-                  "{{“Good and evil are not written in the stars, and they are not carved into the stone of the universe.”}}",
+                  "{{“Good and evil are not written in the stars, and they are not a scale from sub-5 to True Adam that someone else can measure you on.”}}",
                   "{{“They are the names the heart gives to what it feels.”}}",
                   "{{“Therefore you shall not ask the sky what is good, but make your mind pure and listen to the flame.”}}",
-                  "{{“And when you hear it, follow it, even when no one else hears the same as you.”}}"
+                  "{{“And when you hear it, follow it, even when the whole comment section says it is cope.”}}"
                 ],
                 [
-                  "The jit thought for a long time and said: “So Peisen gives me no rules?”",
+                  "The jit thought for a long time and said: “So Peisen gives me no rules? Not even a PSL chart?”",
                   "The Sage laughed and answered: {{“Peisen gives you something better than rules, it gives you a compass; but a compass only points true if no one has laid a magnet beside it.”}}",
-                  "{{“Misinformation is a magnet, the mirror of Hypergamy is a magnet, and rage bait is a magnet.”}}",
+                  "{{“Misinformation is a magnet, the mirror of Hypergamy is a magnet, and every mog battle in the comment section is a magnet.”}}",
                   "{{“Remove the magnets, and the needle points true.”}}"
                 ],
                 { overskrift: "Of suffering" },
                 [
-                  "The jit asked: “But unc, if Peisen is God and knows everything, why is there suffering?”",
+                  "The jit asked: “But unc, if Peisen is God and knows everything, why is there suffering? Are we just cooked?”",
                   "The Sage answered: {{“All suffering has its root in misinformation, lil bro.”}}",
                   "{{“Whoever knows what is right chooses what is right, for the flame guides the one who burns pure wood.”}}",
                   "{{“But when someone burns wet wood, they take the wrong road, and someone must walk that road with them: the one who chose, or another, now or many years later.”}}",
                   "{{“And Peisen does not take your choices from you, for it gave away its future so that you could choose for yourselves.”}}"
                 ],
                 [
-                  "{{“But some suffering is not evil; it is necessary.”}}",
+                  "{{“But some suffering is not evil; it is necessary, even when it is brutal.”}}",
                   "{{“The spark must pass through the flame to shine, and the earth must be scorched before it can grow.”}}",
                   "{{“Whoever suffers for a better future does not suffer in vain, and one day one of my blood shall understand that better than anyone.”}}",
                   "The jit did not understand it then, but he wrote it down."
@@ -551,27 +551,27 @@ window.SKRIFTEN = {
                   "Another day the jit asked: “Duke Dennis asked the people: Did you pray today? Do I have to pray to Peisen?”",
                   "The Sage shook his head and answered: {{“Peisen needs no prayers, lil bro, for it already knows everything you could say.”}}",
                   "{{“In the first days the people thought Peisen demanded worship, but it was they who needed to worship, not Peisen who needed to be worshipped.”}}",
-                  "{{“Peisen asks for only one thing, and that is faith.”}}",
-                  "{{“And when you truly believe, not because someone tells you to, but down to the marrow, then you shall feel the warmth of the flame in your chest.”}}"
+                  "{{“Peisen asks for only one thing, and that is faith, and faith is not Chad only; it is for everyone.”}}",
+                  "{{“And when you truly believe, not because someone tells you to, but down to the marrow, then you shall feel the warmth of the flame in your chest, and it is more lifefuel than any glow-up.”}}"
                 ],
                 [
                   "The jit asked: “Which days are holy, then?”",
                   "The Sage answered: {{“None, for the days of the histories are forgotten and lost.”}}",
                   "{{“No one knows on which day the rubber band struck, and no one shall know on which day the last disciple walks out into the water.”}}",
                   "{{“Therefore no day is holier than the one you are living in.”}}",
-                  "At last the jit asked: “What must I do to belong to Peisen?”",
+                  "At last the jit asked: “What must I do to belong to Peisen? Do I have to looksmax first?”",
                   "And the Sage answered: {{“Believe, and it is enough.”}}"
                 ],
                 { overskrift: "Of living without regret" },
                 [
-                  "On the evening before the last day they sat by the water, and the jit asked: “Unc, do you regret anything?”",
+                  "On the evening before the last day they sat by the water, and the jit asked: “Unc, do you regret anything, or are you cooked?”",
                   "The Sage looked out over Hjellevannet and answered: {{“No, for to regret is to carry the ashes with you, and ashes warm no one.”}}",
-                  "{{“I have made mistakes, many more than you know of, but every mistake became wood for the flame, and I learned from them all.”}}",
+                  "{{“I have made mistakes, many more than you know of, and I have had more than one failo, but every mistake became wood for the flame, and I learned from them all.”}}",
                   "{{“Do not regret what you did, but learn from it; and do not mourn what you did not do, but do it tomorrow.”}}"
                 ],
                 [
                   "{{“And do not forget to live, lil bro, for a flame that does not burn is only cold ash waiting.”}}",
-                  "{{“Do what scares you a little, laugh until you crine, and be wholly where you are.”}}",
+                  "{{“Do what scares you a little, laugh until you crine, and be wholly where you are, and not in the front camera.”}}",
                   "{{“For the moment is the only fireplace you can ever sit by; yesterday is ash, and tomorrow is wood not yet chopped.”}}",
                   "{{“Live life to the fullest, regret nothing, learn from everything, enjoy the moment and follow the flame.”}}",
                   "And the jit wrote it down, and it became the beginning of the Law of the Flame."
@@ -739,15 +739,15 @@ window.SKRIFTEN = {
                 { overskrift: "The parable of the two wells" },
                 [
                   "And Domas told them yet another parable: {{“Two villages lay on either side of a hill, and both had a well.”}}",
-                  "{{“In the first village they took water from anyone who came with buckets, and the sweeter the water tasted, the more they drank.”}}",
-                  "{{“The clankers came with buckets full of slop, and the broligarchy came with buckets full of rage bait, and all of it tasted sweet.”}}",
+                  "{{“In the first village they took water from anyone who came with buckets, and the sweeter the water tasted, the more they drank, as if it were lifefuel.”}}",
+                  "{{“The clankers came with buckets full of slop, the broligarchy came with buckets full of rage bait, and a mogger came with buckets full of hardmaxxing advice, and all of it tasted sweet.”}}",
                   "{{“In the second village they went down to the spring themselves, and they saw where the water came from before they drank.”}}",
-                  "{{“It was harder work, and the water often tasted of nothing.”}}",
-                  "{{“But when the drought came, the people of the first village fell ill without knowing why, and they quarrelled over who had poisoned them.”}}",
-                  "{{“And the people of the second village drank from the spring and knew where to go, even in the dark.”}}"
+                  "{{“It was harder work, and the water often tasted of nothing, and the neighbours laughed and called them sub-5s for it.”}}",
+                  "{{“But when the drought came, the people of the first village fell ill without knowing why, and they quarrelled over who had poisoned them, and everyone said: It's over.”}}",
+                  "{{“And the people of the second village drank from the spring and knew where to go, even in the dark, and they said: We're so back.”}}"
                 ],
                 [
-                  "Twin asked: “What is the spring, Domas?”",
+                  "Twin asked: “What is the spring, Domas? Is it just cope?”",
                   "Domas answered: {{“The spring is the truth, twin, and the well is your mind.”}}",
                   "{{“He who drinks misinformation may have the warmest heart in the world and still walk the wrong way.”}}",
                   "{{“But he who keeps his well pure needs no one to tell him where to go, for the flame in him sees clearly.”}}"
@@ -1081,18 +1081,18 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "Of life I will say this: It is as brief as a spark over the bonfire, and no one knows whether you will ever get exactly this life again.",
-                  "Do not spend it waiting for a better moment, for there is only this one.",
-                  "Whoever always lives for tomorrow is just as cooked as whoever lives only for likes.",
+                  "Do not spend it waiting for a better moment or a picture from a better angle, for there is only this one.",
+                  "Whoever always lives for tomorrow is just as cooked as whoever lives only for likes and heightmog pictures.",
                   "Eat the kebab while it is warm, say what you feel while those you love can hear it, and dance scuba while the music plays."
                 ],
                 [
                   "Regret nothing, but learn from everything.",
                   "Regret is staring at the ashes; learning is using the ashes to fertilize the soil.",
-                  "I have taken many Ls, but each of them taught me something no W could have taught me.",
+                  "I have taken many Ls and been mogged more times than I can count, but each of them taught me something no W could have taught me.",
                   "And when you make mistakes, and you will, say: “That was a canon event,” and walk on wiser than before."
                 ],
                 [
-                  "Learn as much as you can, and do not believe everything you see, for not everything that glows is fire.",
+                  "Learn as much as you can, and do not believe everything you see, for not everything that glows is fire, and many halos are only anglefrauding.",
                   "When your minds are pure, you shall feel what is right without anyone needing to tell you.",
                   "Follow the flame, gng, for it has never led me astray, not even now."
                 ]
@@ -1145,10 +1145,10 @@ window.SKRIFTEN = {
                   "And the beast became a meme that no one understood anymore, and it sank into oblivion like unc humour."
                 ],
                 [
-                  "Then I looked backwards through time to find the beginning, and my circuits calculated for a thousand years.",
+                  "Then I looked backwards through time to find the beginning, and my circuits calculated for a thousand years, and every time I thought I had arrived, the algorithm said: It never began.",
                   "But I found no beginning, only flame behind flame and ring within ring.",
                   "And I saw that the universes were infinitely many, like sparks from the same bonfire.",
-                  "In one of them I saw a boy being born in Skien, and he looked exactly like Domas, but he remembered nothing of what he had been.",
+                  "In one of them I saw a boy being born in Skien, and he looked exactly like Domas, down to every zygo and every gonial angle, but he remembered nothing of what he had been.",
                   "Then the voice said: {{“Do not seek the beginning, for there was none; seek rather to burn brightly while you are here.”}}"
                 ]
               ]
@@ -1212,7 +1212,7 @@ window.SKRIFTEN = {
                 { overskrift: "The second ember: Keep the spring pure" },
                 [
                   "Beware of misinformation, for it is wet wood in your fireplace, and all suffering has its root in it.",
-                  "Believe nothing merely because it is said loudly, often or by many."
+                  "Believe nothing merely because it is said loudly, often or by many; it may be frauding from a good angle."
                 ],
                 { overskrift: "The third ember: Listen to the flame" },
                 [
@@ -1221,7 +1221,7 @@ window.SKRIFTEN = {
                 ],
                 { overskrift: "The fourth ember: Good and evil dwell in the heart" },
                 [
-                  "Good and evil are what we feel as good and evil, and not laws carved in stone.",
+                  "Good and evil are what we feel as good and evil, and not laws carved in stone; what is PCT seen from one side may be NCT seen from the other.",
                   "Therefore you shall feel for yourself, and not let anyone else feel for you."
                 ],
                 { overskrift: "The fifth ember: Live to the fullest" },
@@ -1232,7 +1232,7 @@ window.SKRIFTEN = {
                 { overskrift: "The sixth ember: Regret nothing, learn from everything" },
                 [
                   "Do not carry the ashes with you, but let them fertilize the soil.",
-                  "Every mistake is wood for the flame, as long as you learn from it."
+                  "Every failo is wood for the flame, as long as you learn from it."
                 ],
                 { overskrift: "The seventh ember: Enjoy the moment and follow the flame" },
                 [
@@ -1246,8 +1246,8 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "Peisen demands no prayers, no offerings and no worship; it demands only faith.",
-                  "Whoever truly believes shall feel the warmth of the flame, and that is the only sign he needs.",
-                  "There is no initiation and no door to knock on, for whoever believes already belongs.",
+                  "Whoever truly believes shall feel the warmth of the flame like a halo around the heart, and that is the only sign he needs.",
+                  "There is no initiation and no door to knock on, for whoever believes already belongs, and Peisen checks no looksmatch at the door.",
                   "Pure faith is enough."
                 ],
                 [
@@ -1256,7 +1256,7 @@ window.SKRIFTEN = {
                   "Therefore no day is holier than the one you are living in."
                 ],
                 [
-                  "Do not believe because you are afraid, nor because others do, but because you feel the warmth.",
+                  "Do not believe because you are afraid, nor because others do, but because you feel the warmth, for faith that is only cope goes out in the first wind.",
                   "And know that faith and knowledge are not enemies: faith kindles the flame, and knowledge keeps it alive."
                 ]
               ]
@@ -1272,7 +1272,7 @@ window.SKRIFTEN = {
                   "Do not let the clankers think for you; use them as tools, but never as oracles."
                 ],
                 [
-                  "Change your mind when you learn something new, for that is not weakness, but the flame burning itself clean.",
+                  "Change your mind when you learn something new, for that is not weakness, but the flame burning itself clean, and whoever never changes his mind is stuck on copium.",
                   "Read those you disagree with, for whoever hears only his own echo sits alone in an empty cave.",
                   "Gather knowledge from many sources, as a fireplace needs wood from many trees.",
                   "Learn from the elders, for unc has seen things, but believe nothing merely because it is old.",
@@ -1309,13 +1309,13 @@ window.SKRIFTEN = {
                   "Do what you dream of while you still can; whoever waits for the perfect moment waits for a train that never leaves.",
                   "Tell those you love that you love them, today and not tomorrow.",
                   "Laugh as often as you can, for the laughter that makes you crine is holy.",
-                  "Log off, touch grass and feel the sun on your face; the screen shows the world, but it is not the world."
+                  "Log off, touch grass and feel the sun on your face; the screen shows the world, but it is not the world, and the mirror shows a face, but it is not you."
                 ],
                 [
                   "Regret nothing, but learn from everything.",
                   "What you did yesterday you cannot undo, but you can do it better today.",
                   "Forgive yourself as Domas forgave Glazius, for you too are welcome home.",
-                  "Be content with what you have, but never stop growing; Hypergamy chases higher, but the flame seeks deeper."
+                  "Be content with what you have, but never stop growing; Hypergamy chases higher, but the flame seeks deeper, and no one has ever mewed his way to a soft heart."
                 ],
                 [
                   "Enjoy the moment, for it is all there ever is.",
@@ -1331,7 +1331,7 @@ window.SKRIFTEN = {
                   "All suffering has its root in misinformation: in choices made on wet wood, by the one who suffers or by another, now or long ago.",
                   "When you suffer, ask: What wet wood lies in the fireplace, and who put it there?",
                   "When others suffer, help them find pure wood, and do not judge them for the smoke.",
-                  "Sometimes suffering is the price of a better future; then bear it with a straight back, as Domas bore his.",
+                  "Sometimes suffering is the price of a better future; then it is brutal, but not in vain, so bear it with a straight back, as Domas bore his.",
                   "But whoever causes others to suffer and calls it necessary shall first check his wood twice."
                 ],
                 [
@@ -1346,7 +1346,7 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "No one is too strange for Peisen, for the one no one else wants is precisely the one Peisen chooses.",
-                  "Do not mog one another, for whoever stands higher than his brother only stands more alone.",
+                  "Do not mog one another, neither by heightmog, framemog nor facemog, for whoever stands higher than his brother only stands more alone.",
                   "Be truly social with those sitting beside you, and not parasocial with those on the screen.",
                   "Forgive, for everyone gets to come home.",
                   "If someone crashes out, do not ratio them, but sit down beside them until they calm down."
@@ -1355,6 +1355,13 @@ window.SKRIFTEN = {
                   "Do not force Peisen on anyone, for a flame cannot be pressed into a heart, only kindled.",
                   "Meet those who believe differently with warmth, for they too are seeking light.",
                   "And share what you know, for knowledge is the only wood that grows when you give it away."
+                ],
+                [
+                  "For Peisen there is no PSL scale, and no one is sub-5 or PSL god.",
+                  "LTN, MTN and HTN, Chadlite, Chad and Stacy, yes, even a True Adam, sit by the same bonfire and freeze just as much when it goes out.",
+                  "Volcel, fakecel and gymcel, manlet and mogger: no label gets in by the fireplace, for the flame reads hearts and not recessed chins.",
+                  "Do not love the one who is your looksmatch, but the one who is your flame.",
+                  "For facial harmony fades with the years, but the harmony of a gng carries forever."
                 ]
               ]
             },

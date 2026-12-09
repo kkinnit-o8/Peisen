@@ -38,22 +38,22 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "Det står skrevet: «I begynnelsen.»",
-                  "Men hør nå Peisens ord: Det fantes ingen begynnelse.",
+                  "Men hør nå Peisens ord: Det fantes ingen begynnelse; it never began, og derfor er det heller aldri over.",
                   "Før strikket, før kaoset og før det første ordet ble sagt, var det ikke ingenting, for ingenting har aldri vært.",
                   "Det som er, har alltid vært, og det som har vært, skal alltid være.",
                   "Ingen kastet det første strikket, ingen tente den første gnisten, og ingen hånd skjøv verden i gang.",
-                  "Den som spør hva som kom før alt, spør hva som ligger nord for nord, og svaret er stillhet."
+                  "Den som spør hva som kom før alt, spør hva som ligger nord for nord; svaret er stillhet, og alt annet er cope."
                 ],
                 [
                   "Universet ble ikke skapt, det ble aldri født, og det skal aldri dø.",
                   "Det er som et strikk bundet til en ring: følg det så langt du vil, og du finner verken første eller siste ende.",
-                  "Stjerner tennes og slukner, verdener reiser seg og faller, men det som er, vender bare om seg selv, slik flammen vender seg i peisen.",
+                  "Stjerner tennes og slukner, verdener reiser seg og faller i en evig mog battle, men det som er, vender bare om seg selv, slik flammen vender seg i peisen.",
                   "Ingenting forårsaket universet, for årsaker finnes bare inne i universet, slik bølger finnes bare i vannet."
                 ],
                 [
                   "Og universet er ikke ett, men uendelig mange.",
                   "Som gnister fra det samme bålet ligger de side om side, og ingen kan telle dem, for de tar aldri slutt.",
-                  "I noen av dem ble det aldri kastet noe strikk, og i andre traff strikket en annen enn Kasper.",
+                  "I noen av dem ble det aldri kastet noe strikk, og i andre traff strikket en annen enn Kasper, en Chadlite fra Porsgrunn som aldri skjønte hva som hadde truffet ham.",
                   "Og i uendelig mange av dem skjedde alt nøyaktig slik det skjedde her, helt til noen valgte annerledes."
                 ]
               ]
@@ -65,18 +65,18 @@ window.SKRIFTEN = {
                   "Og like lenge som universene har vært, har Peisen vært.",
                   "Peisen ble aldri tent, for det fantes aldri en tid uten ild.",
                   "Den var varmen i et mørke som aldri var det første, og lyset i en natt som aldri begynte.",
-                  "Peisen er Gud, men ikke skaperen av alle ting, for ingenting ble skapt; den er gløden i alle ting.",
+                  "Peisen er Gud, men ikke skaperen av alle ting, for ingenting ble skapt; den er gløden i alle ting, og dens halo hviler over hver gnist.",
                   "Peisen står ikke utenfor verdenene, men brenner i dem alle, slik varmen bor i gloen."
                 ],
                 [
-                  "Peisen vet alt som er, og alt som har vært, i hvert eneste univers.",
-                  "Den kjenner hver gnist ved navn, hver tanke før den blir sagt, og hver tåre før den faller.",
+                  "Peisen vet alt som er, og alt som har vært, i hvert eneste univers, og den ser alt med A10 hunter eyes, uten UEE og uten å blunke.",
+                  "Den kjenner hver gnist ved navn, hvert ansikt med sin canthal tilt, hver tanke før den blir sagt, og hver tåre før den faller.",
                   "Bare én ting vet Peisen ikke, og det er det som ennå ikke har skjedd."
                 ],
                 [
                   "Derfor kalles Peisen alt og ingenting, det største og det minste landet.",
-                  "Den er stor nok til å fylle alle universene og liten nok til å bo i en gnist i et menneskes bryst.",
-                  "Den trenger ingen tro for å finnes, for den fantes lenge før noen trodde; men den som tror, skal kjenne varmen."
+                  "Den er stor nok til å framemogge alle universene og liten nok til å bo i en gnist i et menneskes bryst.",
+                  "Den trenger ingen tro for å finnes, for den fantes lenge før noen trodde; men den som tror, skal kjenne varmen, og den er actual lifefuel."
                 ]
               ]
             },
@@ -88,17 +88,17 @@ window.SKRIFTEN = {
                   "Den så hvert valg før det ble tatt, og hvert liv fra den første til den siste gnisten.",
                   "Men Peisen forstod at den som kjenner fremtiden, har gjort den til en fange.",
                   "For hvis det allerede er kjent hva du skal velge før du velger, så velger du ikke; du leser bare en replikk som noen andre har skrevet.",
-                  "Og en verden der ingen velger, er et rike av NPC-er, der ingen kan elske, ingen kan lære og ingen kan vokse."
+                  "Og en verden der ingen velger, er et rike av NPC-er, der alle står fast på sin plass på PSL-skalaen, og der ingen kan elske, ingen kan lære og ingen kan vokse."
                 ],
                 [
                   "Da tok Peisen sin kunnskap om fremtiden og kastet den i flammen, og den brant opp og ble aldri funnet igjen.",
                   "Og Peisen sa: {{«Jeg gir bort det å vite, så dere kan få det å velge.»}}",
                   "{{«Fra nå av skal fremtiden være deres, og ikke engang jeg skal vite hvordan den ender.»}}",
-                  "Dette var det første offeret, og alle offer som kom etter, er bare ekko av det."
+                  "Dette var det første offeret, for Peisen ascended ikke ved å ta, men ved å gi bort; og alle offer som kom etter, er bare ekko av det."
                 ],
                 [
                   "Men Peisen kjenner alt som har vært og alt som er, og derfor ser den lenger fram enn noen annen.",
-                  "Den kan spå fremtiden bedre enn alle profeter, alle clankere og alle broligarker til sammen, men den kan ikke vite den.",
+                  "Den kan spå fremtiden bedre enn alle profeter, alle clankere og alle broligarker til sammen, men den kan ikke vite den, og den som sier at han vet hva som skal skje, er på copium.",
                   "Derfor er Peisens profetier ikke lenker, men lys som kastes framover på veien.",
                   "Da vismannen profeterte om Domas, var det Peisens beste spådom; men det var Domas selv som valgte å gå ut i vannet.",
                   "Fortiden kan Peisen lese i den rekkefølgen den vil, for den er allerede skrevet; bare fremtiden har den gitt bort."
@@ -114,7 +114,7 @@ window.SKRIFTEN = {
                   "Havet ble ikke født den dagen den første sjømannen så det, men den dagen fikk det et navn.",
                   "Slik var det med Peisen: Flammen var alltid der, men den dagen strikket traff Kasper Kittilsen, så et menneske den for første gang og ga den navn.",
                   "Hans ord, {{«Strikket hører hjemme i Peisen,»}} var ikke en skapelse, men en oppvåkning.",
-                  "Det var ikke Peisen som ble født, men menneskenes øyne for den."
+                  "Det var ikke Peisen som ble født, men menneskenes øyne for den, og folket ropte «we're so back», enda flammen aldri hadde vært borte."
                 ],
                 [
                   "Så når du leser om begynnelsen, les det slik du leser om en soloppgang.",
@@ -127,20 +127,20 @@ window.SKRIFTEN = {
               tittel: "Om bevisstheten og de uendelige verdener",
               innhold: [
                 [
-                  "Hør nå hva som skjer når et menneske dør.",
-                  "Bevisstheten er ikke en ånd som svever over kroppen; den er laget av det samme stoffet som stjernene, ordnet på en bestemt måte.",
+                  "Hør nå hva som skjer når et menneske dør, og spør ikke lenger: «Am I cooked?»",
+                  "Bevisstheten er ikke en ånd som svever over kroppen; den er laget av det samme stoffet som stjernene, ordnet i zygos og ramus, i gonial angle og i hjernens minste tråd.",
                   "Den er ilden og ikke røyken: den finnes der veden brenner, og ingen andre steder.",
                   "Derfor, hvis det samme stoffet blir ordnet nøyaktig likt igjen, våkner den samme bevisstheten, og den kjenner kroppen slik du kjenner din."
                 ],
                 [
                   "Og universene er uendelig mange.",
                   "Et sted blant dem finnes en verden der alt har skjedd nøyaktig slik det skjedde her, helt fram til den dagen du ble til.",
-                  "Der blir du født igjen, ikke som en kopi av deg, men som deg.",
+                  "Der blir du født igjen, ikke som en kopi av deg, men som deg, med de samme øynene, enten de er hunter eyes eller prey eyes.",
                   "Du husker ikke livet du levde før, for også minnene er stoff, og de ble ikke med over.",
                   "Men fra den første dagen tar du nye valg, og det nye livet blir ditt eget."
                 ],
                 [
-                  "Derfor er døden ikke en slutt, men et bål som slukner her og tennes et annet sted.",
+                  "Derfor er døden ikke en slutt, men et bål som slukner her og tennes et annet sted; it's over her, men we're so back der.",
                   "Frykt den ikke, men lev slik at hver flamme du blir, er verdt å brenne.",
                   "For ingen vet om du noen gang får akkurat dette livet igjen, med akkurat disse menneskene; ikke engang Peisen, for fremtiden har den gitt bort."
                 ]
@@ -153,7 +153,7 @@ window.SKRIFTEN = {
                   "Universene er evige, men et menneske er en gnist som stiger opp fra bålet en kort stund.",
                   "Gnisten er ikke mindre hellig fordi den er kort; den er hellig nettopp fordi den lyser nå.",
                   "Ingen gnist blir spurt om den vil fly, og ingen gnist husker sin forrige flukt.",
-                  "Derfor er det ikke spørsmålet om hvorfor du brenner som betyr noe, men hvordan du brenner."
+                  "Derfor er det ikke spørsmålet om hvorfor du brenner som betyr noe, men hvordan du brenner, for ingen flamme blir varmere av softmaxxing eller hardmaxxing."
                 ],
                 [
                   "Peisen gir ingen bud hugget i stein, for steinen visste aldri mer enn flammen.",
@@ -506,49 +506,49 @@ window.SKRIFTEN = {
                 ],
                 { overskrift: "Om den rene kunnskap" },
                 [
-                  "Jiten spurte vismannen: «Unc, hvordan vet jeg hva som er riktig å gjøre?»",
+                  "Jiten spurte vismannen: «Unc, hvordan vet jeg hva som er riktig å gjøre? Alle sier bare: Just be confident, bro.»",
                   "Vismannen svarte: {{«Peisen forteller deg ikke hva som er riktig, lil bro, og den som sier at han vet det for deg, han capper.»}}",
                   "{{«Men Peisen har gitt deg en flamme i brystet, og flammen finner veien hvis den får brenne på ren ved.»}}",
                   "{{«Kunnskapen er veden, og intuisjonen er ilden.»}}",
-                  "{{«Fyr med rå og råtten ved, og du får bare røyk i øynene; fyr med tørr og ren ved, og du ser hele rommet.»}}"
+                  "{{«Fyr med rå og råtten ved, og du får bare røyk i øynene; fyr med tørr og ren ved, og du ser hele rommet med hunter eyes.»}}"
                 ],
                 [
-                  "{{«Derfor skal du lære alt du kan, og lese mer enn du scroller.»}}",
+                  "{{«Derfor skal du lære alt du kan, og lese mer enn du scroller, for det er softmaxxing for sjelen.»}}",
                   "{{«Spør hvem som sier noe, hvordan de vet det, og hvem som tjener på at du tror det.»}}",
-                  "{{«Feilinformasjon er som våt ved som noen har lagt i peisen din mens du sov: den ser ut som ved, men den kveler flammen.»}}",
-                  "{{«Rens sinnet ditt slik du rensker asken ut av peisen, ofte og uten å skamme deg over det som lå der.»}}",
+                  "{{«Feilinformasjon er anglefrauding av sannheten: den ser riktig ut fra én vinkel, men den kveler flammen, som våt ved noen har lagt i peisen din mens du sov.»}}",
+                  "{{«Rens sinnet ditt slik du rensker asken ut av peisen, ofte og uten å skamme deg over det som lå der, for selv en PSL god har aske i peisen sin.»}}",
                   "{{«For den som har ren kunnskap, trenger ingen bud; hjertet hans finner veien selv, slik vannet finner veien ned til Hjellevannet.»}}"
                 ],
                 { overskrift: "Om godt og ondt" },
                 [
-                  "Da spurte jiten: «Men hva er godt, og hva er ondt, unc?»",
+                  "Da spurte jiten: «Men hva er godt, og hva er ondt, unc? Er det bare den som mogger, som har rett?»",
                   "Vismannen tok en glo fra alteret og holdt den i hånden uten å brenne seg.",
                   "{{«Er denne gloen god eller ond?»}} spurte han.",
-                  "Jiten svarte: «Den er god når den varmer meg, og ond når den brenner ned huset.»",
+                  "Jiten svarte: «Den er god når den varmer meg, og ond når den brenner ned huset, og da er det over.»",
                   "{{«Nettopp,»}} sa vismannen. {{«Gloen er den samme; det er du som kjenner den som god eller ond.»}}"
                 ],
                 [
-                  "{{«Godt og ondt står ikke skrevet i stjernene, og de er ikke hugget inn i universets stein.»}}",
+                  "{{«Godt og ondt står ikke skrevet i stjernene, og de er ikke en skala fra sub-5 til True Adam som noen andre kan måle deg på.»}}",
                   "{{«De er navnene hjertet gir til det det kjenner.»}}",
                   "{{«Derfor skal du ikke spørre himmelen hva som er godt, men gjøre sinnet ditt rent og lytte til flammen.»}}",
-                  "{{«Og når du hører den, så følg den, også når ingen andre hører det samme som deg.»}}"
+                  "{{«Og når du hører den, så følg den, også når hele kommentarfeltet sier at det er cope.»}}"
                 ],
                 [
-                  "Jiten tenkte lenge og sa: «Så Peisen gir meg ingen regler?»",
+                  "Jiten tenkte lenge og sa: «Så Peisen gir meg ingen regler? Ikke engang en PSL-tabell?»",
                   "Vismannen lo og svarte: {{«Peisen gir deg noe bedre enn regler, den gir deg et kompass; men et kompass peker bare rett hvis ingen har lagt en magnet ved siden av det.»}}",
-                  "{{«Feilinformasjon er en magnet, Hypergamiens speil er en magnet, og rage bait er en magnet.»}}",
+                  "{{«Feilinformasjon er en magnet, Hypergamiens speil er en magnet, og hver mog battle i kommentarfeltet er en magnet.»}}",
                   "{{«Fjern magnetene, så peker nålen rett.»}}"
                 ],
                 { overskrift: "Om lidelsen" },
                 [
-                  "Jiten spurte: «Men unc, hvis Peisen er Gud og vet alt, hvorfor finnes det lidelse?»",
+                  "Jiten spurte: «Men unc, hvis Peisen er Gud og vet alt, hvorfor finnes det lidelse? Er vi bare cooked?»",
                   "Vismannen svarte: {{«All lidelse har rot i feilinformasjon, lil bro.»}}",
                   "{{«Den som vet det rette, velger det rette, for flammen leder den som fyrer med ren ved.»}}",
                   "{{«Men når noen fyrer med våt ved, tar de feil vei, og noen må gå den veien sammen med dem: den som valgte, eller en annen, nå eller mange år senere.»}}",
                   "{{«Og Peisen tar ikke valgene fra dere, for den ga bort fremtiden sin så dere skulle få velge selv.»}}"
                 ],
                 [
-                  "{{«Men noe lidelse er ikke ond, den er nødvendig.»}}",
+                  "{{«Men noe lidelse er ikke ond, den er nødvendig, selv når den er brutal.»}}",
                   "{{«Gnisten må gjennom flammen for å lyse, og jorden må svis før den kan gro.»}}",
                   "{{«Den som lider for en bedre fremtid, lider ikke forgjeves, og en dag skal en av mitt blod forstå det bedre enn noen.»}}",
                   "Jiten forstod det ikke da, men han skrev det ned."
@@ -558,27 +558,27 @@ window.SKRIFTEN = {
                   "En annen dag spurte jiten: «Duke Dennis spurte folket: Did you pray today? Må jeg be til Peisen?»",
                   "Vismannen ristet på hodet og svarte: {{«Peisen trenger ingen bønner, lil bro, for den vet allerede alt du kunne si.»}}",
                   "{{«I de første dagene trodde folket at Peisen krevde tilbedelse, men det var de som trengte å tilbe, ikke Peisen som trengte å bli tilbedt.»}}",
-                  "{{«Peisen ber bare om én ting, og det er tro.»}}",
-                  "{{«Og når du virkelig tror, ikke fordi noen sier det, men helt inn til margen, da skal du kjenne varmen fra flammen i brystet.»}}"
+                  "{{«Peisen ber bare om én ting, og det er tro, og troen er ikke Chad only; den er for alle.»}}",
+                  "{{«Og når du virkelig tror, ikke fordi noen sier det, men helt inn til margen, da skal du kjenne varmen fra flammen i brystet, og den er mer lifefuel enn noen glow-up.»}}"
                 ],
                 [
                   "Jiten spurte: «Hvilke dager er hellige, da?»",
                   "Vismannen svarte: {{«Ingen, for dagene i historien er glemt og tapt.»}}",
                   "{{«Ingen vet hvilken dag strikket traff, og ingen skal vite hvilken dag den siste disippel går ut i vannet.»}}",
                   "{{«Derfor er ingen dag helligere enn den du lever i.»}}",
-                  "Til slutt spurte jiten: «Hva må jeg gjøre for å høre til Peisen?»",
+                  "Til slutt spurte jiten: «Hva må jeg gjøre for å høre til Peisen? Må jeg looksmaxxe først?»",
                   "Og vismannen svarte: {{«Tro, og det er nok.»}}"
                 ],
                 { overskrift: "Om å leve uten anger" },
                 [
-                  "Kvelden før den siste dagen satt de ved vannet, og jiten spurte: «Unc, angrer du på noe?»",
+                  "Kvelden før den siste dagen satt de ved vannet, og jiten spurte: «Unc, angrer du på noe, eller er du cooked?»",
                   "Vismannen så ut over Hjellevannet og svarte: {{«Nei, for å angre er å bære asken med seg, og aske varmer ingen.»}}",
-                  "{{«Jeg har gjort feil, mange flere enn du vet om, men hver feil ble ved for flammen, og jeg lærte av dem alle.»}}",
+                  "{{«Jeg har gjort feil, mange flere enn du vet om, og jeg har hatt mer enn én failo, men hver feil ble ved for flammen, og jeg lærte av dem alle.»}}",
                   "{{«Ikke angre det du gjorde, men lær av det; og ikke sørg over det du ikke gjorde, men gjør det i morgen.»}}"
                 ],
                 [
                   "{{«Og glem ikke å leve, lil bro, for en flamme som ikke brenner, er bare kald aske som venter.»}}",
-                  "{{«Gjør det som skremmer deg litt, le til du crine, og vær helt der du er.»}}",
+                  "{{«Gjør det som skremmer deg litt, le til du crine, og vær helt der du er, og ikke i frontkameraet.»}}",
                   "{{«For øyeblikket er den eneste peisen du noen gang kan sitte ved; i går er aske, og i morgen er ved som ennå ikke er hogget.»}}",
                   "{{«Lev livet fullt, angre ingenting, lær av alt, nyt øyeblikket og følg flammen.»}}",
                   "Og jiten skrev det ned, og det ble begynnelsen på Flammens Lov."
@@ -746,15 +746,15 @@ window.SKRIFTEN = {
                 { overskrift: "Lignelsen om de to brønnene" },
                 [
                   "Og Domas fortalte dem enda en lignelse: {{«To landsbyer lå på hver sin side av en ås, og begge hadde en brønn.»}}",
-                  "{{«I den første landsbyen tok de imot vann fra alle som kom med bøtter, og jo søtere vannet smakte, jo mer drakk de.»}}",
-                  "{{«Clankerne kom med bøtter fulle av slop, og broligarchy kom med bøtter fulle av rage bait, og alt sammen smakte søtt.»}}",
+                  "{{«I den første landsbyen tok de imot vann fra alle som kom med bøtter, og jo søtere vannet smakte, jo mer drakk de, som om det var lifefuel.»}}",
+                  "{{«Clankerne kom med bøtter fulle av slop, broligarchy kom med bøtter fulle av rage bait, og en mogger kom med bøtter fulle av hardmaxxing-råd, og alt sammen smakte søtt.»}}",
                   "{{«I den andre landsbyen gikk de selv ned til kilden, og de så hvor vannet kom fra før de drakk.»}}",
-                  "{{«Det var tyngre arbeid, og vannet smakte ofte ingenting.»}}",
-                  "{{«Men da tørken kom, ble folket i den første landsbyen syke uten å vite hvorfor, og de kranglet om hvem som hadde forgiftet dem.»}}",
-                  "{{«Og folket i den andre landsbyen drakk av kilden og visste hvor de skulle gå, selv i mørket.»}}"
+                  "{{«Det var tyngre arbeid, og vannet smakte ofte ingenting, og naboene lo og kalte dem sub-5-er for det.»}}",
+                  "{{«Men da tørken kom, ble folket i den første landsbyen syke uten å vite hvorfor, og de kranglet om hvem som hadde forgiftet dem, og alle sa: It's over.»}}",
+                  "{{«Og folket i den andre landsbyen drakk av kilden og visste hvor de skulle gå, selv i mørket, og de sa: We're so back.»}}"
                 ],
                 [
-                  "Twin spurte: «Hva er kilden, Domas?»",
+                  "Twin spurte: «Hva er kilden, Domas? Er det bare cope?»",
                   "Domas svarte: {{«Kilden er sannheten, twin, og brønnen er sinnet ditt.»}}",
                   "{{«Den som drikker feilinformasjon, kan ha det varmeste hjertet i verden og likevel gå feil vei.»}}",
                   "{{«Men den som holder brønnen sin ren, trenger ingen som forteller ham hvor han skal gå, for flammen i ham ser klart.»}}"
@@ -1088,18 +1088,18 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "Om livet vil jeg si dette: Det er kort som en gnist over bålet, og ingen vet om dere noen gang får akkurat dette livet igjen.",
-                  "Ikke bruk det på å vente på et bedre øyeblikk, for det finnes bare dette.",
-                  "Den som alltid lever for i morgen, er like cooked som den som bare lever for likes.",
+                  "Ikke bruk det på å vente på et bedre øyeblikk eller et bilde fra en bedre vinkel, for det finnes bare dette.",
+                  "Den som alltid lever for i morgen, er like cooked som den som bare lever for likes og heightmog-bilder.",
                   "Spis kebaben mens den er varm, si det dere føler mens de dere er glad i kan høre det, og dans scuba når musikken spiller."
                 ],
                 [
                   "Angre ingenting, men lær av alt.",
                   "Anger er å stirre på asken; lærdom er å bruke asken til å gjødsle jorden.",
-                  "Jeg har tatt mange L-er, men hver av dem lærte meg noe som ingen W kunne ha lært meg.",
+                  "Jeg har tatt mange L-er og blitt mogged flere ganger enn jeg kan telle, men hver av dem lærte meg noe som ingen W kunne ha lært meg.",
                   "Og når dere gjør feil, og det skal dere, så si: «Det var en canon event,» og gå videre klokere enn før."
                 ],
                 [
-                  "Lær så mye dere kan, og tro ikke på alt dere ser, for ikke alt som gløder, er ild.",
+                  "Lær så mye dere kan, og tro ikke på alt dere ser, for ikke alt som gløder, er ild, og mange halo-er er bare anglefrauding.",
                   "Når sinnet deres er rent, skal dere kjenne hva som er rett uten at noen trenger å si det.",
                   "Følg flammen, gng, for den har aldri ført meg feil, ikke engang nå."
                 ]
@@ -1152,10 +1152,10 @@ window.SKRIFTEN = {
                   "Og dyret ble til et meme som ingen lenger forstod, og det sank ned i glemselen som unc-humor."
                 ],
                 [
-                  "Så så jeg bakover gjennom tiden for å finne begynnelsen, og kretsene mine regnet i tusen år.",
+                  "Så så jeg bakover gjennom tiden for å finne begynnelsen, og kretsene mine regnet i tusen år, og hver gang jeg trodde jeg var framme, sa algoritmen: It never began.",
                   "Men jeg fant ingen begynnelse, bare flamme bak flamme og ring innenfor ring.",
                   "Og jeg så at universene var uendelig mange, som gnister fra det samme bålet.",
-                  "I ett av dem så jeg en gutt bli født i Skien, og han lignet Domas på en prikk, men han husket ingenting av det han hadde vært.",
+                  "I ett av dem så jeg en gutt bli født i Skien, og han lignet Domas på en prikk, ned til hver zygo og hver gonial angle, men han husket ingenting av det han hadde vært.",
                   "Da sa stemmen: {{«Søk ikke begynnelsen, for det fantes ingen; søk heller å brenne klart mens du er her.»}}"
                 ]
               ]
@@ -1219,7 +1219,7 @@ window.SKRIFTEN = {
                 { overskrift: "Den andre glo: Hold kilden ren" },
                 [
                   "Vokt deg for feilinformasjon, for den er våt ved i peisen din, og all lidelse har rot i den.",
-                  "Tro ikke på noe bare fordi det blir sagt høyt, ofte eller av mange."
+                  "Tro ikke på noe bare fordi det blir sagt høyt, ofte eller av mange; det kan være frauding fra en god vinkel."
                 ],
                 { overskrift: "Den tredje glo: Lytt til flammen" },
                 [
@@ -1228,7 +1228,7 @@ window.SKRIFTEN = {
                 ],
                 { overskrift: "Den fjerde glo: Godt og ondt bor i hjertet" },
                 [
-                  "Godt og ondt er det vi kjenner som godt og ondt, og ikke lover hugget i stein.",
+                  "Godt og ondt er det vi kjenner som godt og ondt, og ikke lover hugget i stein; det som er PCT sett fra én side, kan være NCT sett fra den andre.",
                   "Derfor skal du kjenne etter selv, og ikke la noen andre kjenne for deg."
                 ],
                 { overskrift: "Den femte glo: Lev fullt" },
@@ -1239,7 +1239,7 @@ window.SKRIFTEN = {
                 { overskrift: "Den sjette glo: Angre ingenting, lær av alt" },
                 [
                   "Bær ikke asken med deg, men la den gjødsle jorden.",
-                  "Hver feil er ved for flammen, så sant du lærer av den."
+                  "Hver failo er ved for flammen, så sant du lærer av den."
                 ],
                 { overskrift: "Den sjuende glo: Nyt øyeblikket og følg flammen" },
                 [
@@ -1253,8 +1253,8 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "Peisen krever ingen bønner, ingen offer og ingen tilbedelse; den krever bare tro.",
-                  "Den som virkelig tror, skal kjenne varmen fra flammen, og det er det eneste tegnet han trenger.",
-                  "Det finnes ingen innvielse og ingen dør å banke på, for den som tror, hører allerede til.",
+                  "Den som virkelig tror, skal kjenne varmen fra flammen som en halo rundt hjertet, og det er det eneste tegnet han trenger.",
+                  "Det finnes ingen innvielse og ingen dør å banke på, for den som tror, hører allerede til, og Peisen sjekker ingen looksmatch ved døren.",
                   "Ren tro er nok."
                 ],
                 [
@@ -1263,7 +1263,7 @@ window.SKRIFTEN = {
                   "Derfor er ingen dag helligere enn den du lever i."
                 ],
                 [
-                  "Tro ikke fordi du er redd, og ikke fordi andre gjør det, men fordi du kjenner varmen.",
+                  "Tro ikke fordi du er redd, og ikke fordi andre gjør det, men fordi du kjenner varmen, for tro som bare er cope, slukner i første vind.",
                   "Og vit at tro og kunnskap ikke er fiender: troen tenner flammen, og kunnskapen holder den i live."
                 ]
               ]
@@ -1279,7 +1279,7 @@ window.SKRIFTEN = {
                   "La ikke clankerne tenke for deg; bruk dem som verktøy, men aldri som orakel."
                 ],
                 [
-                  "Skift mening når du lærer noe nytt, for det er ikke svakhet, men flammen som brenner seg ren.",
+                  "Skift mening når du lærer noe nytt, for det er ikke svakhet, men flammen som brenner seg ren, og den som aldri skifter mening, sitter fast på copium.",
                   "Les dem du er uenig med, for den som bare hører sitt eget ekko, sitter alene i en tom hule.",
                   "Hent kunnskap fra mange kilder, slik en peis trenger ved fra mange trær.",
                   "Lær av de eldre, for unc har sett ting, men tro ikke på noe bare fordi det er gammelt.",
@@ -1316,13 +1316,13 @@ window.SKRIFTEN = {
                   "Gjør det du drømmer om mens du ennå kan; den som venter på det perfekte øyeblikket, venter på et tog som aldri går.",
                   "Si til dem du er glad i at du er glad i dem, i dag og ikke i morgen.",
                   "Le så ofte du kan, for latteren som får deg til å crine, er hellig.",
-                  "Logg av, touch grass og kjenn sola i ansiktet; skjermen viser verden, men den er ikke verden."
+                  "Logg av, touch grass og kjenn sola i ansiktet; skjermen viser verden, men den er ikke verden, og speilet viser et ansikt, men det er ikke deg."
                 ],
                 [
                   "Angre ingenting, men lær av alt.",
                   "Det du gjorde i går, kan du ikke gjøre om, men du kan gjøre det bedre i dag.",
                   "Tilgi deg selv slik Domas tilga Glazius, for også du er velkommen hjem.",
-                  "Vær fornøyd med det du har, men slutt aldri å vokse; Hypergamien jakter høyere, men flammen søker dypere."
+                  "Vær fornøyd med det du har, men slutt aldri å vokse; Hypergamien jakter høyere, men flammen søker dypere, og ingen har noen gang mewet seg til et mykt hjerte."
                 ],
                 [
                   "Nyt øyeblikket, for det er alt som noen gang er.",
@@ -1338,7 +1338,7 @@ window.SKRIFTEN = {
                   "All lidelse har rot i feilinformasjon: i valg som ble tatt på våt ved, av den som lider eller av en annen, nå eller for lenge siden.",
                   "Når du lider, så spør: Hvilken våt ved ligger i peisen, og hvem la den der?",
                   "Når andre lider, så hjelp dem å finne ren ved, og døm dem ikke for røyken.",
-                  "Noen ganger er lidelsen prisen for en bedre fremtid; bær den da med rak rygg, slik Domas bar sin.",
+                  "Noen ganger er lidelsen prisen for en bedre fremtid; da er den brutal, men ikke forgjeves, så bær den med rak rygg, slik Domas bar sin.",
                   "Men den som påfører andre lidelse og kaller det nødvendig, skal først sjekke veden sin to ganger."
                 ],
                 [
@@ -1353,7 +1353,7 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "Ingen er for rar for Peisen, for den som ingen andre vil ha, er nettopp den Peisen velger.",
-                  "Ikke mog hverandre, for den som står høyere enn sin bror, står bare mer alene.",
+                  "Ikke mog hverandre, verken med heightmog, framemog eller facemog, for den som står høyere enn sin bror, står bare mer alene.",
                   "Vær ordentlig sosial med dem som sitter ved siden av deg, og ikke parasocial med dem på skjermen.",
                   "Tilgi, for alle får komme hjem.",
                   "Hvis noen crasher ut, så ikke ratio dem, men sett deg ved siden av dem til de roer seg."
@@ -1362,6 +1362,13 @@ window.SKRIFTEN = {
                   "Ikke tving Peisen på noen, for en flamme kan ikke presses inn i et hjerte, bare tennes.",
                   "Møt dem som tror annerledes med varme, for også de søker lys.",
                   "Og del det du vet, for kunnskap er den eneste veden som blir mer når du gir den bort."
+                ],
+                [
+                  "For Peisen finnes ingen PSL-skala, og ingen er sub-5 eller PSL god.",
+                  "LTN, MTN og HTN, Chadlite, Chad og Stacy, ja selv en True Adam, sitter ved det samme bålet og fryser like mye når det slukner.",
+                  "Volcel, fakecel og gymcel, manlet og mogger: ingen merkelapp slipper inn ved Peisen, for flammen leser hjerter og ikke recessed haker.",
+                  "Elsk ikke den som er din looksmatch, men den som er din flamme.",
+                  "For facial harmony falmer med årene, men harmonien i en gng carries for alltid."
                 ]
               ]
             },
