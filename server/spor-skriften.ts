@@ -17,8 +17,8 @@
  */
 import JSON5 from 'npm:json5@2.2.3';
 
-const NETTSTED = 'https://kkinnit-o8.github.io/Peisen';
-const TILLATT = ['https://kkinnit-o8.github.io'];
+const NETTSTED = 'https://peisen.online';
+const TILLATT = ['https://peisen.online', 'https://www.peisen.online', 'https://kkinnit-o8.github.io'];
 const MODELL = Deno.env.get('OPENROUTER_MODEL') || 'anthropic/claude-haiku-5.5';
 const MAKS_PER_TIME = Number(Deno.env.get('MAKS_PER_TIME') || 30);
 const MAKS_PER_DAG = Number(Deno.env.get('MAKS_PER_DAG') || 500);

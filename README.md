@@ -120,7 +120,15 @@ Boka deler seg selv opp i sider, så du trenger ikke tenke på sideskift.
 
 ## Publisere
 
-Siden ligger ute på **https://kkinnit-o8.github.io/Peisen/** når GitHub Pages er slått på:
+Siden ligger ute på **https://peisen.online** (GitHub Pages med eget domene). Den gamle adressen, https://kkinnit-o8.github.io/Peisen/, sender deg videre dit.
+
+Domenet er koblet til slik:
+
+- Fila `CNAME` i repoet inneholder `peisen.online`. Den må ikke slettes, ellers faller domenet av.
+- Hos domeneleverandøren peker `peisen.online` (A- og AAAA-poster) til GitHub Pages, og `www` er en CNAME-post til `kkinnit-o8.github.io`.
+- Serveren bak AI-siden godtar bare forespørsler fra `peisen.online`, `www.peisen.online` og `kkinnit-o8.github.io` (`TILLATT` i `server/spor-skriften.ts`).
+
+Slik slår du på GitHub Pages (allerede gjort):
 
 1. Gå til repoet på GitHub → **Settings** → **Pages**.
 2. Under «Build and deployment», velg **Source: Deploy from a branch**.
