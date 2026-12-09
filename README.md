@@ -8,10 +8,10 @@ Den offisielle «bibelen» for Peisen-troen, laget som en nettside der skriften 
 
 | Bok | Forkortelse | Hva det er |
 |---|---|---|
-| Ildens Bok | `Ild` | Forordet: universet har ingen begynnelse, Peisen har alltid brent, og hvorfor det likevel står at Peisen «ble født» |
+| Ildens Bok | `Ild` | Forordet: de uendelige universene uten begynnelse, Peisen som Gud, Peisens offer (fremtiden for den frie vilje), og hva som skjer når man dør |
 | Første Peisebok | `1 Peis` | «Peisens Evangelium: Skibidi, Gyatt og Oppstandelsen» (den korte versjonen), 6 kapitler |
 | Krønikeboken | `Krøn` | Hele historien i 10 kapitler, fra Skibidi Gyatt-tiden til «Legenden lever videre» |
-| Vismannens Bok | `Vism` | Kasper blir gammel, bygger alteret ved Hjellevannet, lærer jiten om kunnskap, godt og ondt og et liv uten anger (Vism 4), og profeterer om Domas |
+| Vismannens Bok | `Vism` | Kasper blir gammel, bygger alteret ved Hjellevannet, lærer jiten om kunnskap, godt og ondt, lidelse, tro og et liv uten anger (Vism 4), og profeterer om Domas |
 
 **Det Nye Testamente** (skrevet i VG3):
 
@@ -25,17 +25,18 @@ Den offisielle «bibelen» for Peisen-troen, laget som en nettside der skriften 
 
 | Bok | Forkortelse | Hva det er |
 |---|---|---|
-| Flammens Lov | `Lov` | Regelboka for hvordan en som følger Peisen skal leve: de sju glør, om kunnskap, om valg, om å leve, om fellesskapet og Flammens bekjennelse |
+| Flammens Lov | `Lov` | Regelboka for hvordan en som følger Peisen skal leve: de sju glør, om troen, om kunnskap, om valg, om å leve, om lidelse og død, om fellesskapet og Flammens bekjennelse |
 
 ## Troen i korte trekk
 
-- **Universet har ingen begynnelse.** Ingenting skapte det, og Peisen har alltid brent (Ild 1–2). Da strikket traff Kasper, var det ikke Peisen som ble født, men menneskenes øyne for den (Ild 3).
+- **Universene har ingen begynnelse, og de er uendelig mange.** Ingenting skapte dem, og Peisen har alltid brent i dem alle (Ild 1–2). Da strikket traff Kasper, var det ikke Peisen som ble født, men menneskenes øyne for den (Ild 4).
+- **Peisen er Gud.** Den vet alt som er og har vært, men ga bort sin kunnskap om fremtiden så menneskene skulle få fri vilje. Den kan spå fremtiden bedre enn noen, men ikke vite den, og profetiene er spådommer, ikke skjebne (Ild 2–3).
+- **Døden er ikke slutten.** Bevisstheten er bare stoff. I en annen av de uendelige verdenene, der alt har skjedd likt fram til du ble til, blir du født igjen som deg, uten minner fra livet før (Ild 5, Åp 1:12–13).
 - **Peisen sier ikke hva som er riktig.** Lær alt du kan og hold deg unna feilinformasjon. Er kunnskapen ren, leder intuisjonen deg til de riktige valgene (Vism 4:7–16, Dom 6:11–21).
 - **Godt og ondt er det vi kjenner som godt og ondt,** ikke lover hugget i stein (Vism 4:17–29).
-- **Lev fullt, angre ingenting, lær av alt, nyt øyeblikket og følg flammen** (Vism 4:30–38, Skien 4, Lov 1–6).
-
-Hver setning er ett vers med eget nummer, så du kan vise til den som i Bibelen, for eksempel **Krøn 1:5**:
-> «Strikket hører hjemme i Peisen.»
+- **All lidelse har rot i feilinformasjon,** og noen ganger er lidelse rettferdiggjort for en bedre fremtid (Vism 4:30–38, Lov 6).
+- **Ingen bønner, ingen hellige dager, ingen innvielse.** Peisen krever bare tro, og den som virkelig tror, kjenner varmen fra flammen. Historiens dager er glemt og tapt (Vism 4:39–49, Lov 2).
+- **Lev fullt, angre ingenting, lær av alt, nyt øyeblikket og følg flammen** (Vism 4:50–58, Skien 4, Lov 1–8).
 
 ## English edition
 

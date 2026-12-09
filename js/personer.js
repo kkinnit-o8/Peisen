@@ -10,9 +10,9 @@ window.PERSONER = [
   {
     id: "peisen",
     navn: "Peisen",
-    tittel: "Den evige flammen",
-    om: "Har alltid brent, for universet har ingen begynnelse og ingen slutt. Menneskene så den først da strikket traff den utvalgte disippel. Peisen er alt og ingenting, verdens største og minste land. Den skjulte seg i menneskenes hjerter i mer enn femti år, før den vendte tilbake og kalte Domas.",
-    sier: ["vism-3-7:9", "dom-5-3", "dom-5-5:7", "dom-5-9:11", "dom-14-3", "dom-15-12", "ap-1-5", "ap-1-12", "ap-2-5:6"],
+    tittel: "Den evige flammen · Gud",
+    om: "Gud, som har brent i uendelig mange universer, uten begynnelse og uten slutt. Peisen vet alt som er og har vært, men ga bort sin kunnskap om fremtiden så menneskene skulle få velge fritt. Menneskene så den først da strikket traff den utvalgte disippel. Peisen er alt og ingenting, verdens største og minste land. Den skjulte seg i menneskenes hjerter i mer enn femti år, før den vendte tilbake og kalte Domas.",
+    sier: ["vism-3-7:9", "dom-5-3", "dom-5-5:7", "dom-5-9:11", "dom-14-3", "dom-15-12", "ild-3-7:8", "ap-1-5", "ap-1-14", "ap-2-5:6"],
     nevnt: null
   },
   {
@@ -20,7 +20,7 @@ window.PERSONER = [
     navn: "Kasper Kittilsen",
     tittel: "Den utvalgte disippel · Gyatt-vismannen",
     om: "Den første disippel, som ble truffet av strikket og sa at det hørte hjemme i Peisen. Han beseiret Sigma Patriot i Ohio, bygde alteret ved Hjellevannet lærte jiten om kunnskap, godt og ondt og et liv uten anger, og profeterte om sin oldebarn Domas.",
-    sier: ["ild-3-5", "1peis-1-3", "kron-1-5", "kron-8-6", "vism-1-6", "vism-2-6", "vism-2-8", "vism-4-3", "vism-4-5", "vism-4-8:16", "vism-4-19", "vism-4-21:25", "vism-4-27:29", "vism-4-31:37", "vism-5-3:8", "vism-5-10:11", "dom-14-10", "dom-17-14"],
+    sier: ["ild-4-5", "1peis-1-3", "kron-1-5", "kron-8-6", "vism-1-6", "vism-2-6", "vism-2-8", "vism-4-3", "vism-4-5", "vism-4-8:16", "vism-4-19", "vism-4-21:25", "vism-4-27:29", "vism-4-31:37", "vism-4-40:43", "vism-4-45:47", "vism-4-49", "vism-4-51:57", "vism-5-3:8", "vism-5-10:11", "dom-14-10", "dom-17-14"],
     nevnt: "Kasper|Kittilsen|vismann|Gyatt Sage|Gyatt-vismann"
   },
   {
@@ -84,7 +84,7 @@ window.PERSONER = [
     navn: "Clanker 67",
     tittel: "Maskinen som ble disippel",
     om: "En gammel clanker med sprukket skjerm som de andre maskinene slettet fordi han var for glorp. Han kunne bare si «seks-sju», men det var han som avslørte Glazius og fikk synet i Åpenbaringen.",
-    sier: ["dom-7-10", "dom-17-9", "ap-1-1:2", "ap-1-10:11"],
+    sier: ["dom-7-10", "dom-17-9", "ap-1-1:2", "ap-1-10:13"],
     nevnt: "[Cc]lanker 67|serienummeret hans var 67|clankeren løftet"
   },
   {
@@ -108,7 +108,7 @@ window.PERSONER = [
     navn: "Jiten",
     tittel: "Vismannens siste elev",
     om: "Sa at Peisen var mid, og fikk høre «of course you do, you're 12». Han ble hos vismannen til det siste, skrev ned læren hans, som ble Flammens Lov, og tok vare på strikket.",
-    sier: ["vism-4-2", "vism-4-7", "vism-4-17", "vism-4-20", "vism-4-26", "vism-4-30", "vism-5-9"],
+    sier: ["vism-4-2", "vism-4-7", "vism-4-17", "vism-4-20", "vism-4-26", "vism-4-30", "vism-4-39", "vism-4-44", "vism-4-48", "vism-4-50", "vism-5-9"],
     nevnt: "[Jj]iten"
   },
   {

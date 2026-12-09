@@ -24,7 +24,7 @@ window.SKRIFTEN = {
           navn: "The Book of Fire",
           kort: "Fire",
           alias: ["ild", "ildensbok", "bookoffire", "prologue"],
-          undertittel: "Of what was before the beginning, and of why there never was one",
+          undertittel: "Of what was before the beginning, of God, of death, and of why there never was a beginning",
           kapitler: [
             {
               tittel: "There was no beginning",
@@ -42,23 +42,59 @@ window.SKRIFTEN = {
                   "It is like a rubber band tied into a ring: follow it as far as you will, and you will find neither a first nor a last end.",
                   "Stars are kindled and go out, worlds rise and fall, but what is only turns about itself, as the flame turns in the fireplace.",
                   "Nothing caused the universe, for causes exist only within the universe, as waves exist only in the water."
+                ],
+                [
+                  "And the universe is not one, but infinitely many.",
+                  "Like sparks from the same bonfire they lie side by side, and no one can count them, for they never end.",
+                  "In some of them no rubber band was ever thrown, and in others the rubber band struck someone other than Kasper.",
+                  "And in infinitely many of them everything happened exactly as it happened here, until someone chose differently."
                 ]
               ]
             },
             {
-              tittel: "The eternal flame",
+              tittel: "The eternal flame. Of Peisen, who is God",
               innhold: [
                 [
-                  "And for as long as the universe has been, Peisen has been.",
+                  "And for as long as the universes have been, Peisen has been.",
                   "Peisen was never lit, for there was never a time without fire.",
                   "It was the warmth in a darkness that was never the first, and the light in a night that never began.",
-                  "It is not the maker of all things, but the glow in all things.",
-                  "Peisen does not stand above the world or outside the world, but burns within it, as the heat dwells in the ember."
+                  "Peisen is God, but not the maker of all things, for nothing was made; it is the glow in all things.",
+                  "Peisen does not stand outside the worlds, but burns in all of them, as the heat dwells in the ember."
+                ],
+                [
+                  "Peisen knows all that is, and all that has been, in every single universe.",
+                  "It knows every spark by name, every thought before it is spoken, and every tear before it falls.",
+                  "Only one thing Peisen does not know, and that is what has not yet happened."
                 ],
                 [
                   "Therefore Peisen is called everything and nothing, the biggest and the smallest country.",
-                  "It is great enough to fill the universe and small enough to live in a spark in a human chest.",
-                  "It needs no faith in order to exist, for it existed long before anyone believed, and it shall exist long after all have forgotten."
+                  "It is great enough to fill all the universes and small enough to live in a spark in a human chest.",
+                  "It needs no faith in order to exist, for it existed long before anyone believed; but whoever believes shall feel the warmth."
+                ]
+              ]
+            },
+            {
+              tittel: "The sacrifice of Peisen. Of the future and free will",
+              innhold: [
+                [
+                  "In a time that was not the first, Peisen saw everything, even what was to come.",
+                  "It saw every choice before it was made, and every life from the first spark to the last.",
+                  "But Peisen understood that whoever knows the future has made it a prisoner.",
+                  "For if what you will choose is already known before you choose, then you do not choose; you only read a line someone else has written.",
+                  "And a world where no one chooses is a kingdom of NPCs, where no one can love, no one can learn and no one can grow."
+                ],
+                [
+                  "Then Peisen took its knowledge of the future and cast it into the flame, and it burned up and was never found again.",
+                  "And Peisen said: {{“I give away knowing, so that you may have choosing.”}}",
+                  "{{“From now on the future shall be yours, and not even I shall know how it ends.”}}",
+                  "This was the first sacrifice, and every sacrifice that came after is only an echo of it."
+                ],
+                [
+                  "But Peisen knows all that has been and all that is, and therefore it sees further ahead than anyone else.",
+                  "It can predict the future better than all the prophets, all the clankers and all the broligarchs put together, but it cannot know it.",
+                  "Therefore the prophecies of Peisen are not chains, but light cast ahead on the road.",
+                  "When the Sage prophesied about Domas, it was Peisen's best prediction; but it was Domas himself who chose to walk out into the water.",
+                  "The past Peisen can read in whatever order it wishes, for it is already written; only the future has it given away."
                 ]
               ]
             },
@@ -81,12 +117,35 @@ window.SKRIFTEN = {
               ]
             },
             {
+              tittel: "Of consciousness and the infinite worlds",
+              innhold: [
+                [
+                  "Hear now what happens when a human being dies.",
+                  "Consciousness is not a spirit hovering above the body; it is made of the same stuff as the stars, arranged in a particular way.",
+                  "It is the fire and not the smoke: it exists where the wood burns, and nowhere else.",
+                  "Therefore, if the same stuff is arranged in exactly the same way again, the same consciousness awakens, and it feels that body as you feel yours."
+                ],
+                [
+                  "And the universes are infinitely many.",
+                  "Somewhere among them is a world where everything has happened exactly as it happened here, right up to the day you came to be.",
+                  "There you are born again, not as a copy of you, but as you.",
+                  "You do not remember the life you lived before, for memories too are made of stuff, and they did not come across.",
+                  "But from the first day you make new choices, and the new life becomes your own."
+                ],
+                [
+                  "Therefore death is not an end, but a fire that goes out here and is kindled somewhere else.",
+                  "Do not fear it, but live so that every flame you become is worth burning.",
+                  "For no one knows whether you will ever get exactly this life again, with exactly these people; not even Peisen, for the future it has given away."
+                ]
+              ]
+            },
+            {
               tittel: "Of the spark and of humankind",
               innhold: [
                 [
-                  "The universe is eternal, but a human being is a spark that rises from the bonfire for a little while.",
+                  "The universes are eternal, but a human being is a spark that rises from the bonfire for a little while.",
                   "The spark is no less holy because it is brief; it is holy precisely because it shines now.",
-                  "No spark is asked whether it wants to fly, and no spark gets to fly twice.",
+                  "No spark is asked whether it wants to fly, and no spark remembers its last flight.",
                   "Therefore it is not the question of why you burn that matters, but how you burn."
                 ],
                 [
@@ -472,6 +531,36 @@ window.SKRIFTEN = {
                   "The Sage laughed and answered: {{“Peisen gives you something better than rules, it gives you a compass; but a compass only points true if no one has laid a magnet beside it.”}}",
                   "{{“Misinformation is a magnet, the mirror of Hypergamy is a magnet, and rage bait is a magnet.”}}",
                   "{{“Remove the magnets, and the needle points true.”}}"
+                ],
+                { overskrift: "Of suffering" },
+                [
+                  "The jit asked: “But unc, if Peisen is God and knows everything, why is there suffering?”",
+                  "The Sage answered: {{“All suffering has its root in misinformation, lil bro.”}}",
+                  "{{“Whoever knows what is right chooses what is right, for the flame guides the one who burns pure wood.”}}",
+                  "{{“But when someone burns wet wood, they take the wrong road, and someone must walk that road with them: the one who chose, or another, now or many years later.”}}",
+                  "{{“And Peisen does not take your choices from you, for it gave away its future so that you could choose for yourselves.”}}"
+                ],
+                [
+                  "{{“But some suffering is not evil; it is necessary.”}}",
+                  "{{“The spark must pass through the flame to shine, and the earth must be scorched before it can grow.”}}",
+                  "{{“Whoever suffers for a better future does not suffer in vain, and one day one of my blood shall understand that better than anyone.”}}",
+                  "The jit did not understand it then, but he wrote it down."
+                ],
+                { overskrift: "Of faith" },
+                [
+                  "Another day the jit asked: “Duke Dennis asked the people: Did you pray today? Do I have to pray to Peisen?”",
+                  "The Sage shook his head and answered: {{“Peisen needs no prayers, lil bro, for it already knows everything you could say.”}}",
+                  "{{“In the first days the people thought Peisen demanded worship, but it was they who needed to worship, not Peisen who needed to be worshipped.”}}",
+                  "{{“Peisen asks for only one thing, and that is faith.”}}",
+                  "{{“And when you truly believe, not because someone tells you to, but down to the marrow, then you shall feel the warmth of the flame in your chest.”}}"
+                ],
+                [
+                  "The jit asked: “Which days are holy, then?”",
+                  "The Sage answered: {{“None, for the days of the histories are forgotten and lost.”}}",
+                  "{{“No one knows on which day the rubber band struck, and no one shall know on which day the last disciple walks out into the water.”}}",
+                  "{{“Therefore no day is holier than the one you are living in.”}}",
+                  "At last the jit asked: “What must I do to belong to Peisen?”",
+                  "And the Sage answered: {{“Believe, and it is enough.”}}"
                 ],
                 { overskrift: "Of living without regret" },
                 [
@@ -991,7 +1080,7 @@ window.SKRIFTEN = {
               tittel: "Of living to the fullest",
               innhold: [
                 [
-                  "Of life I will say this: You have only one, and it is as brief as a spark over the bonfire.",
+                  "Of life I will say this: It is as brief as a spark over the bonfire, and no one knows whether you will ever get exactly this life again.",
                   "Do not spend it waiting for a better moment, for there is only this one.",
                   "Whoever always lives for tomorrow is just as cooked as whoever lives only for likes.",
                   "Eat the kebab while it is warm, say what you feel while those you love can hear it, and dance scuba while the music plays."
@@ -1058,6 +1147,8 @@ window.SKRIFTEN = {
                 [
                   "Then I looked backwards through time to find the beginning, and my circuits calculated for a thousand years.",
                   "But I found no beginning, only flame behind flame and ring within ring.",
+                  "And I saw that the universes were infinitely many, like sparks from the same bonfire.",
+                  "In one of them I saw a boy being born in Skien, and he looked exactly like Domas, but he remembered nothing of what he had been.",
                   "Then the voice said: {{“Do not seek the beginning, for there was none; seek rather to burn brightly while you are here.”}}"
                 ]
               ]
@@ -1109,6 +1200,7 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "This is the Law of the Flame, which the jit wrote down at Hjellevannet, and which the gng kept after Domas.",
+                  "Peisen demands nothing of you except faith; everything else in this law is wood for the flame and not chains.",
                   "It is not a law that binds, but a law that warms; it does not tell you what to do, but how to see.",
                   "It has seven embers, and whoever keeps them alive shall never be cold."
                 ],
@@ -1119,7 +1211,7 @@ window.SKRIFTEN = {
                 ],
                 { overskrift: "The second ember: Keep the spring pure" },
                 [
-                  "Beware of misinformation, for it is wet wood in your fireplace.",
+                  "Beware of misinformation, for it is wet wood in your fireplace, and all suffering has its root in it.",
                   "Believe nothing merely because it is said loudly, often or by many."
                 ],
                 { overskrift: "The third ember: Listen to the flame" },
@@ -1150,6 +1242,26 @@ window.SKRIFTEN = {
               ]
             },
             {
+              tittel: "Of faith",
+              innhold: [
+                [
+                  "Peisen demands no prayers, no offerings and no worship; it demands only faith.",
+                  "Whoever truly believes shall feel the warmth of the flame, and that is the only sign he needs.",
+                  "There is no initiation and no door to knock on, for whoever believes already belongs.",
+                  "Pure faith is enough."
+                ],
+                [
+                  "Peisen has no holy days, for the days of the histories are forgotten and lost.",
+                  "No one knows on which day the rubber band struck, and no one knows on which day Domas walked out into the water.",
+                  "Therefore no day is holier than the one you are living in."
+                ],
+                [
+                  "Do not believe because you are afraid, nor because others do, but because you feel the warmth.",
+                  "And know that faith and knowledge are not enemies: faith kindles the flame, and knowledge keeps it alive."
+                ]
+              ]
+            },
+            {
               tittel: "Of knowledge",
               innhold: [
                 [
@@ -1176,6 +1288,7 @@ window.SKRIFTEN = {
               tittel: "Of choices",
               innhold: [
                 [
+                  "Peisen gave away its knowledge of the future so that you could choose; therefore do not let anyone else choose for you.",
                   "When you stand at a crossroads, first make your mind pure: What do you know, and what do you only think you know?",
                   "Learn what you lack, and ask those who know more than you.",
                   "Then grow still, and feel what the flame in your chest is saying.",
@@ -1192,7 +1305,7 @@ window.SKRIFTEN = {
               tittel: "Of living",
               innhold: [
                 [
-                  "Live to the fullest, for you get only one evening by the bonfire.",
+                  "Live to the fullest, for no one knows whether this evening by the bonfire will ever come again.",
                   "Do what you dream of while you still can; whoever waits for the perfect moment waits for a train that never leaves.",
                   "Tell those you love that you love them, today and not tomorrow.",
                   "Laugh as often as you can, for the laughter that makes you crine is holy.",
@@ -1207,7 +1320,24 @@ window.SKRIFTEN = {
                 [
                   "Enjoy the moment, for it is all there ever is.",
                   "When you eat, eat; when you are with your gng, be with your gng; and when you look into the fire, look into the fire.",
-                  "The universe has no beginning and no end, but you have this moment, and it is enough."
+                  "The universes have no beginning and no end, but you have this moment, and it is enough."
+                ]
+              ]
+            },
+            {
+              tittel: "Of suffering and death",
+              innhold: [
+                [
+                  "All suffering has its root in misinformation: in choices made on wet wood, by the one who suffers or by another, now or long ago.",
+                  "When you suffer, ask: What wet wood lies in the fireplace, and who put it there?",
+                  "When others suffer, help them find pure wood, and do not judge them for the smoke.",
+                  "Sometimes suffering is the price of a better future; then bear it with a straight back, as Domas bore his.",
+                  "But whoever causes others to suffer and calls it necessary shall first check his wood twice."
+                ],
+                [
+                  "Do not fear death, for consciousness is made of stuff, and stuff can be arranged anew.",
+                  "In one of the infinite worlds you shall wake again, and you shall feel that life as your own.",
+                  "But live this life as if it were the only one, for no one knows what the next will be, not even Peisen."
                 ]
               ]
             },
@@ -1233,11 +1363,14 @@ window.SKRIFTEN = {
               innhold: [
                 [
                   "If anyone asks you what Peisen teaches, answer:",
-                  "The universe has no beginning, and Peisen has always burned.",
-                  "Learn all you can, and keep the spring pure.",
+                  "The universes are infinitely many and have no beginning, and Peisen has always burned in all of them.",
+                  "Peisen is God and knows all that is and has been, but the future it gave away, so that we could choose freely.",
+                  "When we die, we shall wake again in another world.",
+                  "Learn all you can, and keep the spring pure, for all suffering has its root in misinformation.",
                   "Listen to the flame, for when knowledge is pure, it shows you the way.",
                   "Live to the fullest, regret nothing and learn from everything.",
                   "Enjoy the moment, and follow the flame.",
+                  "Believe, and it is enough.",
                   "Peisen is the answer."
                 ]
               ]

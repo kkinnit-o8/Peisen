@@ -11,9 +11,9 @@ window.PERSONER = [
   {
     id: "peisen",
     navn: "Peisen",
-    tittel: "The eternal flame",
-    om: "Has always burned, for the universe has no beginning and no end. Humankind first saw it when the rubber band struck the chosen disciple. Peisen is everything and nothing, the biggest and smallest country in the world. It hid in the hearts of humankind for more than fifty years, before it returned and called Domas.",
-    sier: ["vism-3-7:9", "dom-5-3", "dom-5-5:7", "dom-5-9:11", "dom-14-3", "dom-15-12", "ap-1-5", "ap-1-12", "ap-2-5:6"],
+    tittel: "The eternal flame · God",
+    om: "God, who has burned in infinitely many universes, without beginning and without end. Peisen knows all that is and has been, but gave away its knowledge of the future so that humankind could choose freely. Humankind first saw it when the rubber band struck the chosen disciple. Peisen is everything and nothing, the biggest and smallest country in the world. It hid in the hearts of humankind for more than fifty years, before it returned and called Domas.",
+    sier: ["vism-3-7:9", "dom-5-3", "dom-5-5:7", "dom-5-9:11", "dom-14-3", "dom-15-12", "ild-3-7:8", "ap-1-5", "ap-1-14", "ap-2-5:6"],
     nevnt: null
   },
   {
@@ -21,7 +21,7 @@ window.PERSONER = [
     navn: "Kasper Kittilsen",
     tittel: "The chosen disciple · the Gyatt Sage",
     om: "The first disciple, who was struck by the rubber band and said that it belonged in Peisen. He defeated Sigma Patriot in Ohio, built the altar at Hjellevannet, taught the jit about knowledge, good and evil and a life without regret, and prophesied about his great-grandson Domas.",
-    sier: ["ild-3-5", "1peis-1-3", "kron-1-5", "kron-8-6", "vism-1-6", "vism-2-6", "vism-2-8", "vism-4-3", "vism-4-5", "vism-4-8:16", "vism-4-19", "vism-4-21:25", "vism-4-27:29", "vism-4-31:37", "vism-5-3:8", "vism-5-10:11", "dom-14-10", "dom-17-14"],
+    sier: ["ild-4-5", "1peis-1-3", "kron-1-5", "kron-8-6", "vism-1-6", "vism-2-6", "vism-2-8", "vism-4-3", "vism-4-5", "vism-4-8:16", "vism-4-19", "vism-4-21:25", "vism-4-27:29", "vism-4-31:37", "vism-4-40:43", "vism-4-45:47", "vism-4-49", "vism-4-51:57", "vism-5-3:8", "vism-5-10:11", "dom-14-10", "dom-17-14"],
     nevnt: "Kasper|Kittilsen|\\bSage\\b"
   },
   {
@@ -85,7 +85,7 @@ window.PERSONER = [
     navn: "Clanker 67",
     tittel: "The machine who became a disciple",
     om: "An old clanker with a cracked screen whom the other machines deleted because he was too glorp. He could only say “six-seven”, but it was he who exposed Glazius and received the vision in Revelation.",
-    sier: ["dom-7-10", "dom-17-9", "ap-1-1:2", "ap-1-10:11"],
+    sier: ["dom-7-10", "dom-17-9", "ap-1-1:2", "ap-1-10:13"],
     nevnt: "[Cc]lanker 67|serial number was 67|the clanker raised"
   },
   {
@@ -109,7 +109,7 @@ window.PERSONER = [
     navn: "The Jit",
     tittel: "The last student of the Sage",
     om: "Said that Peisen was mid, and was told “of course you do, you're 12”. He stayed with the Sage until the end, wrote down his teaching, which became the Law of the Flame, and kept the rubber band.",
-    sier: ["vism-4-2", "vism-4-7", "vism-4-17", "vism-4-20", "vism-4-26", "vism-4-30", "vism-5-9"],
+    sier: ["vism-4-2", "vism-4-7", "vism-4-17", "vism-4-20", "vism-4-26", "vism-4-30", "vism-4-39", "vism-4-44", "vism-4-48", "vism-4-50", "vism-5-9"],
     nevnt: "[Tt]he jit\\b"
   },
   {
