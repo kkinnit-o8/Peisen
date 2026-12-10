@@ -88,6 +88,7 @@ ai.html           AI-siden: still spørsmål om boken
 css/ai.css        utseendet til AI-siden
 js/ai.js          AI-siden: sender samtalen til serveren og viser svaret
 server/           koden til serveren bak AI-en (kjører i Lovable Cloud)
+trykk/            trykkfiler for boka som innbundet A5 (se trykk/README.md)
 ```
 
 ## Legge til nye bøker

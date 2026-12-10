@@ -1,0 +1,13 @@
+{
+  "name": "peisen-trykk",
+  "private": true,
+  "description": "Lager trykkfiler (innmat og omslag) for Peisen – Den Hellige Skrift",
+  "scripts": {
+    "lag": "node lag-trykkfiler.js"
+  },
+  "dependencies": {
+    "hyphen": "^1.10.6",
+    "pagedjs": "0.4.3",
+    "pdf-lib": "^1.17.1"
+  }
+}
