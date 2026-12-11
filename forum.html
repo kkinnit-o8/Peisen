@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Forumet – Peisen</title>
+  <meta name="description" content="Forumet for Peisen – Den Hellige Skrift. Start tråder, svar hverandre og vis til versene i Skriften.">
+  <meta name="theme-color" content="#f7f2e8">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Peisen">
+  <meta property="og:title" content="Forumet – Peisen">
+  <meta property="og:description" content="Snakk om Skriften. Start tråder, svar hverandre og vis til versene.">
+  <meta property="og:image" content="https://peisen.online/forhandsvisning.jpg">
+  <meta property="og:url" content="https://peisen.online/forum.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="css/stil.css">
+  <link rel="stylesheet" href="css/forum.css">
+</head>
+<body class="forum-side">
+  <header class="topp">
+    <a class="merke" href="./" title="Til boken">
+      <span class="merke-navn">Peisen</span><span class="merke-sub">Den Hellige Skrift</span>
+    </a>
+    <a class="knapp" href="./">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.6 3.5 5v13c3.5-.4 6.5 0 8.5 1.5 2-1.5 5-1.9 8.5-1.5V5C17 4.6 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg><span class="knapp-tekst">Les boken</span>
+    </a>
+    <a class="knapp" href="ai.html" title="Still spørsmål om boken til AI-en">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h14A1.5 1.5 0 0 1 20.5 6v8.5A1.5 1.5 0 0 1 19 16h-8.5l-5 4v-4H5a1.5 1.5 0 0 1-1.5-1.5V6A1.5 1.5 0 0 1 5 4.5z"/><path d="M8.5 10.2h.01M12 10.2h.01M15.5 10.2h.01"/></svg><span class="knapp-tekst">Spør AI</span>
+    </a>
+    <a id="knapp-ny" class="knapp hoved" href="forum.html?ny" title="Start en ny tråd">
+      <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="knapp-tekst">Ny tråd</span>
+    </a>
+  </header>
+
+  <main id="forum" class="forum">
+    <div id="visning" class="forum-indre" aria-live="polite"></div>
+  </main>
+
+  <!-- velg et vers å vise til -->
+  <dialog id="velger" class="velger" aria-labelledby="velger-tittel">
+    <div class="velger-topp">
+      <h2 id="velger-tittel">Vis til et vers</h2>
+      <button id="velger-lukk" class="knapp" type="button" aria-label="Lukk">✕</button>
+    </div>
+    <input id="velger-sok" class="felt" type="search" placeholder="Søk, eller skriv f.eks. Dom 16:8" aria-label="Søk etter et vers" autocomplete="off">
+    <nav id="velger-sti" class="velger-sti" aria-label="Hvor du er"></nav>
+    <div id="velger-liste" class="velger-liste"></div>
+    <p class="velger-tips">Trykk på et vers for å vise til det. Trykk på ett vers og så på et annet i samme kapittel for å vise til alle versene mellom dem.</p>
+  </dialog>
+
+  <button id="siter" class="siter" type="button" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v4c0 3-1.5 5-4 6M14 7h4v4c0 3-1.5 5-4 6"/></svg>Siter
+  </button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/skriften.js"></script>
+  <script src="js/forum.js"></script>
+</body>
+</html>

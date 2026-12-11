@@ -564,6 +564,7 @@
 
   function go(t, opts = {}) {
     if (!LEAVES.length) return;
+    lukkVersMeny();
     t = clamp(Math.round(t), 0, MAXK);
     if (t === K) return;
     const fwd = t > K;
@@ -756,6 +757,60 @@
     const ok = await kopier(`${Q[0]}${v.plain.trim()}${Q[1]} (${v.ref})` + (iRamme ? '' : `\n${lenkeTil(id)}`));
     toast(ok ? L(`Kopierte ${v.ref} – lim inn hvor som helst`, `Copied ${v.ref} – paste it anywhere`) : `${v.ref}`);
   }
+
+  /* --- versmenyen: trykk på et versnummer for å kopiere verset eller diskutere det i forumet --- */
+  let versMeny = null;
+
+  function lukkVersMeny(fjernLys = true) {
+    if (!versMeny) return;
+    const id = versMeny.dataset.id;
+    versMeny.remove();
+    versMeny = null;
+    if (fjernLys) {
+      clearTimeout(lysTimer);
+      lysTimer = setTimeout(() => bokEl.querySelectorAll(`.vers[data-id="${id}"]`).forEach(e => e.classList.remove('lyser')), 400);
+    }
+  }
+
+  function apneVersMeny(nrEl) {
+    const id = nrEl.dataset.id;
+    const v = VBYID.get(id);
+    if (!v) return;
+    lukkVersMeny(false);
+    bokEl.querySelectorAll('.vers.lyser').forEach(e => e.classList.remove('lyser'));
+    bokEl.querySelectorAll(`.vers[data-id="${id}"]`).forEach(e => e.classList.add('lyser'));
+    clearTimeout(lysTimer);
+    history.replaceState(null, '', '#' + id);
+
+    const m = el('div', 'vers-meny', `<div class="vm-ref">${esc(v.ref)}</div>
+      <button type="button" data-vm="kopier">${L('Kopier verset', 'Copy the verse')}</button>
+      <a href="forum.html?vers=${id}" data-vm="forum">${L('Diskuter i forumet', 'Discuss in the forum')}</a>`);
+    m.dataset.id = id;
+    m.setAttribute('role', 'menu');
+    m.querySelectorAll('[data-vm]').forEach(b => b.setAttribute('role', 'menuitem'));
+    document.body.appendChild(m);
+    const r = nrEl.getBoundingClientRect();
+    const w = m.offsetWidth, h = m.offsetHeight;
+    let x = r.left + r.width / 2 - w / 2;
+    let y = r.bottom + 8;
+    if (y + h > innerHeight - 8) y = r.top - h - 8;
+    m.style.left = clamp(x, 8, innerWidth - w - 8) + 'px';
+    m.style.top = clamp(y, 8, innerHeight - h - 8) + 'px';
+    versMeny = m;
+
+    m.addEventListener('click', e => {
+      const b = e.target.closest('[data-vm]');
+      if (!b) return;
+      if (b.dataset.vm === 'kopier') { lukkVersMeny(false); delVers(id); }
+      else lukkVersMeny(false);
+    });
+    m.querySelector('button').focus({ preventScroll: true });
+  }
+
+  document.addEventListener('pointerdown', e => {
+    if (versMeny && !e.target.closest('.vers-meny, .vers-nr, .kap-nr')) lukkVersMeny();
+  });
+  addEventListener('resize', () => lukkVersMeny());
 
   /* --- referanser: «Krøn 3:5», «1 peis 2» --- */
   function parseRef(q) {
@@ -1074,6 +1129,7 @@
   });
 
   document.addEventListener('keydown', e => {
+    if (versMeny && e.key === 'Escape') { lukkVersMeny(); return; }
     if (e.target.closest('input, textarea')) return;
     if (e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.key === 'Escape') { apneSkuff(false); apnePersoner(false); return; }
@@ -1090,7 +1146,11 @@
   /* --- klikk inne i boka (lenker og versnummer) --- */
   bokEl.addEventListener('click', e => {
     const nr = e.target.closest('.vers-nr, .kap-nr');
-    if (nr) { delVers(nr.dataset.id); return; }
+    if (nr) {
+      if (versMeny && versMeny.dataset.id === nr.dataset.id) lukkVersMeny();
+      else apneVersMeny(nr);
+      return;
+    }
     const g = e.target.closest('[data-gaa]');
     if (g) {
       gotoAnchor(g.dataset.gaa, { highlight: VBYID.has(g.dataset.gaa) });

@@ -921,10 +921,58 @@ a.knapp, a.merke { text-decoration: none; }
   .knapp.rund { width: 40px; height: 40px; }
 }
 
+@media (max-width: 480px) {
+  /* plass til alle knappene og søkefeltet på smale telefoner */
+  .topp { gap: 2px; padding-left: 10px; padding-right: 10px; }
+  .topp .knapp { padding: .4em .42em; }
+  .merke { padding: 0 2px; }
+  .merke-navn { font-size: 20px; letter-spacing: .22em; margin-right: -.22em; }
+  .sok { margin-left: 2px; }
+}
+
 @media (max-width: 380px) {
-  .merke-navn { font-size: 19px; letter-spacing: .26em; margin-right: -.26em; }
+  .merke-navn { font-size: 18px; letter-spacing: .16em; margin-right: -.16em; }
+  .topp .knapp { padding: .4em .32em; }
+  .sok { min-width: 62px; }
+  .sok input { padding-left: .75em; padding-right: .6em; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .ramme, .bok-skygge, .skuff-panel { transition-duration: .01s; }
 }
+
+/* ---------------- versmenyen (trykk på et versnummer) ---------------- */
+.vers-meny {
+  position: fixed;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  min-width: 190px;
+  padding: 6px;
+  background: #fffdf8;
+  border: 1px solid var(--linje);
+  border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(40, 25, 10, .22);
+  font-family: var(--sans);
+}
+.vm-ref {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--rod);
+  padding: 6px 10px 4px;
+}
+.vers-meny button, .vers-meny a {
+  display: block;
+  font: 500 14.5px var(--sans);
+  color: var(--blekk);
+  text-align: left;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  border-radius: 9px;
+  padding: .55em 10px;
+  cursor: pointer;
+}
+.vers-meny button:hover, .vers-meny a:hover, .vers-meny :focus-visible { background: #f1e9db; outline: none; }

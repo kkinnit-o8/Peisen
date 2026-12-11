@@ -1,0 +1,578 @@
+/* ================================================================
+   PEISEN – FORUMET
+   Bygger på css/stil.css (farger, topplinje, knapper og toast).
+   ================================================================ */
+
+[hidden] { display: none !important; }
+
+.knapp.hoved { background: var(--blekk); color: #fff; }
+.knapp.hoved:hover { background: #3a2f25; }
+.knapp.hoved .ikon { width: 16px; height: 16px; stroke-width: 2.2; }
+.topp .knapp.hoved { margin-left: 4px; }
+.topp .knapp.hoved.aktiv { background: var(--rod); }
+.knapp.kant { border-color: var(--linje-2); background: #fffdf8; }
+.knapp.kant:hover { background: #fff; border-color: var(--blekk-2); }
+.knapp.liten { font-size: 13.5px; padding: .42em .8em; border-color: var(--linje); background: var(--papir-2); }
+.knapp.liten:hover { background: #ece3d3; }
+.knapp.liten .ikon { width: 16px; height: 16px; }
+
+.felt {
+  font: inherit;
+  font-size: 15px;
+  color: var(--blekk);
+  background: #fff;
+  border: 1px solid #ddd2bf;
+  border-radius: 999px;
+  padding: .55em 1.1em;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+.felt:focus { border-color: var(--blekk-2); box-shadow: 0 0 0 4px rgba(29, 23, 18, .07); }
+.felt::placeholder { color: var(--blekk-3); }
+
+/* ---------------- rammen ---------------- */
+.forum {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.forum-indre {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 36px 24px 80px;
+}
+
+.ref {
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: .8em;
+  font-weight: 600;
+  letter-spacing: .03em;
+  white-space: nowrap;
+  color: var(--rod-tekst);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(178, 58, 28, .35);
+  border-radius: 2px;
+  transition: background .2s, border-color .2s;
+}
+a.ref:hover { background: rgba(178, 58, 28, .08); border-bottom-color: var(--rod); }
+.ref:focus-visible, .forum a:focus-visible, .forum button:focus-visible { outline: 2px solid var(--rod); outline-offset: 2px; }
+
+.laster { display: flex; justify-content: center; gap: 6px; padding: 40px 0; }
+.laster i {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--blekk-3);
+  animation: laster 1.2s infinite ease-in-out;
+}
+.laster i:nth-child(2) { animation-delay: .15s; }
+.laster i:nth-child(3) { animation-delay: .3s; }
+@keyframes laster {
+  0%, 80%, 100% { opacity: .25; transform: translateY(0); }
+  40% { opacity: 1; transform: translateY(-3px); }
+}
+
+.feilmelding {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--rod-tekst);
+  background: #fbeee8;
+  border: 1px solid #f0d3c7;
+  border-radius: 12px;
+  padding: .75em 1em;
+  margin: 14px 0;
+}
+.feilmelding button {
+  font: inherit; font-weight: 600; color: inherit;
+  background: none; border: 0; padding: 0;
+  text-decoration: underline; cursor: pointer;
+}
+
+.admin-linje {
+  font-size: 13px;
+  color: var(--blekk-2);
+  background: var(--papir-2);
+  border: 1px dashed var(--linje-2);
+  border-radius: 10px;
+  padding: .5em .9em;
+  margin-bottom: 20px;
+}
+.admin-linje button { font: inherit; font-weight: 600; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; color: var(--blekk); }
+
+/* ---------------- trådlista ---------------- */
+.forside { text-align: center; padding: 4vh 0 8px; }
+.overtittel {
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--rod);
+}
+.forside h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(38px, 6vw, 54px);
+  line-height: 1.05;
+  margin: 12px 0;
+}
+.ingress {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 1.4;
+  color: var(--blekk-2);
+  max-width: 32em;
+  margin: 0 auto;
+}
+
+.vers-banner {
+  margin: 30px 0 0;
+  background: var(--papir);
+  border: 1px solid var(--linje);
+  border-radius: 16px;
+  padding: 18px 22px 16px;
+  box-shadow: 0 10px 30px rgba(60, 40, 20, .05);
+}
+.vers-banner-topp { font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--blekk-3); }
+.vers-banner-topp .ref { font-size: 13px; letter-spacing: .04em; margin-left: .2em; }
+.vers-banner blockquote {
+  margin: 10px 0 8px;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.4;
+}
+.vers-banner .kap-tittel { font-style: italic; color: var(--blekk-2); }
+.vis-alle { font-size: 13.5px; color: var(--blekk-2); }
+
+.liste-verktoy {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 30px 0 14px;
+}
+.liste-sok { flex: 1; min-width: 0; }
+.liste-sok .felt { width: 100%; }
+
+.traader { list-style: none; margin: 0; padding: 0; }
+.traader li + li { margin-top: 10px; }
+.traad-lenke {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--papir);
+  border: 1px solid var(--linje);
+  border-radius: 16px;
+  padding: 16px 20px 14px;
+  transition: border-color .2s, box-shadow .2s, transform .15s;
+}
+.traad-lenke:hover { border-color: var(--linje-2); box-shadow: 0 10px 26px rgba(60, 40, 20, .08); }
+.traad-lenke:active { transform: scale(.995); }
+.traad-lenke h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.15;
+  margin: 0 0 6px;
+  overflow-wrap: anywhere;
+}
+.utdrag {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--blekk-2);
+  overflow-wrap: anywhere;
+}
+.utdrag .ref { border-bottom: 0; }
+.traad-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+  font-size: 12.5px;
+  color: var(--blekk-3);
+}
+.traad-info .navn { font-weight: 600; color: var(--blekk); }
+.brikke {
+  font-weight: 600;
+  letter-spacing: .03em;
+  color: var(--rod-tekst);
+  background: rgba(178, 58, 28, .07);
+  border-radius: 999px;
+  padding: .15em .65em;
+}
+#liste-bunn { text-align: center; margin-top: 18px; }
+.tomt { padding: 34px 0 10px; }
+.tomt p { font-family: var(--serif); font-style: italic; font-size: 21px; color: var(--blekk-2); margin: 0 0 18px; }
+
+/* ---------------- én tråd ---------------- */
+.tilbake {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--blekk-2);
+  text-decoration: none;
+  margin-bottom: 18px;
+}
+.tilbake:hover { color: var(--blekk); }
+.traad-tittel {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(32px, 5vw, 44px);
+  line-height: 1.08;
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+}
+.traad-meta { font-size: 13.5px; color: var(--blekk-3); margin-bottom: 26px; }
+.traad-meta b { color: var(--blekk); font-weight: 600; }
+
+.innlegg-liste { list-style: none; margin: 0; padding: 0; }
+.innlegg {
+  position: relative;
+  padding: 18px 0 14px;
+  border-top: 1px solid var(--linje);
+  border-radius: 4px;
+  transition: background-color .8s, box-shadow .8s;
+}
+.innlegg.forste { border-top: 0; padding-top: 0; }
+.innlegg.lyser { background-color: rgba(246, 205, 120, .28); box-shadow: 0 0 0 10px rgba(246, 205, 120, .28); }
+.innlegg-topp {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: 13px;
+  color: var(--blekk-3);
+  margin-bottom: 6px;
+}
+.innlegg-topp .navn { font-weight: 600; font-size: 14.5px; color: var(--blekk); overflow-wrap: anywhere; }
+.sig {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  color: var(--blekk-3);
+  cursor: help;
+}
+.sig::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: hsl(var(--h) 55% 52%);
+}
+.deg {
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--blekk-2);
+  border-radius: 999px;
+  padding: .1em .55em;
+}
+.innlegg-topp .tid { margin-left: auto; color: inherit; text-decoration: none; }
+.innlegg-topp .tid:hover { color: var(--blekk); text-decoration: underline; }
+.svar-til {
+  display: inline-block;
+  font-size: 13px;
+  color: var(--blekk-2);
+  text-decoration: none;
+  margin-bottom: 4px;
+}
+.svar-til:hover { color: var(--rod-tekst); }
+
+.innlegg-tekst {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 19.5px;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+.innlegg.forste .innlegg-tekst { font-size: 20.5px; }
+.innlegg-tekst p { margin: 0 0 .6em; }
+.innlegg-tekst > :last-child { margin-bottom: 0; }
+.innlegg-tekst blockquote {
+  margin: 0 0 .6em;
+  padding: .1em 0 .1em .9em;
+  border-left: 2px solid var(--linje-2);
+  font-style: italic;
+  color: var(--blekk-2);
+}
+.innlegg-tekst strong { font-weight: 600; }
+.innlegg-tekst .lenke { color: var(--blekk); text-decoration-color: var(--blekk-3); text-underline-offset: 2px; overflow-wrap: anywhere; }
+.innlegg-tekst ::selection, .vers-kort ::selection { background: rgba(246, 205, 120, .7); }
+
+/* versene innlegget viser til */
+.vers-kort {
+  margin: 12px 0 0;
+  background: var(--papir);
+  border: 1px solid var(--linje);
+  border-left: 3px solid var(--rod);
+  border-radius: 4px 12px 12px 4px;
+  padding: 10px 16px 9px;
+}
+.vers-kort blockquote {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.45;
+}
+.vers-kort sup { font-family: var(--sans); font-size: .6em; font-weight: 600; color: var(--rod); margin-right: .15em; }
+.vers-kort .mer { font-family: var(--sans); font-size: 13px; color: var(--blekk-2); }
+.vers-kort figcaption { display: flex; align-items: baseline; gap: 8px; margin-top: 5px; font-size: 12.5px; color: var(--blekk-3); }
+.vers-kort figcaption .ref { font-size: 12.5px; }
+.vers-kort .blank { width: 4em; }
+
+.innlegg-knapper { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 10px; }
+.innlegg-knapper button {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--blekk-3);
+  background: none;
+  border: 0;
+  padding: .2em 0;
+  cursor: pointer;
+}
+.innlegg-knapper button:hover { color: var(--blekk); }
+.innlegg-knapper button.admin { color: var(--rod-tekst); }
+.innlegg-knapper button:disabled { opacity: .4; cursor: default; }
+.rapportert { font-size: 13px; color: var(--blekk-3); font-style: italic; padding: .2em 0; }
+.fjernet-tekst { margin: 0; font-style: italic; color: var(--blekk-3); font-size: 14.5px; }
+
+/* ---------------- skrive ---------------- */
+.svar-seksjon { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--linje); }
+.svar-tittel { font-size: 12.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--rod); margin: 0 0 12px; }
+.ny-ingress { font-size: 15px; line-height: 1.5; color: var(--blekk-2); margin: 0 0 20px; }
+
+.tittel-felt {
+  width: 100%;
+  border-radius: 14px;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 22px;
+  padding: .45em .8em;
+  margin-bottom: 12px;
+}
+.svarer-paa {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--blekk-2);
+  background: var(--papir-2);
+  border: 1px solid var(--linje);
+  border-radius: 999px;
+  padding: .25em .4em .25em .85em;
+  margin-bottom: 8px;
+}
+.svarer-paa a { color: var(--blekk); font-weight: 600; text-decoration: none; }
+.svarer-paa button { font: inherit; background: none; border: 0; cursor: pointer; color: var(--blekk-3); border-radius: 50%; width: 22px; height: 22px; }
+.svarer-paa button:hover { background: #e9e1d2; color: var(--blekk); }
+
+.skriv-boks {
+  background: #fff;
+  border: 1px solid #ddd2bf;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(60, 40, 20, .06);
+  transition: border-color .2s, box-shadow .2s;
+}
+.skriv-boks:focus-within { border-color: var(--blekk-2); box-shadow: 0 0 0 4px rgba(29, 23, 18, .06), 0 10px 30px rgba(60, 40, 20, .06); }
+.skriv-boks textarea {
+  display: block;
+  width: 100%;
+  border: 0;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: var(--blekk);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 14px 18px 8px;
+  border-radius: 18px 18px 0 0;
+}
+.skriv-boks textarea::placeholder { color: var(--blekk-3); }
+
+.skriv-vers { padding: 2px 18px 6px; }
+.forhand-topp { font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--blekk-3); margin-bottom: 4px; }
+.forhand { display: flex; gap: 10px; align-items: baseline; font-size: 13.5px; line-height: 1.4; padding: 3px 0; }
+.forhand .ref { flex: none; font-size: 12.5px; border-bottom: 0; }
+.forhand-tekst { color: var(--blekk-2); font-family: var(--serif); font-size: 16px; }
+
+.skriv-bunn {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  padding: 8px 10px 10px 12px;
+  border-top: 1px solid #f0e9dc;
+}
+.som { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; color: var(--blekk-3); }
+.navn-felt {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blekk);
+  width: 10em;
+  border: 0;
+  border-bottom: 1px dashed var(--linje-2);
+  background: transparent;
+  padding: .2em .1em;
+  outline: none;
+}
+.navn-felt:focus { border-bottom-color: var(--blekk-2); border-bottom-style: solid; }
+.navn-felt::placeholder { color: var(--blekk-3); font-weight: 500; }
+.teller { font-size: 12px; color: var(--blekk-3); }
+.send-knapp { margin-left: auto; padding: .55em 1.25em; }
+.send-knapp:disabled { opacity: .55; }
+
+/* ---------------- siter-knappen ---------------- */
+.siter {
+  position: fixed;
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 500 13.5px var(--sans);
+  color: #fff;
+  background: var(--blekk);
+  border: 0;
+  border-radius: 999px;
+  padding: .5em .95em;
+  box-shadow: 0 10px 26px rgba(40, 25, 10, .28);
+  cursor: pointer;
+}
+.siter:hover { background: #3a2f25; }
+.siter svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---------------- velg et vers ---------------- */
+.velger {
+  width: min(600px, calc(100vw - 24px));
+  height: min(680px, calc(100dvh - 40px));
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--linje);
+  border-radius: 20px;
+  background: var(--flate);
+  color: var(--blekk);
+  box-shadow: 0 30px 80px rgba(40, 25, 10, .3);
+  overflow: hidden;
+}
+.velger[open] { display: flex; flex-direction: column; }
+.velger::backdrop { background: rgba(29, 23, 18, .35); }
+.velger-topp { display: flex; align-items: center; justify-content: space-between; padding: 16px 16px 8px 22px; }
+.velger-topp h2 { font-family: var(--serif); font-weight: 600; font-size: 26px; margin: 0; }
+.velger > .felt { margin: 4px 18px 0; }
+.velger-sti {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  min-height: 36px;
+  padding: 8px 22px 4px;
+  font-size: 13px;
+  color: var(--blekk-3);
+}
+.velger-sti button { font: inherit; font-weight: 600; color: var(--blekk-2); background: none; border: 0; padding: 0; cursor: pointer; }
+.velger-sti button:hover { color: var(--rod-tekst); }
+.velger-liste {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 12px 12px;
+}
+.v-testament { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--rod); padding: 14px 10px 4px; }
+.v-bok {
+  display: flex;
+  width: 100%;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 20px;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-radius: 10px;
+  padding: .35em 10px;
+  cursor: pointer;
+}
+.v-bok:hover { background: #ece3d3; }
+.v-bok small { font-family: var(--sans); font-size: 12px; font-weight: 600; color: var(--blekk-3); letter-spacing: .06em; }
+.v-kapitler { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 8px; padding: 8px; }
+.v-kapitler button {
+  font: 600 16px var(--sans);
+  background: #fffdf8;
+  border: 1px solid var(--linje-2);
+  border-radius: 10px;
+  padding: .6em 0;
+  cursor: pointer;
+}
+.v-kapitler button:hover { border-color: var(--blekk-2); background: #fff; }
+.v-kap-tittel { font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--blekk-2); margin: 6px 10px 8px; }
+.v-vers {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  text-align: left;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 17.5px;
+  line-height: 1.4;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: .4em 10px;
+  cursor: pointer;
+}
+.v-vers:hover { background: #ece3d3; }
+.v-vers.valgt { background: rgba(246, 205, 120, .45); border-color: rgba(214, 168, 70, .6); }
+.v-nr { flex: none; min-width: 1.6em; font-family: var(--sans); font-size: 12px; font-weight: 600; color: var(--rod); padding-top: .3em; white-space: nowrap; }
+.v-vers mark { background: #f6dfa0; color: inherit; border-radius: 2px; }
+.v-vers .blank { width: 3.5em; }
+.tomt-liten { font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--blekk-2); padding: 10px; }
+.velger-tips { margin: 0; padding: 8px 22px 14px; font-size: 12px; color: var(--blekk-3); border-top: 1px solid var(--linje); }
+.velger-valg {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px 12px 22px;
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+  background: #fff;
+  border-top: 1px solid var(--linje);
+}
+.velger-valg > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.velger-valg .ref { font-size: 13px; border-bottom: 0; align-self: flex-start; }
+.valg-tekst { font-family: var(--serif); font-size: 15.5px; color: var(--blekk-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.velger-valg ~ .velger-tips, .velger:has(.velger-valg) .velger-tips { display: none; }
+
+/* ---------------- liten skjerm ---------------- */
+@media (max-width: 640px) {
+  .forum-indre { padding: 22px 16px 60px; }
+  .forside { padding-top: 2vh; }
+  .ingress { font-size: 19px; }
+  .liste-verktoy { margin-top: 24px; }
+  .liste-verktoy .knapp.hoved { padding: .55em .9em; }
+  .traad-lenke { padding: 14px 16px 12px; }
+  .traad-lenke h2 { font-size: 22px; }
+  .innlegg-tekst { font-size: 18.5px; }
+  .innlegg.forste .innlegg-tekst { font-size: 19px; }
+  .vers-kort blockquote { font-size: 17px; }
+  .navn-felt { width: 7.5em; }
+  .velger { height: calc(100dvh - 24px); }
+  .velger-tips { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .laster i { animation: none; opacity: .6; }
+  .innlegg { transition: none; }
+}

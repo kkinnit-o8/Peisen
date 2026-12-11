@@ -44,7 +44,7 @@ Den offisielle «bibelen» for Peisen-troen, laget som en nettside der skriften 
 
 - English text: `js/skriften-en.js`, people: `js/personer-en.js`.
 - When you add or change a verse in `js/skriften.js`, do the same in `js/skriften-en.js`, so that both have exactly the same chapters and the same number of verses.
-- The AI page (`ai.html`) is only in Norwegian.
+- The AI page (`ai.html`) and the forum (`forum.html`) are only in Norwegian. People can still write in English in the forum, and verse references like `Dom 16:8` work the same.
 
 ## Bruk
 
@@ -53,11 +53,27 @@ Den offisielle «bibelen» for Peisen-troen, laget som en nettside der skriften 
 - **Innhold:** «Innhold» øverst (☰ på mobil), eller innholdssiden inne i boka.
 - **Personer:** knappen ved siden av viser alle personene i boka, hva de sier og hvor de er nevnt.
 - **Søk:** skriv et ord (`mango`) eller en referanse (`Krøn 3:5`, `1 peis 2`).
-- **Del et vers:** trykk på versnummeret. Teksten og en lenke blir kopiert.
+- **Del eller diskuter et vers:** trykk på versnummeret. Da kommer en liten meny: «Kopier verset» kopierer teksten og en lenke, og «Diskuter i forumet» viser trådene om verset og lar deg starte en ny.
 - **Lenker:** `index.html#kron-3-5` åpner boka på Krøn 3:5. Du kan også lenke til et kapittel (`#kron-3`) eller en bok (`#1peis`).
 - Siden husker hvor du slapp og viser en «Fortsett»-knapp neste gang du kommer tilbake.
 - **English:** knappen «EN» øverst åpner den engelske utgaven på samme sted i boka.
 - **Spør AI:** knappen «Spør AI» øverst (💬 på mobil) åpner `ai.html`. Der kan du stille spørsmål om boken. Svarene viser til vers, og du kan trykke på dem for å åpne verset i boka.
+- **Forum:** knappen «Forum» øverst åpner `forum.html`. Der kan alle starte tråder, svare hverandre og vise til vers.
+
+## Forumet (`forum.html`)
+
+Alle kan skrive, uten innlogging. Man skriver et navn (det huskes i nettleseren), eller står som «Anonym».
+
+- **Vis til vers:** skriv en referanse, som `Krøn 3:5`, `dom 16:8-10` eller `Vism 4`, så blir den en lenke til boka, og versene står som sitat under innlegget. Knappen «Vis til vers» åpner en velger der man kan søke eller bla seg fram til et vers. Trykk på ett vers og så på et annet for å velge alle versene mellom dem.
+- **Siter en setning:** marker tekst i et innlegg, og trykk «Siter». Setningen havner i svaret ditt som sitat, og svaret blir koblet til innlegget. Marker du tekst i et vers under et innlegg, settes referansen til verset inn i stedet.
+- **Tråder om et vers:** `forum.html?vers=kron-3-5` viser trådene som viser til Krøn 3:5. `forum.html?vers=kron-3` viser alle trådene om kapittel 3.
+- **Signatur:** ved navnet står fire tegn og en farget prikk. De kommer fra en tilfeldig nøkkel som bare nettleseren til den som skrev har, så man ser om to innlegg med samme navn er skrevet av samme person.
+- **Slette:** du kan slette dine egne innlegg (fra samme nettleser).
+- **Rapportere:** et innlegg som 3 forskjellige personer rapporterer, blir skjult av seg selv. Er det det første innlegget i en tråd, blir hele tråden skjult.
+- **Admin:** sett hemmeligheten `FORUM_ADMIN_KEY` på serveren i Lovable Cloud (Cloud → Secrets). Gå så til `forum.html?admin` og skriv inn nøkkelen. Da får du en «Fjern»-knapp på alle innlegg. Nøkkelen huskes bare i den nettleseren.
+- **Grenser mot spam:** 30 innlegg og 6 nye tråder per person (IP) per time, og 1500 innlegg totalt per døgn. De kan endres med `FORUM_MAKS_PER_TIME`, `FORUM_MAKS_TRAADER_PER_TIME`, `FORUM_MAKS_PER_DAG` og `FORUM_RAPPORTER_FOR_SKJULT` på serveren.
+- **Serveren** er edge-funksjonen «forum» i samme Lovable-prosjekt som AI-en. Koden står i `server/forum.ts`, og tabellene og databasefunksjonene i `server/forum.sql`. Der står det også hvordan man skjuler eller henter fram innlegg for hånd i databasen.
+- IP-adresser lagres ikke, bare en hash av dem, og den slettes etter 3 døgn.
 
 ## AI-siden (`ai.html`)
 
@@ -87,7 +103,10 @@ js/bok.js         bokmotoren (sideoppdeling, bla-animasjon, søk)
 ai.html           AI-siden: still spørsmål om boken
 css/ai.css        utseendet til AI-siden
 js/ai.js          AI-siden: sender samtalen til serveren og viser svaret
-server/           koden til serveren bak AI-en (kjører i Lovable Cloud)
+forum.html        forumet: tråder, svar og henvisninger til vers
+css/forum.css     utseendet til forumet
+js/forum.js       forumet: henter og sender innlegg, gjør vers til lenker og sitater
+server/           koden til serverne bak AI-en og forumet (kjører i Lovable Cloud)
 ```
 
 ## Legge til nye bøker
@@ -126,7 +145,7 @@ Domenet er koblet til slik:
 
 - Fila `CNAME` i repoet inneholder `peisen.online`. Den må ikke slettes, ellers faller domenet av.
 - Hos domeneleverandøren peker `peisen.online` (A- og AAAA-poster) til GitHub Pages, og `www` er en CNAME-post til `kkinnit-o8.github.io`.
-- Serveren bak AI-siden godtar bare forespørsler fra `peisen.online`, `www.peisen.online` og `kkinnit-o8.github.io` (`TILLATT` i `server/spor-skriften.ts`).
+- Serverne bak AI-siden og forumet godtar bare forespørsler fra `peisen.online`, `www.peisen.online` og `kkinnit-o8.github.io` (`TILLATT` i `server/spor-skriften.ts` og `server/forum.ts`).
 
 Slik slår du på GitHub Pages (allerede gjort):
 
