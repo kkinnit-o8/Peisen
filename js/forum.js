@@ -2,9 +2,9 @@
  * PEISEN – FORUMET
  * ---------------------------------------------------------------
  * Tråder, svar og henvisninger til vers. Innleggene ligger på serveren
- * vår (edge-funksjonen «forum» i Lovable Cloud, koden står i
- * server/forum.ts og server/forum.sql). Ingen nøkler her: alt i denne
- * fila er offentlig.
+ * vår i Lovable Cloud: edge-funksjonen «spor-skriften» sender forespørsler
+ * med ?forum videre til forumkoden (server/forum.ts og server/forum.sql).
+ * Ingen nøkler her: alt i denne fila er offentlig.
  *
  *   forum.html                  alle trådene
  *   forum.html?traad=12         én tråd (#innlegg-34 hopper til et innlegg)
@@ -19,7 +19,7 @@
   'use strict';
 
   const S = window.SKRIFTEN;
-  const SERVER = 'https://kkjkrjoztpgfdgzsiipi.supabase.co/functions/v1/forum';
+  const SERVER = 'https://kkjkrjoztpgfdgzsiipi.supabase.co/functions/v1/spor-skriften?forum';
   const OPPDATER_MS = 20000;
 
   const LAGER = {
@@ -310,7 +310,7 @@
     try {
       res = post
         ? await fetch(SERVER, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
-        : await fetch(`${SERVER}?${new URLSearchParams(data)}`);
+        : await fetch(`${SERVER}&${new URLSearchParams(data)}`);
     } catch {
       throw new Feil('Fikk ikke kontakt med forumet. Sjekk nettet og prøv igjen.');
     }

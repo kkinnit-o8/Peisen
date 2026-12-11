@@ -14,8 +14,12 @@
  *     person (IP) per time, og MAKS_PER_DAG spørsmål totalt per døgn.
  *     Telles i tabellen ai_sporsmal (se database.sql).
  *   - Modellen velges her på serveren, ikke av nettleseren.
+ *   - Forumet (forum.html) bruker også denne funksjonen: forespørsler med
+ *     ?forum i adressen går til forumkoden (forum.ts, som ligger i
+ *     supabase/functions/_shared/forum.ts i Lovable Cloud).
  */
 import JSON5 from 'npm:json5@2.2.3';
+import { behandleForum } from '../_shared/forum.ts';
 
 const NETTSTED = 'https://peisen.online';
 const TILLATT = ['https://peisen.online', 'https://www.peisen.online', 'https://kkinnit-o8.github.io'];
@@ -217,4 +221,5 @@ export async function behandle(req: Request): Promise<Response> {
   });
 }
 
-Deno.serve(behandle);
+// ?forum i adressen: forumet. Ellers: AI-en.
+Deno.serve(req => (new URL(req.url).searchParams.has('forum') ? behandleForum(req) : behandle(req)));

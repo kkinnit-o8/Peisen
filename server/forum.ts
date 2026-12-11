@@ -1,17 +1,20 @@
 /*
  * PEISEN – SERVEREN BAK FORUMET
  * ---------------------------------------------------------------
- * Kjører som en edge-funksjon (Supabase / Lovable Cloud) med navnet
- * «forum». Forumsiden (forum.html) henter og sender innlegg hit, og
- * funksjonen snakker med databasen (tabellene og funksjonene i forum.sql).
+ * Ligger i Lovable Cloud som supabase/functions/_shared/forum.ts og kjøres
+ * av edge-funksjonen «spor-skriften» (spor-skriften.ts): forespørsler med
+ * ?forum i adressen går hit. (Lovable lar oss ikke lage en egen funksjon.)
+ * Forumsiden (forum.html) henter og sender innlegg hit, og koden snakker
+ * med databasen (tabellene og funksjonene i forum.sql).
  *
- *   GET  ?h=traader&side=0&vers=kron-3-5&sok=ord   trådene, 20 om gangen
- *   GET  ?h=traad&id=12                            én tråd med alle innleggene
- *   POST { h: 'ny-traad', tittel, navn, tekst, vers, meg }
- *   POST { h: 'svar', traad, navn, tekst, vers, svar_paa, meg }
- *   POST { h: 'slett', id, meg }                   slett ditt eget innlegg
- *   POST { h: 'slett', id, admin }                 skjul et hvilket som helst innlegg
- *   POST { h: 'rapporter', id }
+ *   GET  ?forum&h=traader&side=0&vers=kron-3-5&sok=ord   trådene, 20 om gangen
+ *   GET  ?forum&h=traad&id=12                            én tråd med alle innleggene
+ *   POST ?forum  med JSON-kropp:
+ *        { h: 'ny-traad', tittel, navn, tekst, vers, meg }
+ *        { h: 'svar', traad, navn, tekst, vers, svar_paa, meg }
+ *        { h: 'slett', id, meg }                   slett ditt eget innlegg
+ *        { h: 'slett', id, admin }                 skjul et hvilket som helst innlegg
+ *        { h: 'rapporter', id }
  *
  *   - Ingen innlogging. «meg» er en tilfeldig nøkkel som nettleseren lager
  *     og husker. Serveren lagrer bare en hash av den (forfatter), og den som
@@ -225,8 +228,8 @@ async function rapporter(k: any, req: Request) {
   return { ok: true, skjult: svar === 'skjult' || svar === 'finnes-ikke' };
 }
 
-/* ---------------- selve funksjonen ---------------- */
-export async function behandle(req: Request): Promise<Response> {
+/* ---------------- selve forumet (kalles fra spor-skriften) ---------------- */
+export async function behandleForum(req: Request): Promise<Response> {
   const opphav = req.headers.get('origin');
   const cors = corsHoder(opphav);
   const json = (status: number, data: unknown) =>
@@ -266,5 +269,3 @@ export async function behandle(req: Request): Promise<Response> {
     return json(500, { error: 'Noe gikk galt. Prøv igjen om litt.' });
   }
 }
-
-Deno.serve(behandle);

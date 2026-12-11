@@ -72,7 +72,7 @@ Alle kan skrive, uten innlogging. Man skriver et navn (det huskes i nettleseren)
 - **Rapportere:** et innlegg som 3 forskjellige personer rapporterer, blir skjult av seg selv. Er det det første innlegget i en tråd, blir hele tråden skjult.
 - **Admin:** sett hemmeligheten `FORUM_ADMIN_KEY` på serveren i Lovable Cloud (Cloud → Secrets). Gå så til `forum.html?admin` og skriv inn nøkkelen. Da får du en «Fjern»-knapp på alle innlegg. Nøkkelen huskes bare i den nettleseren.
 - **Grenser mot spam:** 30 innlegg og 6 nye tråder per person (IP) per time, og 1500 innlegg totalt per døgn. De kan endres med `FORUM_MAKS_PER_TIME`, `FORUM_MAKS_TRAADER_PER_TIME`, `FORUM_MAKS_PER_DAG` og `FORUM_RAPPORTER_FOR_SKJULT` på serveren.
-- **Serveren** er edge-funksjonen «forum» i samme Lovable-prosjekt som AI-en. Koden står i `server/forum.ts`, og tabellene og databasefunksjonene i `server/forum.sql`. Der står det også hvordan man skjuler eller henter fram innlegg for hånd i databasen.
+- **Serveren** er den samme edge-funksjonen som AI-en bruker («spor-skriften» i Lovable-prosjektet). Forespørsler med `?forum` i adressen går til forumkoden, alle andre til AI-en. Lovable lar oss ikke lage en egen funksjon for forumet. Forumkoden står i `server/forum.ts` (i Lovable: `supabase/functions/_shared/forum.ts`), og tabellene og databasefunksjonene i `server/forum.sql`. Der står det også hvordan man skjuler eller henter fram innlegg for hånd i databasen.
 - IP-adresser lagres ikke, bare en hash av dem, og den slettes etter 3 døgn.
 
 ## AI-siden (`ai.html`)
